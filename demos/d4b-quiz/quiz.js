@@ -1,5 +1,5 @@
 (()=>{'use strict';
-const builtInQuestions=[...(window.D4B_QUESTIONS||[]),...(window.D4B_MOODLE_QUESTIONS||[]),...(window.D4B_MOODLE_INNO_QUESTIONS||[]),...(window.D4B_MOODLE_DTR_T1_T4_QUESTIONS||[]),...(window.D4B_MOODLE_DTR_QUESTIONS||[]),...(window.D4B_MOCK_QUESTIONS||[])];
+const builtInQuestions=[...(window.D4B_QUESTIONS||[]),...(window.D4B_MOODLE_QUESTIONS||[]),...(window.D4B_MOODLE_INNO_QUESTIONS||[]),...(window.D4B_MOODLE_INNO_W11_QUESTIONS||[]),...(window.D4B_MOODLE_DTR_T1_T4_QUESTIONS||[]),...(window.D4B_MOODLE_DTR_QUESTIONS||[]),...(window.D4B_MOCK_QUESTIONS||[])];
 const conceptGroups=window.D4B_CONCEPT_GROUPS||{};
 const stemKey=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function uniqueByConcept(items){
@@ -76,7 +76,7 @@ function syncModuleFocus(){
  const context={
   GEN:{eyebrow:'GENERATIVE AI EXAM · 30 NOVEMBER 2026',title:'Generative AI · original Moodle questions by week',desc:'61 verified Moodle questions from Weeks 1, 2, 3 and 5, with the original wording, options and confirmed correct answers. Weeks 4 and 6 have no retrieved quiz entries in this archive. The exam covers Weeks 1–9.'},
   AIB:{eyebrow:'AI FOR BUSINESS · MODULE PRACTICE',title:'AI for Business',desc:'Practise machine learning, neural networks, automated planning and responsible AI using this module’s question bank. All eligible questions are available, untimed by default.'},
-  INN:{eyebrow:'INNOVATION EXAM · 17 DECEMBER 2026 · 40 QUESTIONS IN 40 MINUTES',title:'Innovation · all 10 original Moodle quizzes',desc:'All 100 original Innovation Moodle questions are now included, 10 for each teaching week from W1 through W10. The Moodle course groups these as Topics 1–6: two quizzes each in Topics 1–4, followed by Topic 5 Quiz 1 and Topic 6 Quiz 1. Choose any week for its complete original Moodle quiz.'},
+  INN:{eyebrow:'INNOVATION EXAM · 17 DECEMBER 2026 · 40 QUESTIONS IN 40 MINUTES',title:'Innovation · all 11 original Moodle quizzes',desc:'All 110 original Innovation Moodle questions are included: 10 per week W1–W11. Topics 1–4 have two quizzes each; Topic 5 has Quiz 1 (W9), and Topic 6 has Quiz 1 (W10) and Quiz 2 (W11). Choose a week to practise its 10 verified original questions.'},
   DTR:{eyebrow:'DIGITAL TRANSFORMATION EXAM · 19 DECEMBER 2026 · 09:00–11:00 DUBLIN',title:'Digital Transformation · all five original Moodle quizzes',desc:'All 25 verified original Moodle questions are included: Topic 1 under W1, Topic 2 under W3, Topic 3 under W5, Topic 4 under W7 and Topic 5 under W9. Each has five questions. Moodle accepted both B and D for Topic 3 Q4, although standard BAT means Baidu, Alibaba and Tencent (B). Digital Competences (W10–11) has no official Moodle quiz listed; 32 new original, booklet-derived practice questions cover W8–11.'},
   all:{eyebrow:'DIGITAL4BUSINESS · ALL MODULES',title:'All four modules',desc:'Practise across all four Digital4Business modules, with similar questions reduced and no time limit unless you choose one.'}
  };
@@ -98,7 +98,7 @@ function syncModuleFocus(){
  if(!genaiOnly&&$('source').value==='moodle'&&!questions.some(q=>q.module===selected&&isOfficial(q)))$('source').value='cram';
  if($('mockWritten'))$('mockWritten').hidden=!(genaiOnly&&$('source').value==='mock-C');
 }
-const innoTopicByWeek={1:'Topic 1 · Quiz 1',2:'Topic 1 · Quiz 2',3:'Topic 2 · Quiz 1',4:'Topic 2 · Quiz 2',5:'Topic 3 · Quiz 1',6:'Topic 3 · Quiz 2',7:'Topic 4 · Quiz 1',8:'Topic 4 · Quiz 2',9:'Topic 5 · Quiz 1',10:'Topic 6 · Quiz 1'};
+const innoTopicByWeek={1:'Topic 1 · Quiz 1',2:'Topic 1 · Quiz 2',3:'Topic 2 · Quiz 1',4:'Topic 2 · Quiz 2',5:'Topic 3 · Quiz 1',6:'Topic 3 · Quiz 2',7:'Topic 4 · Quiz 1',8:'Topic 4 · Quiz 2',9:'Topic 5 · Quiz 1',10:'Topic 6 · Quiz 1',11:'Topic 6 · Quiz 2'};
 const dtrTopicByWeek={1:'Topic 1 · Quiz Topic 1',2:'Topic 2 · W2–3',3:'Topic 2 · Quiz Topic 2',4:'Topic 3 · W4–5',5:'Topic 3 · Quiz Topic 3',6:'Topic 4 · W6–7',7:'Topic 4 · Quiz Topic 4',8:'Topic 5 · W8–9',9:'Topic 5 · QUIZ TOPIC 5',10:'Digital Competences · W10–11',11:'Digital Competences · W10–11'};
 function weeks(){
  syncModuleFocus();
