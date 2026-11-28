@@ -30,7 +30,8 @@ window.D4B_CURRICULUM=Object.freeze({
     "Complexity, Organisational AI Rollout and Entrepreneurial Communication",
     "Hybrid Intelligence, Corporate Storytelling and Entrepreneurial Communication",
     "AI, Corporate Training and Sustainable Human Skills",
-    "Strategy and Leadership: Relational Influence and Behavioural Domains"
+    "Strategy and Leadership: Relational Influence and Behavioural Domains",
+    "Strategy and Leadership: Leadership Styles, Trade-offs and Context"
   ],
   "DTR": [
     "Digital Transformation: An Overview",
