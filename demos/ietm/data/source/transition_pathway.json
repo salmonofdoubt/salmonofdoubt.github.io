@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T21:25:39+00:00",
+    "generated_at": "2026-11-29T02:34:29+00:00",
     "schema_version": "transition_pathway_v2",
     "builder": "build_transition_pathway.py",
     "caveat": "This layer separates official annual RES-E, provisional grid-observed evidence, demand-drag scenarios, and capacity-arrival assumptions. It is intended to replace browser-side modelling in the RES-E panel."
@@ -47,29 +47,22 @@
     "status": "available",
     "observed_window": {
       "start_date": "2026-05-12",
-      "end_date": "2026-11-28",
-      "value": 31.4,
+      "end_date": "2026-11-29",
+      "value": 31.6,
       "unit": "%",
       "method": "demand_weighted_observed_daily_history",
-      "sample_count": 201,
+      "sample_count": 202,
       "caveat": "Observed grid renewable-cover proxy from local daily history. This is not official annual RES-E and must not be joined silently to the SEAI series."
     },
     "latest_snapshot": {
-      "datetime": "2026-11-28T21:15:00+00:00",
-      "value": 48.4,
+      "datetime": "2026-11-29T02:30:00+00:00",
+      "value": 71.8,
       "unit": "%",
       "basis": "latest_grid_snapshot",
       "source_label": "Smart Grid Dashboard API",
       "caveat": "Single live/latest grid snapshot. Useful for current status only; not an annual RES-E observation and not suitable as a trajectory point."
     },
     "daily_values": [
-      {
-        "date": "2026-08-31",
-        "captured_at": "2026-08-31T23:44:08+00:00",
-        "value": 34.6,
-        "weight_mw": 4049.0,
-        "estimated_backfill": false
-      },
       {
         "date": "2026-09-01",
         "captured_at": "2026-09-01T22:07:38+00:00",
@@ -691,6 +684,13 @@
         "captured_at": "2026-11-28T21:25:35+00:00",
         "value": 48.4,
         "weight_mw": 5499.0,
+        "estimated_backfill": false
+      },
+      {
+        "date": "2026-11-29",
+        "captured_at": "2026-11-29T02:34:26+00:00",
+        "value": 71.8,
+        "weight_mw": 4699.0,
         "estimated_backfill": false
       }
     ]
