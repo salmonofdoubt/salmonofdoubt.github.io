@@ -1,4 +1,4 @@
-const CACHE_NAME = 'salmon-d4b-evidence-quiz-inno-w11-t6q2-20261128-16';
+const CACHE_NAME = 'salmon-d4b-evidence-quiz-inno-w11-lesson2-20261129-17';
 const APP_SHELL = [
   './',
   './index.html',
@@ -8,7 +8,7 @@ const APP_SHELL = [
   './manifest.webmanifest',
   './icon.svg',
   './quiz.css?v=notice-20261121-14',
-  './questions.js?v=bank-82ccec7139',
+  './questions.js?v=inno-w11-lesson2-20261129-17',
   './moodle-genai-w1-w6-20261121.js?v=1',
   './moodle-inno-w1-w10-20261121.js?v=2',
   './moodle-inno-w11-t6-quiz2-20261128.js?v=1',
@@ -16,7 +16,7 @@ const APP_SHELL = [
   './moodle-dtr-t5-20261121.js?v=1',
   './mock-genai-20261119.js?v=20261119-1',
   './concept-groups-20261119.js?v=1',
-  './quiz.js?v=inno-w11-t6q2-20261128-16',
+  './quiz.js?v=inno-w11-lesson2-20261129-17',
   './refresh.js?v=ledger-20261010-v1'
 ];
 
