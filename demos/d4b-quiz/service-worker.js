@@ -1,4 +1,4 @@
-const CACHE_NAME = 'salmon-d4b-evidence-quiz-inno-w11-lesson2-20261129-17';
+const CACHE_NAME = 'salmon-d4b-evidence-quiz-session-save-20261129-18';
 const APP_SHELL = [
   './',
   './index.html',
@@ -16,7 +16,7 @@ const APP_SHELL = [
   './moodle-dtr-t5-20261121.js?v=1',
   './mock-genai-20261119.js?v=20261119-1',
   './concept-groups-20261119.js?v=1',
-  './quiz.js?v=inno-w11-lesson2-20261129-17',
+  './quiz.js?v=session-save-20261129-18',
   './refresh.js?v=ledger-20261010-v1'
 ];
 
