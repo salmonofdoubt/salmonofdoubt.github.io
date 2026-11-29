@@ -15,6 +15,7 @@ function uniqueByConcept(items){
 }
 let questions=[...builtInQuestions];
 const privateKey='d4b-private-moodle-quiz-v1';
+const sessionKey='d4b-active-session-v1';
 const curriculum=window.D4B_CURRICULUM||{};
 const key='d4b-evidence-quiz-progress-v1';
 const $=id=>document.getElementById(id);
@@ -43,6 +44,32 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 function evidenceLink(q){const u=q.evidence?.url;return typeof u==='string'&&/^https:\/\//.test(u)?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">Independently checked reference</a>':''}
 function courseEvidence(q){const c=q.course_alignment;if(!c)return '';const label=c.status==='qualified'?'Course rule checked — qualification applies':'Answer checked against module booklet';return '<p class="fine"><strong>'+esc(label)+'</strong> · '+esc(c.booklet_locator||'')+'</p>'+(c.status==='qualified'?'<p class="fine">'+esc(c.note||'')+'</p>':'')}
 function save(){try{localStorage.setItem(key,JSON.stringify(history))}catch(e){console.warn('Progress cannot be stored',e)}stats()}
+function saveActiveSession(){
+ if(completed||!session.length)return;
+ try{localStorage.setItem(sessionKey,JSON.stringify({v:1,ids:session.map(q=>q.id),index,answers,selected,checked,deadline,mode,settings:Object.fromEntries(['module','source','week','count','mode','timing'].map(id=>[id,$(id).value]))}))}catch(e){console.warn('Active session could not be saved',e)}
+}
+function clearActiveSession(){try{localStorage.removeItem(sessionKey)}catch(e){console.warn(e)}}
+function restoreActiveSession(){
+ let s;try{s=JSON.parse(localStorage.getItem(sessionKey)||'null')}catch{return}
+ if(!s||s.v!==1||!Array.isArray(s.ids)||!s.ids.length||!Number.isInteger(s.index)||s.index<0||s.index>=s.ids.length)return;
+ const byId=new Map(questions.map(q=>[q.id,q])),restored=s.ids.map(id=>byId.get(id));
+ if(restored.some(q=>!q)||!Array.isArray(s.answers)||!['adaptive','exam','mistakes'].includes(s.mode))return;
+ const settings=s.settings||{};
+ for(const id of ['module','source','mode','count','timing'])if(typeof settings[id]==='string'&&[...$(id).options].some(o=>o.value===settings[id]))$(id).value=settings[id];
+ weeks();
+ if(typeof settings.week==='string'&&[...$('week').options].some(o=>o.value===settings.week))$('week').value=settings.week;
+ updateAvailability();
+ session=restored;index=s.index;answers=s.answers;mode=s.mode;deadline=Number.isFinite(s.deadline)&&s.deadline>0?s.deadline:0;completed=false;
+ $('summary').classList.add('hidden');$('session').classList.remove('hidden');document.body.classList.add('quiz-active');render();
+ if(Number.isInteger(s.selected)&&s.selected>=0&&s.selected<session[index].choices.length){
+  selected=s.selected;
+  if(s.checked&&mode!=='exam')checkAnswer(false);
+  else{[...$('choices').children].forEach((b,i)=>{b.classList.toggle('selected',i===selected);b.setAttribute('aria-pressed',String(i===selected))});$('next').disabled=false}
+ }
+ clearInterval(timer);$('clock').textContent='';
+ if(deadline){updateClock();if(!completed)timer=setInterval(updateClock,1000)}
+ if(!completed){saveActiveSession();$('session').scrollIntoView({behavior:'auto',block:'start'})}
+}
 function dueQuestions(){
  const now=Date.now();
  return questions.filter(q=>q.verification!=='flagged'&&history[q.id]&&history[q.id].attempts>0&&Number.isFinite(history[q.id].due)&&history[q.id].due<=now);
@@ -159,6 +186,7 @@ function beginSession(useTimer){
  $('clock').textContent='';
  if(deadline){updateClock();timer=setInterval(updateClock,1000)}
  render();
+ saveActiveSession();
  $('session').scrollIntoView({behavior:'auto',block:'start'});
 }
 function start(){
@@ -191,14 +219,15 @@ function choose(value){
  });
  $('next').disabled=false;
  if(mode!=='exam')checkAnswer();
+ else saveActiveSession();
 }
 function correctIndexes(q){return Array.isArray(q.acceptedCorrect)&&q.acceptedCorrect.length?q.acceptedCorrect:[q.correct]}
 function isCorrectChoice(q,value){return correctIndexes(q).includes(value)}
 function answerSummary(q){const options=correctIndexes(q);return (options.length>1?'Moodle-accepted answers: ':'Best answer: ')+options.map(i=>'<b>'+String.fromCharCode(65+i)+'</b> · '+esc(q.choices[i])).join(' / ')}
-function checkAnswer(){
+function checkAnswer(record=true){
  if(selected===null || checked)return;
  const q=session[index],ok=isCorrectChoice(q,selected);
- answers.push({id:q.id,value:selected,ok});
+ if(record)answers.push({id:q.id,value:selected,ok});
  checked=true;
  [...$('choices').children].forEach((b,i)=>{
   b.disabled=true;
@@ -211,14 +240,15 @@ function checkAnswer(){
  $('feedback').innerHTML='<div class="feedback-head"><strong>'+(ok?'✓ Correct':'Not quite')+'</strong><span>'+answerSummary(q)+'</span></div><p class="feedback-explanation">'+esc(q.explanation)+'</p><details class="feedback-source"><summary>Source and evidence</summary><p>'+esc(q.source)+' · '+esc(evidenceStatus(q))+'</p>'+courseEvidence(q)+evidenceLink(q)+'</details>';
  $('session').classList.add('has-feedback');
  $('next').textContent=index===session.length-1?'Finish session':'Next question';
+ if(record)saveActiveSession();
 }
-function advance(){if(index>=session.length-1)finish();else{index++;render();$('session').scrollIntoView({behavior:'auto',block:'start'})}}
+function advance(){if(index>=session.length-1)finish();else{index++;render();saveActiveSession();$('session').scrollIntoView({behavior:'auto',block:'start'})}}
 function next(){
  if(mode!=='exam'&&!checked){checkAnswer();return}
  if(mode==='exam'&&selected!==null){const q=session[index];answers.push({id:q.id,value:selected,ok:isCorrectChoice(q,selected)})}
  advance();
 }
-function finish(){if(completed)return;completed=true;clearInterval(timer);document.body.classList.remove('quiz-active');const count=answers.length,correct=answers.filter(a=>a.ok).length;
+function finish(){if(completed)return;completed=true;clearActiveSession();clearInterval(timer);document.body.classList.remove('quiz-active');const count=answers.length,correct=answers.filter(a=>a.ok).length;
 for(const a of answers){let h=history[a.id]||{attempts:0,correct:0,streak:0,due:0};h.attempts++;h.correct+=a.ok?1:0;h.streak=a.ok?h.streak+1:0;h.due=Date.now()+(a.ok?Math.min(30,Math.pow(2,Math.min(h.streak,5)))*86400000:0);history[a.id]=h}save();
 $('session').classList.add('hidden');$('summary').classList.remove('hidden');const pct=count?Math.round(correct/count*100):0;
 let out='<p class="eyebrow">SESSION COMPLETE</p><h2>'+correct+' / '+count+' correct ('+pct+'%)</h2>';
@@ -297,5 +327,8 @@ $('exportOfficialTemplate').addEventListener('click',()=>{
  const url=URL.createObjectURL(new Blob([JSON.stringify(sample,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='d4b-official-quiz-import-template.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 refreshQuestions();
+restoreActiveSession();
+window.addEventListener('pagehide',saveActiveSession);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')saveActiveSession()});
 $('importStatus').textContent=privateQuestions().length+' Moodle question(s) stored privately on this device. Choose a JSON file to add more.';
 })();
