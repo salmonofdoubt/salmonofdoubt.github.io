@@ -11061,5 +11061,495 @@ window.D4B_QUESTIONS=Object.freeze([
     "original_moodle_key_checked": false,
     "original_lecture_slides_directly_checked": false
   }
+},
+{
+  "id": "d4b-27301",
+  "module": "INN",
+  "week": 11,
+  "topic": "Idealised influence",
+  "stem": "Transformational leadership includes idealised influence. Which action best illustrates it?",
+  "choices": [
+    "The leader changes rewards every week",
+    "The leader prioritises group interests and models the conduct expected of others",
+    "The leader avoids making commitments",
+    "The leader bases decisions solely on tenure"
+  ],
+  "correct": 1,
+  "explanation": "Idealised influence involves acting as a credible role model, including placing group commitments above personal advantage.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27302",
+  "module": "INN",
+  "week": 11,
+  "topic": "Inspirational motivation",
+  "stem": "A leader articulates a meaningful but demanding future and demonstrates commitment to reaching it. Which 'I' is this?",
+  "choices": [
+    "Intellectual stimulation",
+    "Individualised consideration",
+    "Inspirational motivation",
+    "Idealised influence"
+  ],
+  "correct": 2,
+  "explanation": "Inspirational motivation involves communicating an engaging, challenging purpose and modelling commitment to it.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27303",
+  "module": "INN",
+  "week": 11,
+  "topic": "Intellectual stimulation",
+  "stem": "An employee is invited to question established methods and propose a better approach. Which transformational component is most direct?",
+  "choices": [
+    "Intellectual stimulation",
+    "Contingent reward",
+    "Passive avoidance",
+    "Individualised consideration"
+  ],
+  "correct": 0,
+  "explanation": "Intellectual stimulation encourages questioning prevailing assumptions and developing new ways of working.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27304",
+  "module": "INN",
+  "week": 11,
+  "topic": "Individualised consideration",
+  "stem": "A manager adjusts developmental opportunities to each team member's interests and needs. Which component is illustrated?",
+  "choices": [
+    "Centralised decision-making",
+    "Corrective supervision",
+    "Shared punishment",
+    "Individualised consideration"
+  ],
+  "correct": 3,
+  "explanation": "Individualised consideration tailors attention and development to each follower's distinct needs and motivation.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27305",
+  "module": "INN",
+  "week": 11,
+  "topic": "Specific goals",
+  "stem": "Why did the lecturer consider 'do your best' a weak performance goal?",
+  "choices": [
+    "It is overly demanding for experienced staff",
+    "It provides insufficient clarity about the expected result",
+    "It always involves inappropriate rewards",
+    "It encourages too many intermediate milestones"
+  ],
+  "correct": 1,
+  "explanation": "Effective goals are clearly defined and specific, so followers can judge what achievement requires.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27306",
+  "module": "INN",
+  "week": 11,
+  "topic": "Goal difficulty",
+  "stem": "Which target would best meet the lecturer's criteria for motivating goals?",
+  "choices": [
+    "A target set far beyond the group's capabilities",
+    "A trivial objective with no learning value",
+    "A challenging yet attainable target connected to people's interests",
+    "A goal imposed without discussion or feedback"
+  ],
+  "correct": 2,
+  "explanation": "The lecture emphasises challenging but achievable goals that matter to the people pursuing them.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27307",
+  "module": "INN",
+  "week": 11,
+  "topic": "Attainable role models",
+  "stem": "What makes a role model useful when encouraging someone to pursue a difficult goal?",
+  "choices": [
+    "Their abilities and circumstances seem sufficiently similar for their success to feel attainable",
+    "They are a globally famous but unreachable genius",
+    "Their results are unrelated to the trainee's task",
+    "They can punish poor performers"
+  ],
+  "correct": 0,
+  "explanation": "Observing a reasonably comparable person succeed can make success feel possible and strengthen perceived capability.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27308",
+  "module": "INN",
+  "week": 11,
+  "topic": "Self-efficacy loop",
+  "stem": "How does the lecturer's goals-and-feedback cycle become self-reinforcing?",
+  "choices": [
+    "Improved results eliminate the need for later feedback",
+    "Goals should stay unchanged as competence grows",
+    "Feedback must focus on personality to increase confidence",
+    "Better performance increases perceived competence, prompting further learning and more challenging goals"
+  ],
+  "correct": 3,
+  "explanation": "The lecture connects goals and feedback to performance, self-efficacy, new learning and progressively more ambitious goals.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27309",
+  "module": "INN",
+  "week": 11,
+  "topic": "Milestones and commitment",
+  "stem": "A leader divides a demanding task into intermediate milestones and discusses the plan with the team. What is the main benefit?",
+  "choices": [
+    "It removes all uncertainty about the future",
+    "It makes progress visible and strengthens commitment",
+    "It guarantees that deadlines will never slip",
+    "It replaces the need to specify objectives"
+  ],
+  "correct": 1,
+  "explanation": "Milestones help workers recognise progress, while discussing goals can improve understanding and commitment.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27310",
+  "module": "INN",
+  "week": 11,
+  "topic": "Evidence-based feedback",
+  "stem": "Which statement best captures pragmatic and goal-oriented feedback?",
+  "choices": [
+    "Evaluate the person's character to establish authority",
+    "Base comments on unverified impressions",
+    "Describe observable work, results and specific improvements rather than judging identity",
+    "Withhold observations until the annual review"
+  ],
+  "correct": 2,
+  "explanation": "The lecturer recommends feedback grounded in observable behaviour and evidence, focused on improvement of results.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27311",
+  "module": "INN",
+  "week": 11,
+  "topic": "Constructive feedback",
+  "stem": "A supervisor needs to discuss an employee's mistake. Which approach best matches the lecture?",
+  "choices": [
+    "Address the verified behaviour promptly and privately, with a focus on improvement",
+    "Repeat rumours publicly so the team learns a lesson",
+    "Wait several months so emotions cool down",
+    "Ask the employee to confess before hearing their account"
+  ],
+  "correct": 0,
+  "explanation": "Timely, private, fact-based, supportive feedback is preferred to delayed blame or public embarrassment.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27312",
+  "module": "INN",
+  "week": 11,
+  "topic": "Feedback sandwich",
+  "stem": "What is the order of the lecturer's three-step feedback 'sandwich'?",
+  "choices": [
+    "Correction, sanction, dismissal",
+    "Trust, sanction, public appraisal",
+    "Only praise, then end the meeting",
+    "Recognise what worked, discuss improvements with concrete suggestions, express confidence in progress"
+  ],
+  "correct": 3,
+  "explanation": "The taught three-part sequence starts with strengths, addresses improvement and ends with expressed confidence in the recipient's ability to improve.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27313",
+  "module": "INN",
+  "week": 11,
+  "topic": "Feedback meeting",
+  "stem": "Which sequence best fits the lecture's five-step feedback meeting?",
+  "choices": [
+    "Introduce a reward; grade the person; dismiss objections; set sanctions; close",
+    "State the purpose; describe the issue; explore causes; agree actions; summarise and follow up",
+    "Give criticism; request a confession; impose punishment; publish the result; end",
+    "Observe silently; delegate all decisions; collect anonymous scores; send a memo; close"
+  ],
+  "correct": 1,
+  "explanation": "The five steps are opening/purpose, problem and impact, listening about causes, agreement on actions, and closing with follow-up.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "d4b-27314",
+  "module": "INN",
+  "week": 11,
+  "topic": "Feedback frequency",
+  "stem": "Why might a less experienced employee require more frequent and detailed feedback?",
+  "choices": [
+    "They cannot be trusted to learn",
+    "They should receive fewer challenging assignments",
+    "It helps them adjust their performance and develop effective self-regulation",
+    "Feedback is needed only when they make major mistakes"
+  ],
+  "correct": 2,
+  "explanation": "Mazzetti notes that workers with less experience may need more detailed, regular feedback to support self-regulation and development.",
+  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-11-29",
+    "review_type": "original practice authored from reviewed lecture transcript",
+    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+  },
+  "course_alignment": {
+    "status": "supported",
+    "source_type": "authorised lecture transcript",
+    "module": "INN",
+    "week": 11,
+    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+    "reviewed_at": "2026-11-29",
+    "original_moodle_key_checked": false,
+    "original_lecture_transcript_checked": true
+  }
 }
 ]);
