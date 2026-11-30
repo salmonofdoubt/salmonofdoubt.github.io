@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T16:51:27.733653+00:00",
+  "generated_at": "2026-11-30T18:45:27.581867+00:00",
   "total_species": 496,
   "species_with_audio": 485,
   "species_without_audio": 11,
@@ -269,7 +269,8 @@
       "gen:Glareola sp:nordmanni q:A type:song"
     ],
     "Himantopus himantopus": [
-      "gen:Himantopus sp:himantopus q:A type:song"
+      "gen:Himantopus sp:himantopus q:A type:song",
+      "gen:Himantopus sp:himantopus q:B type:song"
     ],
     "Setophaga striata": [
       "gen:Setophaga sp:striata q:A type:song"
@@ -449,7 +450,8 @@
       "gen:Aythya sp:ferina q:A type:song"
     ],
     "Coturnix coturnix": [
-      "gen:Coturnix sp:coturnix q:A type:song"
+      "gen:Coturnix sp:coturnix q:A type:song",
+      "gen:Coturnix sp:coturnix q:B type:song"
     ],
     "Acanthis flammea": [
       "gen:Acanthis sp:flammea q:A type:song"
@@ -550,7 +552,8 @@
       "gen:Tyrannus sp:tyrannus q:A type:song"
     ],
     "Iduna pallida": [
-      "gen:Iduna sp:pallida q:A type:song"
+      "gen:Iduna sp:pallida q:A type:song",
+      "gen:Iduna sp:pallida q:B type:song"
     ],
     "Curruca cantillans": [
       "gen:Curruca sp:cantillans q:A type:song"
@@ -1112,7 +1115,8 @@
       "gen:Calidris sp:subminuta q:A type:song",
       "gen:Calidris sp:subminuta q:B type:song",
       "gen:Calidris sp:subminuta type:song",
-      "gen:Calidris sp:subminuta q:A type:call"
+      "gen:Calidris sp:subminuta q:A type:call",
+      "gen:Calidris sp:subminuta q:B type:call"
     ],
     "Anas platyrhynchos": [
       "gen:Anas sp:platyrhynchos q:A type:song"
@@ -1121,7 +1125,8 @@
       "gen:Aix sp:galericulata q:A type:song"
     ],
     "Puffinus puffinus": [
-      "gen:Puffinus sp:puffinus q:A type:song"
+      "gen:Puffinus sp:puffinus q:A type:song",
+      "gen:Puffinus sp:puffinus q:B type:song"
     ],
     "Tringa stagnatilis": [
       "gen:Tringa sp:stagnatilis q:A type:song"
@@ -1160,7 +1165,8 @@
       "gen:Setophaga sp:coronata q:A type:song"
     ],
     "Fulmarus glacialis": [
-      "gen:Fulmarus sp:glacialis q:A type:song"
+      "gen:Fulmarus sp:glacialis q:A type:song",
+      "gen:Fulmarus sp:glacialis q:B type:song"
     ],
     "Morus bassanus": [
       "gen:Morus sp:bassanus q:A type:song"
@@ -1236,7 +1242,8 @@
       "gen:Anthus sp:gustavi q:A type:song"
     ],
     "Calidris melanotos": [
-      "gen:Calidris sp:melanotos q:A type:song"
+      "gen:Calidris sp:melanotos q:A type:song",
+      "gen:Calidris sp:melanotos q:B type:song"
     ],
     "Falco peregrinus": [
       "gen:Falco sp:peregrinus q:A type:song"
@@ -1422,7 +1429,8 @@
       "gen:Xema sp:sabini q:A type:song"
     ],
     "Riparia riparia": [
-      "gen:Riparia sp:riparia q:A type:song"
+      "gen:Riparia sp:riparia q:A type:song",
+      "gen:Riparia sp:riparia q:B type:song"
     ],
     "Calidris alba": [
       "gen:Calidris sp:alba q:A type:song"
@@ -1619,13 +1627,15 @@
       "gen:Aythya sp:fuligula q:A type:song"
     ],
     "Anser serrirostris": [
-      "gen:Anser sp:serrirostris q:A type:song"
+      "gen:Anser sp:serrirostris q:A type:song",
+      "gen:Anser sp:serrirostris q:B type:song"
     ],
     "Linaria flavirostris": [
       "gen:Linaria sp:flavirostris q:A type:song"
     ],
     "Loxia leucoptera": [
-      "gen:Loxia sp:leucoptera q:A type:song"
+      "gen:Loxia sp:leucoptera q:A type:song",
+      "gen:Loxia sp:leucoptera q:B type:song"
     ],
     "Bartramia longicauda": [
       "gen:Bartramia sp:longicauda q:A type:song"
@@ -1738,7 +1748,8 @@
       "gen:Chlidonias sp:leucopterus q:A type:song"
     ],
     "Cygnus cygnus": [
-      "gen:Cygnus sp:cygnus q:A type:song"
+      "gen:Cygnus sp:cygnus q:A type:song",
+      "gen:Cygnus sp:cygnus q:B type:song"
     ],
     "Phylloscopus trochilus": [
       "gen:Phylloscopus sp:trochilus q:A type:song"
@@ -1762,13 +1773,15 @@
       "gen:Lullula sp:arborea q:A type:song"
     ],
     "Tringa glareola": [
-      "gen:Tringa sp:glareola q:A type:song"
+      "gen:Tringa sp:glareola q:A type:song",
+      "gen:Tringa sp:glareola q:B type:song"
     ],
     "Phylloscopus sibilatrix": [
       "gen:Phylloscopus sp:sibilatrix q:A type:song"
     ],
     "Lanius senator": [
-      "gen:Lanius sp:senator q:A type:song"
+      "gen:Lanius sp:senator q:A type:song",
+      "gen:Lanius sp:senator q:B type:song"
     ],
     "Puffinus yelkouan": [
       "gen:Puffinus sp:yelkouan q:A type:song"
