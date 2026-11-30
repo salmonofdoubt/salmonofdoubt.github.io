@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:17:15.378912+00:00",
+  "generated_at": "2026-11-30T16:58:05.203679+00:00",
   "note": "Source-led daily radar for Nanny-Delvin: practical Irish catchment signals, waterbody evidence/alerts, grants/opportunities, and research ranked by Trust usefulness.",
   "sections": [
     {
@@ -43,7 +43,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "5 days old",
+      "freshness_label": "6 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
@@ -60,6 +60,42 @@
       "opportunity_fit": {
         "fit": "High",
         "score": 77,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      }
+    },
+    {
+      "id": "bf6003aa3e1f97a5",
+      "title": "Community groups in Limerick invited to apply for funding to improve local water quality - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUzVnZ1IyTGV3SnZhSUd3VHpEc2tQQ2JrWkxQV0N2Z19sV0dDLTZPNDFnN1A1dlA1bDdCb1Z4RlcwZHU1TG16RURMc1VCTXU5em5WbW9yUXZfMUJlYnBnQVJzUWNKMDlIV2NEUHVUSmZ6WkxHX29VREpvMlhVSkVCQnU4cEQ5dElZdzlCbEswbGJGLWs4V0xuZ25Gc1RUYjJoTlo4cEUwWUdYOENuSnE0S21kNU1Zckt3WHZtT3VyYnhBcFlVeDl3RjJSVDVWaWxiSzl1MzBIbHFoVWd1Z2poUXd3?oc=5",
+      "summary": "Community groups in Limerick invited to apply for funding to improve local water quality Irish Independent",
+      "published": "2026-11-19",
+      "source_id": "google-news-nbs-water-ireland",
+      "source_name": "Google News: Ireland water NbS",
+      "publisher": "Google News: Ireland water NbS",
+      "section": "grants-opportunities",
+      "theme": "water-quality",
+      "tags": [
+        "water-quality",
+        "grant"
+      ],
+      "score": 100,
+      "freshness_status": "fresh",
+      "freshness_label": "11 days old",
+      "pressure_categories": [
+        "funding / grant"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support funding / grant, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "High",
+        "score": 81,
         "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
         "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
       }
@@ -134,6 +170,40 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, citizen science / monitoring."
     },
     {
+      "id": "fc024430c63e525d",
+      "title": "Engaging Primary School Children in Environmental Education Through Citizen Science",
+      "url": "https://eprints.dkit.ie/id/eprint/1124/1/S.%20Perpetuo%20Rodrigues.pdf",
+      "summary": "This dissertation examines approaches to supporting Environmental Education (EE) by engaging primary school pupils in Citizen Science (CS) focused on freshwater conservation. In response to the decline in water quality in Ireland, the study compares two methods: a traditional paper-based approach and a digital approach using a mobile app designed to assist with macroinvertebrate-based water quality monitoring. The research explores how these approaches influence pupils’ engagement and self-efficacy in participating in CS. A quasi-experimental study was carried out in three Irish primary schools, with experimental groups using the app and control groups using paper-based methods. The workshops combined classroom learning with practical activities involving the identification of live macroinvertebrates, enabling pupils to explore their local ecosystems as citizen scientists. Quantitative data were collected on perceived usefulness, ease o",
+      "published": "2026-03-01",
+      "source_id": "openalex",
+      "source_name": "STOR (Dundalk Institute of Technology)",
+      "publisher": "STOR (Dundalk Institute of Technology)",
+      "section": "research-papers",
+      "theme": "citizen-science",
+      "tags": [
+        "research",
+        "ireland",
+        "citizen-science",
+        "monitoring",
+        "open-access",
+        "ireland-first"
+      ],
+      "score": 100,
+      "freshness_status": "reference",
+      "freshness_label": "2026 · 0 citations · open access",
+      "practical_fit": "High practical fit · Ireland / direct relevance",
+      "geographic_relevance": "Ireland / direct relevance",
+      "doi": null,
+      "cited_by_count": 0,
+      "openalex_id": "https://openalex.org/W7225539948",
+      "pressure_categories": [
+        "water quality",
+        "citizen science / monitoring"
+      ],
+      "research_use_type": "Monitoring method",
+      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, citizen science / monitoring."
+    },
+    {
       "id": "0ebdce8247a5124a",
       "title": "An effective roadmap for training and engagement of citizen scientists and community groups investigating freshwater quality: Urban Citizen’s 6.3.2 (Dublin, Ireland)",
       "url": "https://doi.org/10.3389/fenvs.2025.1690383",
@@ -186,7 +256,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "467 days old · background",
+      "freshness_label": "468 days old · background",
       "pressure_categories": [
         "nutrients",
         "habitat / biodiversity",
@@ -886,11 +956,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2018 · 196 citations · open access",
+      "freshness_label": "2018 · 197 citations · open access",
       "practical_fit": "High practical fit · Ireland / direct relevance",
       "geographic_relevance": "Ireland / direct relevance",
       "doi": "https://doi.org/10.1016/j.scitotenv.2018.07.243",
-      "cited_by_count": 196,
+      "cited_by_count": 197,
       "openalex_id": "https://openalex.org/W2882980423",
       "pressure_categories": [
         "water quality",
@@ -899,42 +969,6 @@
       ],
       "research_use_type": "Supporting evidence",
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff, sediment / hydromorphology."
-    },
-    {
-      "id": "b384a6bfc8d77ed1",
-      "title": "Sediment and nutrient storage in a beaver engineered wetland",
-      "url": "https://doi.org/10.1002/esp.4398",
-      "summary": "Beavers, primarily through the building of dams, can deliver significant geomorphic modifications and result in changes to nutrient and sediment fluxes. Research is required to understand the implications and possible benefits of widespread beaver reintroduction across Europe. This study surveyed sediment depth, extent and carbon/nitrogen content in a sequence of beaver pond and dam structures in South West England, where a pair of Eurasian beavers (Castor fiber) were introduced to a controlled 1.8 ha site in 2011. Results showed that the 13 beaver ponds subsequently created hold a total of 101.53 ± 16.24 t of sediment, equating to a normalised average of 71.40 ± 39.65 kg m2. The ponds also hold 15.90 ± 2.50 t of carbon and 0.91 ± 0.15 t of nitrogen within the accumulated pond sediment. The size of beaver pond appeared to be the main control over sediment storage, with larger ponds holding a greater mass of sediment per unit area. Furth",
-      "published": "2018-05-16",
-      "source_id": "openalex",
-      "source_name": "Earth Surface Processes and Landforms",
-      "publisher": "Earth Surface Processes and Landforms",
-      "section": "research-papers",
-      "theme": "wetland-nbs",
-      "tags": [
-        "research",
-        "review",
-        "riparian-buffer",
-        "nutrients",
-        "open-access",
-        "highly-cited",
-        "temperate-transfer"
-      ],
-      "score": 100,
-      "freshness_status": "reference",
-      "freshness_label": "2018 · 101 citations · open access",
-      "practical_fit": "High practical fit · Comparable temperate relevance",
-      "geographic_relevance": "Comparable temperate relevance",
-      "doi": "https://doi.org/10.1002/esp.4398",
-      "cited_by_count": 101,
-      "openalex_id": "https://openalex.org/W2795535061",
-      "pressure_categories": [
-        "water quality",
-        "sediment / hydromorphology",
-        "NbS / restoration"
-      ],
-      "research_use_type": "Review / evidence synthesis",
-      "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for water quality, sediment / hydromorphology, NbS / restoration."
     },
     {
       "id": "b5b6cc54f6cf7e1e",
@@ -1007,41 +1041,6 @@
       "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for water quality, agricultural runoff, NbS / restoration."
     },
     {
-      "id": "944e3109094b5bf2",
-      "title": "Getting the full picture: Assessing the complementarity of citizen science and agency monitoring data",
-      "url": "https://doi.org/10.1371/journal.pone.0188507",
-      "summary": "While the role of citizen science in engaging the public and providing large-scale datasets has been demonstrated, the nature of and potential for this science to supplement environmental monitoring efforts by government agencies has not yet been fully explored. To this end, the present study investigates the complementarity of a citizen science programme to agency monitoring of water quality. The Environment Agency (EA) is the governmental public body responsible for, among other duties, managing and monitoring water quality and water resources in England. FreshWater Watch (FWW) is a global citizen science project that supports community monitoring of freshwater quality. FWW and EA data were assessed for their spatio-temporal complementarity by comparing the geographical and seasonal coverage of nitrate (N-NO3) sampling across the River Thames catchment by the respective campaigns between spring 2013 and winter 2015. The analysis revea",
-      "published": "2017-12-06",
-      "source_id": "openalex",
-      "source_name": "PLoS ONE",
-      "publisher": "PLoS ONE",
-      "section": "research-papers",
-      "theme": "citizen-science",
-      "tags": [
-        "research",
-        "ireland",
-        "citizen-science",
-        "monitoring",
-        "open-access",
-        "highly-cited",
-        "temperate-transfer"
-      ],
-      "score": 100,
-      "freshness_status": "reference",
-      "freshness_label": "2017 · 119 citations · open access",
-      "practical_fit": "High practical fit · Comparable temperate relevance",
-      "geographic_relevance": "Comparable temperate relevance",
-      "doi": "https://doi.org/10.1371/journal.pone.0188507",
-      "cited_by_count": 119,
-      "openalex_id": "https://openalex.org/W2773097426",
-      "pressure_categories": [
-        "water quality",
-        "citizen science / monitoring"
-      ],
-      "research_use_type": "Monitoring method",
-      "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for water quality, citizen science / monitoring."
-    },
-    {
       "id": "482ae75b02cde4a5",
       "title": "Water matters: An assessment of opinion on water management and community engagement in the Republic of Ireland and the United Kingdom",
       "url": "https://doi.org/10.1371/journal.pone.0174957",
@@ -1107,6 +1106,41 @@
       ],
       "research_use_type": "NbS effectiveness",
       "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for NbS / restoration."
+    },
+    {
+      "id": "f53c7c484affc1b6",
+      "title": "An overview of the progress and challenges of peatland restoration in Western Europe",
+      "url": "https://doi.org/10.1111/rec.12415",
+      "summary": "Peatlands are the most efficient terrestrial carbon store on Earth, and deliver multiple other ecosystem services including climate regulation, water purification, preservation of ecological and archaeological records, etc. Disturbed and degraded peatlands do not provide the same ecological services and thus bear a significant cost to society. Because this cost may be alleviated by appropriate restoration measures, money is being invested in peatland restoration projects around the world. Here, we review over 25 years of restoration in Western Europe. First, we provide an overview of techniques used in different contexts and evaluate the status of the evidence base for restoration outcomes. Between 1993 and 2015, the EU‐LIFE nature programme alone invested 167.6M € in 80 projects, which aim to restore over 913 km2 of peatland habitats in Western European countries, mostly in protected sites part of the Natura 2000 EU network. This repre",
+      "published": "2016-08-17",
+      "source_id": "openalex",
+      "source_name": "Restoration Ecology",
+      "publisher": "Restoration Ecology",
+      "section": "research-papers",
+      "theme": "river-restoration",
+      "tags": [
+        "research",
+        "temperate",
+        "europe",
+        "nbs",
+        "open-access",
+        "highly-cited",
+        "review",
+        "temperate-transfer"
+      ],
+      "score": 100,
+      "freshness_status": "reference",
+      "freshness_label": "2016 · 345 citations · open access",
+      "practical_fit": "High practical fit · Comparable temperate relevance",
+      "geographic_relevance": "Comparable temperate relevance",
+      "doi": "https://doi.org/10.1111/rec.12415",
+      "cited_by_count": 345,
+      "openalex_id": "https://openalex.org/W2512643886",
+      "pressure_categories": [
+        "habitat / biodiversity"
+      ],
+      "research_use_type": "Review / evidence synthesis",
+      "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for habitat / biodiversity."
     },
     {
       "id": "94a0e0cb76c29551",
@@ -2029,7 +2063,7 @@
       ],
       "score": 97,
       "freshness_status": "fresh",
-      "freshness_label": "31 days old",
+      "freshness_label": "32 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "NbS / restoration"
@@ -2043,6 +2077,39 @@
       },
       "action_relevance": "Restoration signal: potentially useful for riparian, wetland, floodplain, habitat, or runoff-interception measures.",
       "research_use_type": "NbS effectiveness"
+    },
+    {
+      "id": "eacb66a6299c9e28",
+      "title": "Louth County Council told first sign of life evident in River Glyde after 20,000 fish kill - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOXzZrVlZDRndycFNvWVlfZThjWkM1TUtOOGZ4RUNYeTc4TzRGeFpMZmZjcWtBXy0wb1VPUDQ5dG1Ea3hnQVlXTVlDWEY3d21ZeTRNN3hJbTdFc2gwWTFyX2xhVzR1VC1tMDFiS3RxeG9BWWZNb1NyUThUNW1LTGQyVXFBU0REMW9kZHR4X1VfYVB2eUIydkFDSzdmb29OYUF3aWFzZjdKWnFLZ1RaRm1YVlJleFVUYXJTUUhBUlEydDZxVE9oQ0F5aDE2dmI0M0FpZzFpRTJ1ZTk3UHRRWXRR?oc=5",
+      "summary": "Louth County Council told first sign of life evident in River Glyde after 20,000 fish kill Irish Independent",
+      "published": "2026-09-22",
+      "source_id": "google-news-meath-louth-fingal-catchment",
+      "source_name": "Google News: Meath Louth Fingal catchment signals",
+      "publisher": "Google News: Meath Louth Fingal catchment signals",
+      "section": "waterbody-evidence-alerts",
+      "theme": "incident-alert",
+      "tags": [
+        "incident-alert"
+      ],
+      "score": 97,
+      "freshness_status": "fresh",
+      "freshness_label": "69 days old",
+      "pressure_categories": [
+        "incident / alert"
+      ],
+      "local_relevance": {
+        "score": 90,
+        "label": "High local relevance",
+        "matched_terms": [
+          "Ireland",
+          "fingal",
+          "louth",
+          "louth county council",
+          "meath"
+        ]
+      },
+      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
     },
     {
       "id": "5691d937ae8ea9e6",
@@ -2097,7 +2164,7 @@
       ],
       "score": 96,
       "freshness_status": "reference",
-      "freshness_label": "178 days old · background",
+      "freshness_label": "179 days old · background",
       "pressure_categories": [
         "river ecology",
         "funding / grant",
@@ -2119,6 +2186,79 @@
       }
     },
     {
+      "id": "f882aacba383e905",
+      "title": "Heritage Organisations Support Fund Now open for 2027 applications. The fund provides core operational funding to non-profit heritage organisations working at a regional or national level across Ireland, helping organisations strengthen gov",
+      "url": "https://www.heritagecouncil.ie/funding/heritage_orgs-fund",
+      "summary": "Heritage Organisations Support Fund Now open for 2027 applications. The fund provides core operational funding to non-profit heritage organisations working at a regional or national level across Ireland, helping organisations strengthen governance, build resilience, plan strategically for the future, and deliver heritage, climate and community benefits.",
+      "published": null,
+      "source_id": "heritage-council-funding",
+      "source_name": "Heritage Council Funding",
+      "publisher": "Heritage Council Funding",
+      "section": "grants-opportunities",
+      "theme": "grant",
+      "tags": [
+        "grant"
+      ],
+      "score": 95,
+      "freshness_status": "reference",
+      "freshness_label": "Date unknown",
+      "pressure_categories": [
+        "funding / grant",
+        "policy / governance"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support funding / grant, policy / governance, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "High",
+        "score": 77,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      },
+      "research_use_type": "Policy / governance"
+    },
+    {
+      "id": "7bb6b10fd0ff213f",
+      "title": "Community groups in Longford invited to apply for funding to protect and improve local water quality - Longford Leader",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlRaV2hMWHlYX2tsbmdQQ3pSZkVuMHlGYTFLbWpHNC1jQ2JDQkdOYzFfX3BfakJlV2ZtMmFuN2pmSVpnSjZGWTJhdXpoSXR0MlNDNXlxVTJXVTRkdWItbUxwdVIyQ3U4MFZxSjRlNXNGc3RDU0RvdjRQNld6bUJoRDVabHBYUVdJOGxHRlNMbEdTYXNPVXM2UlFfUDhJbGo0NlBDSVlKWmNXdlZYWjN3WndwZ18xSEl0cFZtV2ktSER6WHhMaHRUNUtLb1NrQ1FpdDUyczlVQThyWi1hTElNWHJhLU5OSFpHNlln?oc=5",
+      "summary": "Community groups in Longford invited to apply for funding to protect and improve local water quality Longford Leader",
+      "published": "2026-11-18",
+      "source_id": "google-news-nbs-water-ireland",
+      "source_name": "Google News: Ireland water NbS",
+      "publisher": "Google News: Ireland water NbS",
+      "section": "grants-opportunities",
+      "theme": "water-quality",
+      "tags": [
+        "water-quality",
+        "grant"
+      ],
+      "score": 93,
+      "freshness_status": "fresh",
+      "freshness_label": "12 days old",
+      "pressure_categories": [
+        "funding / grant"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support funding / grant, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "High",
+        "score": 81,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      }
+    },
+    {
       "id": "54003a180edcf2bb",
       "title": "River Delvin protected as Stamullen plant is closed - Dublin People",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR0ZhYm5RbV93Z25TUlc3X0p0bkhVTlVMbVhmYTdNQ05LbVFlaUJBQVNzb3l3OUxabmtMdm9nc2g5VWNIVUFvZXhiaVdnVTJvOFNEX2xQUWJJWjlKaVUzdkU0XzZteWRlUUlhX3c4ck0tQVRPYTJxbmR2eW5XUkM1RTZJWEMxTEpnR1RGTzhyUGHSAZABQVVfeXFMUEdGYWJuUW1fd2duU1JXN19KdG5IVU5VTG1YZmE3TUNOS21RZWlCQUFTc295dzlMWm5rTHZvZ3NoOVVjSFVBb2V4YmlXZ1UybzhTRF9sUFFiSVo5SmlVM3ZFNF82bXlkZVFJYV93OHJNLUFUT2EycW5kdnluV1JDNUU2SVhDMUxKZ0dURk84clBh?oc=5",
@@ -2134,7 +2274,7 @@
       ],
       "score": 93,
       "freshness_status": "reference",
-      "freshness_label": "479 days old · background",
+      "freshness_label": "480 days old · background",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -2205,7 +2345,7 @@
       ],
       "score": 89,
       "freshness_status": "fresh",
-      "freshness_label": "57 days old",
+      "freshness_label": "58 days old",
       "pressure_categories": [
         "agricultural runoff"
       ],
@@ -2237,7 +2377,7 @@
       ],
       "score": 89,
       "freshness_status": "fresh",
-      "freshness_label": "71 days old",
+      "freshness_label": "72 days old",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -2249,6 +2389,39 @@
         ]
       },
       "action_relevance": "General practical signal: may help the Trust track general catchment signal, policy, funding, monitoring, or community action."
+    },
+    {
+      "id": "22fb4e4e3c35145b",
+      "title": "Previous Funding Results Yearly grant reports of projects funded by the Heritage Council.",
+      "url": "https://www.heritagecouncil.ie/funding/funded-projects/previously-funded-projects",
+      "summary": "Previous Funding Results Yearly grant reports of projects funded by the Heritage Council.",
+      "published": null,
+      "source_id": "heritage-council-funding",
+      "source_name": "Heritage Council Funding",
+      "publisher": "Heritage Council Funding",
+      "section": "grants-opportunities",
+      "theme": "grant",
+      "tags": [
+        "grant"
+      ],
+      "score": 89,
+      "freshness_status": "reference",
+      "freshness_label": "Date unknown",
+      "pressure_categories": [
+        "funding / grant"
+      ],
+      "local_relevance": {
+        "score": 0,
+        "label": "Transferable relevance",
+        "matched_terms": []
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support funding / grant, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "Low",
+        "score": 49,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      }
     },
     {
       "id": "heritage-council-grants-watch",
@@ -2305,7 +2478,7 @@
       ],
       "score": 87,
       "freshness_status": "fresh",
-      "freshness_label": "16 days old",
+      "freshness_label": "17 days old",
       "pressure_categories": [
         "septic / domestic wastewater",
         "funding / grant"
@@ -2343,7 +2516,7 @@
       ],
       "score": 87,
       "freshness_status": "reference",
-      "freshness_label": "2360 days old · background",
+      "freshness_label": "2361 days old · background",
       "pressure_categories": [
         "incident / alert"
       ],
@@ -2466,6 +2639,40 @@
       "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
     },
     {
+      "id": "247bb9eb6be5fc58",
+      "title": "Closed-period slurry spreading linked to river pollution in Meath study - Irish Examiner",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wS2Z1QVdEeF8tZU5fQVdMNEw2NGhDNjNGOW5TdThQaEpUQ3F6cWcySGpWaXY2dGdwd1pOMEtlbFJ2MWs0cE9mT25laG9YZ203SHp1M2hodVl2eTVuRTRhSnFKZlBKLVU?oc=5",
+      "summary": "Closed-period slurry spreading linked to river pollution in Meath study Irish Examiner",
+      "published": "2026-06-24",
+      "source_id": "google-news-meath-louth-fingal-catchment",
+      "source_name": "Google News: Meath Louth Fingal catchment signals",
+      "publisher": "Google News: Meath Louth Fingal catchment signals",
+      "section": "waterbody-evidence-alerts",
+      "theme": "water-quality",
+      "tags": [
+        "water-quality"
+      ],
+      "score": 84,
+      "freshness_status": "reference",
+      "freshness_label": "159 days old · background",
+      "pressure_categories": [
+        "manure / slurry timing",
+        "slurry-manure-timing",
+        "agricultural runoff"
+      ],
+      "local_relevance": {
+        "score": 72,
+        "label": "High local relevance",
+        "matched_terms": [
+          "Ireland",
+          "fingal",
+          "louth",
+          "meath"
+        ]
+      },
+      "action_relevance": "Agricultural timing signal: slurry or manure may be legally spread while rainfall/runoff risk is still high, which is directly relevant to nutrients, sediment pathways, farmer engagement, and catchment messaging."
+    },
+    {
       "id": "ec191fbb891667ed",
       "title": "Skip to main content",
       "url": "https://www.fisheriesireland.ie/news",
@@ -2567,42 +2774,6 @@
       "action_relevance": "General practical signal: may help the Trust track general catchment signal, policy, funding, monitoring, or community action."
     },
     {
-      "id": "5b8856670a5a9e51",
-      "title": "PM urged to stop Windermere sewage pollution to save unique fish - The Irish News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLXpjLWFvX2ZCcEJYVzhjWFcwS3oya1o3TmtRM1F3d0hHSGxCeWEwWnFWakRJSnh4dXlUUlQwXzA5bHpsa0NrSV95anRYM01Eb3Rnemt4WVQyMThZSElaX0E2aDdGNXZLSElGNEdodjQ0QTlJN1BsVHYybDBqVnBBcjBYS2t1Wk1TNEtOdjhTYXo0TVMzYVpEUFpRUVJYZHdPV0Z2bFQ3bjVJakpRS2JkZW5MMFNpNzY3aEJscXgycC1wRVdY?oc=5",
-      "summary": "PM urged to stop Windermere sewage pollution to save unique fish The Irish News",
-      "published": "2026-11-26",
-      "source_id": "google-news-community-water-grants",
-      "source_name": "Google News: water and biodiversity grants Ireland",
-      "publisher": "Google News: water and biodiversity grants Ireland",
-      "section": "waterbody-evidence-alerts",
-      "theme": "water-quality",
-      "tags": [
-        "water-quality"
-      ],
-      "score": 82,
-      "freshness_status": "fresh",
-      "freshness_label": "3 days old",
-      "pressure_categories": [
-        "habitat / biodiversity",
-        "funding / grant"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Funding signal for the Trust: check whether this can support habitat / biodiversity, funding / grant, citizen science, engagement, or small catchment actions.",
-      "opportunity_fit": {
-        "fit": "High",
-        "score": 77,
-        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
-        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      }
-    },
-    {
       "id": "ffa79caa7800ec63",
       "title": "Minister O’Sullivan publishes Ireland’s draft Nature Restoration Plan and announces €20m pathfinder fund",
       "url": "https://www.npws.ie/news/minister-o’sullivan-publishes-ireland’s-draft-nature-restoration-plan-and-announces-€20m",
@@ -2618,7 +2789,7 @@
       ],
       "score": 82,
       "freshness_status": "fresh",
-      "freshness_label": "5 days old",
+      "freshness_label": "6 days old",
       "pressure_categories": [
         "funding / grant",
         "policy / governance"
@@ -2761,7 +2932,7 @@
       ],
       "score": 80,
       "freshness_status": "reference",
-      "freshness_label": "115 days old · background",
+      "freshness_label": "116 days old · background",
       "pressure_categories": [
         "invasive species",
         "habitat / biodiversity",
@@ -2834,7 +3005,7 @@
       ],
       "score": 79,
       "freshness_status": "fresh",
-      "freshness_label": "47 days old",
+      "freshness_label": "48 days old",
       "pressure_categories": [
         "septic / domestic wastewater",
         "funding / grant"
@@ -2847,42 +3018,6 @@
         ]
       },
       "action_relevance": "Funding signal for the Trust: check whether this can support septic / domestic wastewater, funding / grant, citizen science, engagement, or small catchment actions.",
-      "opportunity_fit": {
-        "fit": "Medium",
-        "score": 63,
-        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
-        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      }
-    },
-    {
-      "id": "d351d5392ad83ae0",
-      "title": "Scotland funds nature recovery projects including river restoration - Water Magazine",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzRKRVdqaDZoZkhJREFzZ2E1Z1NmYzRTTnFWb1RBcEdrMEJ3UlNmX3IwcW5rMFRZUTdKWGl2MlRSaENXVmpXcVU2V05sR2Z5VEtyblhha01pc1VZU3N6N1B6dHR0OERYcGtvbnc0Rmh5ek5LNjRqaWZZbzdiMEFWdHlZLThUU1RIMC1YdVYyNlBLX1laczVHZWJZTVZJTE1IMDhYRGxoNjZjX3p3NUxkRQ?oc=5",
-      "summary": "Scotland funds nature recovery projects including river restoration Water Magazine",
-      "published": "2026-10-26",
-      "source_id": "google-news-nbs-water-ireland",
-      "source_name": "Google News: Ireland water NbS",
-      "publisher": "Google News: Ireland water NbS",
-      "section": "grants-opportunities",
-      "theme": "river-restoration",
-      "tags": [
-        "river-restoration"
-      ],
-      "score": 78,
-      "freshness_status": "fresh",
-      "freshness_label": "34 days old",
-      "pressure_categories": [
-        "funding / grant",
-        "NbS / restoration"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Funding signal for the Trust: check whether this can support funding / grant, NbS / restoration, citizen science, engagement, or small catchment actions.",
       "opportunity_fit": {
         "fit": "Medium",
         "score": 63,
@@ -2921,36 +3056,6 @@
       "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
     },
     {
-      "id": "ca334b73666ba19e",
-      "title": "Drinking water at risk as nearly 60pc of septic tanks fail inspections, EPA survey shows - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjEzRktaZHY3SFZjWFNMTXdOdzZpcGpQemxGTWJZN2llOVV3ZXVibWtzaGV3TlVROHozWE9rNXVweWI5SVQ0RS1FNmtfdmdjRzhrZGJXOERIVlExa3J0dTNMbUdtTlhfNjQwSlBsRWhKaG1qM2dmQkhobmh1SEcwaVp2LTExYnhsQkdGZEx3d3NDdTZra1J2d3ppeTBnekRtT18tR0otcDgwUU4xOGdEczMxcGIySnBJQzdpVmlKMXNyZHR5SHFDY2s0VGtHRzJkbnF3TzNDMXJxUQ?oc=5",
-      "summary": "Drinking water at risk as nearly 60pc of septic tanks fail inspections, EPA survey shows Irish Independent",
-      "published": "2026-05-19",
-      "source_id": "google-news-septic-tank-grants-ireland",
-      "source_name": "Google News: septic tanks and domestic wastewater Ireland",
-      "publisher": "Google News: septic tanks and domestic wastewater Ireland",
-      "section": "waterbody-evidence-alerts",
-      "theme": "septic-wastewater",
-      "tags": [
-        "septic-wastewater"
-      ],
-      "score": 77,
-      "freshness_status": "reference",
-      "freshness_label": "194 days old · background",
-      "pressure_categories": [
-        "septic / domestic wastewater",
-        "policy / governance"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Potential catchment-pressure signal: septic or domestic wastewater issues can affect groundwater, small streams, bathing waters, and local engagement priorities."
-    },
-    {
       "id": "ec769a75b6057f8e",
       "title": "Almost 60% of septic tanks failed inspection last year, EPA report finds - Irish Examiner",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oUmM0SmIxeVBhWmE3ZTEtSFJ1ZTJvWGJLa1A0N3ZueTZWOEh6dHB0c0pXY21uY1kzaHdqbmhFelE5Z3hQMWsxS0lzNjB5cUlHYVRGMXVXcWZyNk9Hdk5lMkhORQ?oc=5",
@@ -2966,7 +3071,37 @@
       ],
       "score": 77,
       "freshness_status": "reference",
-      "freshness_label": "194 days old · background",
+      "freshness_label": "195 days old · background",
+      "pressure_categories": [
+        "septic / domestic wastewater",
+        "policy / governance"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Potential catchment-pressure signal: septic or domestic wastewater issues can affect groundwater, small streams, bathing waters, and local engagement priorities."
+    },
+    {
+      "id": "ca334b73666ba19e",
+      "title": "Drinking water at risk as nearly 60pc of septic tanks fail inspections, EPA survey shows - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjEzRktaZHY3SFZjWFNMTXdOdzZpcGpQemxGTWJZN2llOVV3ZXVibWtzaGV3TlVROHozWE9rNXVweWI5SVQ0RS1FNmtfdmdjRzhrZGJXOERIVlExa3J0dTNMbUdtTlhfNjQwSlBsRWhKaG1qM2dmQkhobmh1SEcwaVp2LTExYnhsQkdGZEx3d3NDdTZra1J2d3ppeTBnekRtT18tR0otcDgwUU4xOGdEczMxcGIySnBJQzdpVmlKMXNyZHR5SHFDY2s0VGtHRzJkbnF3TzNDMXJxUQ?oc=5",
+      "summary": "Drinking water at risk as nearly 60pc of septic tanks fail inspections, EPA survey shows Irish Independent",
+      "published": "2026-05-19",
+      "source_id": "google-news-septic-tank-grants-ireland",
+      "source_name": "Google News: septic tanks and domestic wastewater Ireland",
+      "publisher": "Google News: septic tanks and domestic wastewater Ireland",
+      "section": "waterbody-evidence-alerts",
+      "theme": "septic-wastewater",
+      "tags": [
+        "septic-wastewater"
+      ],
+      "score": 77,
+      "freshness_status": "reference",
+      "freshness_label": "195 days old · background",
       "pressure_categories": [
         "septic / domestic wastewater",
         "policy / governance"
@@ -2998,7 +3133,7 @@
       ],
       "score": 77,
       "freshness_status": "reference",
-      "freshness_label": "379 days old · background",
+      "freshness_label": "380 days old · background",
       "pressure_categories": [
         "birds / wetland ecology",
         "habitat / biodiversity",
@@ -3020,35 +3155,6 @@
       }
     },
     {
-      "id": "ff18d7e547d43e7b",
-      "title": "Chalk stream restoration paves the way for a historic reintroduction of endangered water voles to Surrey - The Rivers Trust",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0lxaGRNcEY3ZkdjaVVSanBVVW91M2pfaktzRmRCUlE1LVh6YWh4MzRCYUhTQ3MzOWl0TzZkM2k5aHRBS21sRG00MWpDTUs3QldSNjItV0pEak5iYXphNGs3bm9TX0N0VXBHYUwyQ2dBWVQ4OFYtTGdNaTNHREtoM1dYVGVmNXpIZnFGa1NRSGd2SFJKeFg1NzBLbHc?oc=5",
-      "summary": "Chalk stream restoration paves the way for a historic reintroduction of endangered water voles to Surrey The Rivers Trust",
-      "published": "2025-07-31",
-      "source_id": "google-news-nbs-water-ireland",
-      "source_name": "Google News: Ireland water NbS",
-      "publisher": "Google News: Ireland water NbS",
-      "section": "ireland-catchment-practice",
-      "theme": "river-restoration",
-      "tags": [
-        "river-restoration"
-      ],
-      "score": 77,
-      "freshness_status": "reference",
-      "freshness_label": "486 days old · background",
-      "pressure_categories": [
-        "general catchment signal"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "General practical signal: may help the Trust track general catchment signal, policy, funding, monitoring, or community action."
-    },
-    {
       "id": "665de7cabb914cee",
       "title": "Homeowner grants more than doubled to tackle failing septic tanks - Irish Independent",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlIyVmxwUUt2YU90M1A0Nm9aSGVmWk0tbkVVc1JWU3UzUGlkeEVxTzFiTFZSd3N4a3ZfSFVSYVUzYmdBd2E2WUdKb0lZS2ZvNHN2RjRQSm0xRHpuVFdmZHo3XzBjSU9aZVRQNkNncVVzaFdBMHktQnczYlFzN0ZHekFWRnNuZERxQXdsUDhRRTdpQkVlYVd5aE0ya2xzck44X3N2X2lyRXZrZVRUR0ZhQkZDanpaaGR1VnBTZg?oc=5",
@@ -3065,7 +3171,7 @@
       ],
       "score": 77,
       "freshness_status": "reference",
-      "freshness_label": "1121 days old · background",
+      "freshness_label": "1122 days old · background",
       "pressure_categories": [
         "septic / domestic wastewater",
         "funding / grant"
@@ -3086,34 +3192,6 @@
       }
     },
     {
-      "id": "2045b32a20bef3af",
-      "title": "'Several hundred' fish killed due to sewage pollution in River Tolka - RTE.ie",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkRmc5RVVFcjNzUXBJZ0oxcG9PbU4zMzhkYmlKYmtqWlItSmRSRnZfZGtLVE5WU1RyTjdzWTlIR0dpaTdpdDN1RjJQNjBRWnBidmNtMjJhUTdSQWFnclFsNDcwaHdzdkROSDJPNjBxR09YUnl6bTVmZkt1aUM?oc=5",
-      "summary": "'Several hundred' fish killed due to sewage pollution in River Tolka RTE.ie",
-      "published": "2017-07-19",
-      "source_id": "google-news-fish-kill-pollution",
-      "source_name": "Google News: fish kills and pollution",
-      "publisher": "Google News: fish kills and pollution",
-      "section": "waterbody-evidence-alerts",
-      "theme": "water-quality",
-      "tags": [
-        "water-quality",
-        "incident-alert"
-      ],
-      "score": 76,
-      "freshness_status": "reference",
-      "freshness_label": "3420 days old · background",
-      "pressure_categories": [
-        "incident / alert"
-      ],
-      "local_relevance": {
-        "score": 0,
-        "label": "Transferable relevance",
-        "matched_terms": []
-      },
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
-    },
-    {
       "id": "6084518e3a88ff19",
       "title": "Local voices and actions essential in Ireland’s water quality journey - Teagasc | Agriculture and Food Development Authority",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdDJLYm54TlgzX3ZlTi0zQ1RsZnNFYnNfdUxjWkxtV1NiS2ROYUpleFRmaERxRG1rWU5vWmhJMEM1RDRKMDF1NDBuSHo3SDQtZFJ5cHZOZzYtemNvYXRpOHZqQk8wZEtzNWRrRERqRmJTdGdzLWNkSmNWQTJUenlWM3hkRDNseEhmRzNIaEpkWjY3VWdhYi1oLXZsR19CbUNLeWRieG5rSWhQd0k?oc=5",
@@ -3129,7 +3207,7 @@
       ],
       "score": 75,
       "freshness_status": "fresh",
-      "freshness_label": "83 days old",
+      "freshness_label": "84 days old",
       "pressure_categories": [
         "agricultural runoff"
       ],
@@ -3159,7 +3237,7 @@
       ],
       "score": 75,
       "freshness_status": "reference",
-      "freshness_label": "877 days old · background",
+      "freshness_label": "878 days old · background",
       "pressure_categories": [
         "habitat / biodiversity",
         "incident / alert"
@@ -3309,69 +3387,6 @@
         "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
         "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
       }
-    },
-    {
-      "id": "97d8a9a75679feb3",
-      "title": "Minister O’Sullivan announces funding of €480,000 to help secure the future of native Crayfish",
-      "url": "https://www.npws.ie/news/minister-o’sullivan-announces-funding-€480000-help-secure-future-native-crayfish",
-      "summary": "Minister O’Sullivan announces funding of €480,000 to help secure the future of native Crayfish 18 November 2026",
-      "published": "2026-11-18",
-      "source_id": "npws",
-      "source_name": "NPWS",
-      "publisher": "NPWS",
-      "section": "grants-opportunities",
-      "theme": "grant",
-      "tags": [
-        "grant"
-      ],
-      "score": 74,
-      "freshness_status": "fresh",
-      "freshness_label": "11 days old",
-      "pressure_categories": [
-        "funding / grant",
-        "policy / governance"
-      ],
-      "local_relevance": {
-        "score": 0,
-        "label": "Transferable relevance",
-        "matched_terms": []
-      },
-      "action_relevance": "Funding signal for the Trust: check whether this can support funding / grant, policy / governance, citizen science, engagement, or small catchment actions.",
-      "opportunity_fit": {
-        "fit": "Low",
-        "score": 35,
-        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
-        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      }
-    },
-    {
-      "id": "d6f96cc0fa2943fc",
-      "title": "The September 2026 Big River Watch results are in! 09.10.26 The Rivers Trust Between the 18 th and 24 th of September we invited everyone across the UK and Ireland to spend some time by their local river and share what they see by taking pa",
-      "url": "https://theriverstrust.org/about-us/news/big-river-watch-2026-autumn-survey-results",
-      "summary": "The September 2026 Big River Watch results are in! 09.10.26 The Rivers Trust Between the 18 th and 24 th of September we invited everyone across the UK and Ireland to spend some time by their local river and share what they see by taking part in our Big River Watch. Find out what was spotted from the riverbank. Learn more",
-      "published": null,
-      "source_id": "rivers-trust-news",
-      "source_name": "The Rivers Trust News",
-      "publisher": "The Rivers Trust News",
-      "section": "waterbody-evidence-alerts",
-      "theme": "catchment",
-      "tags": [
-        "catchment"
-      ],
-      "score": 74,
-      "freshness_status": "reference",
-      "freshness_label": "Date unknown",
-      "pressure_categories": [
-        "general catchment signal"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "General practical signal: may help the Trust track general catchment signal, policy, funding, monitoring, or community action."
     }
   ]
 }
