@@ -1,0 +1,19 @@
+{
+  "name": "Quantum & Linear Algebra Lab · Salmon of Doubt",
+  "short_name": "Quantum Lab",
+  "description": "Physics-first quantum computing and linear algebra learning lab with visual experiments, quizzes and progress tracking.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10151d",
+  "theme_color": "#10151d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "./"
+}
