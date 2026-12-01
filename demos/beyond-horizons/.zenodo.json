@@ -1,0 +1,26 @@
+{
+  "title": "Beyond Horizons: An Interactive Scientific Exploration of Cosmic Expansion, Light and the Observable Universe",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Baumann, André",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "version": "0.7.0",
+  "description": "Independent browser-based scientific demonstrator with seven interactive cosmology laboratories and a scientific notebook. Includes documented numerical methods, reproducibility tests and a speculative gravity hypothesis clearly distinguished from established physics. Generative AI assistance is disclosed in the archival package.",
+  "keywords": [
+    "Cosmology",
+    "General relativity",
+    "Cosmic expansion",
+    "Scientific visualisation",
+    "Research software"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://salmonofdoubt.github.io/demos/beyond-horizons/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}

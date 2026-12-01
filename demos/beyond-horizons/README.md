@@ -2,6 +2,10 @@
 
 An interactive scientific companion to Davis & Lineweaver (2004), with seven laboratories and one scientific notebook. Open `index.html` in a browser or serve locally with `python3 -m http.server 8000`. No external runtime dependencies. Published at `demos/beyond-horizons/` on Salmon of Doubt.
 
+## Citation
+
+Baumann, A. (2026). *Beyond Horizons: An interactive scientific exploration of cosmic expansion, light and the observable universe* (Version 0.7.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24728074
+
 ## Independence and scientific attribution
 
 Beyond Horizons is an independently developed scientific and educational demonstrator inspired by Davis and Lineweaver (2004) and other published cosmological research. Its numerical implementations, interactive experiments and explanatory visualisations are independent implementations. The project is not affiliated with, commissioned by, or endorsed by the cited authors, their institutions, the Astronomical Society of Australia or Cambridge University Press & Assessment. Copyright in the referenced publications remains with their respective rights holders.
@@ -81,8 +85,8 @@ Source type: Observational journal article.
 
 ## Salmon of Doubt deployment
 
-Live path: https://salmonofdoubt.github.io/demos/beyond-horizons/ . Integrated using the canonical Demo Template: static Install and pending DOI controls, shared return and support controls, Cloudflare Web Analytics, build 20261201-063, demo-scoped service worker and manifest. Offline cache includes the shared controls used by this demo only. DOI pending; no Zenodo record is claimed. Numerical engine unchanged.
+Live path: https://salmonofdoubt.github.io/demos/beyond-horizons/ . Integrated using the canonical Demo Template: static Install and DOI controls, shared return and support controls, Cloudflare Web Analytics, build 20261201-071, demo-scoped service worker and manifest. Offline cache includes the shared controls used by this demo only. Zenodo DOI: [10.5281/zenodo.24728074](https://doi.org/10.5281/zenodo.24728074). Numerical engine unchanged.
 
 ## v0.7.0 · Laboratory 07: Where gravity meets expansion
 
-H₀ is the standard gravitational baseline; H₁ is the speculative hypothesis that ongoing expansion is necessary for gravity. Two experiments calculate radial accelerations in the selected cosmology and compare with a static-background control. Zero-angular-momentum case of Carrera & Giulini (2010), eq. (12a) of the author manuscript. SI units and conservative weak-field/sub-Hubble screening. Equal magnitude is not necessarily cancellation or a binding boundary. No statistical hypothesis test or validated alternative theory is claimed. CSV export includes the selected configuration and radial curve. Build 20261201-070; regression tests include scaling, sign, balance, static and Solar System controls.
+H₀ is the standard gravitational baseline; H₁ is the speculative hypothesis that ongoing expansion is necessary for gravity. Two experiments calculate radial accelerations in the selected cosmology and compare with a static-background control. Zero-angular-momentum case of Carrera & Giulini (2010), eq. (12a) of the author manuscript. SI units and conservative weak-field/sub-Hubble screening. Equal magnitude is not necessarily cancellation or a binding boundary. No statistical hypothesis test or validated alternative theory is claimed. CSV export includes the selected configuration and radial curve. Scientific release build 20261201-070; regression tests include scaling, sign, balance, static and Solar System controls.

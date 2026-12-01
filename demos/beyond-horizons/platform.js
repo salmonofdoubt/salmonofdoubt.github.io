@@ -19,7 +19,7 @@
   function configureDoi() {
     if (!doiPill || !doiText) return;
     doiText.textContent = config.doi;
-    if (!config.doi.includes('0000000') && config.doiUrl) { const link=document.createElement('a'); for (const attr of doiPill.attributes) link.setAttribute(attr.name,attr.value); link.innerHTML=doiPill.innerHTML; link.href=config.doiUrl; link.target='_blank'; link.rel='noopener noreferrer'; link.classList.remove('is-placeholder'); link.title='Open Zenodo DOI '+config.doi; doiPill.replaceWith(link); return; }
+    if (!config.doi.includes('0000000') && config.doiUrl) { const link=document.createElement('a'); for (const attr of doiPill.attributes) link.setAttribute(attr.name,attr.value); link.innerHTML=doiPill.innerHTML; link.href=config.doiUrl; link.target='_blank'; link.rel='noopener noreferrer'; link.classList.remove('is-placeholder'); link.title='Open Zenodo DOI '+config.doi; link.setAttribute('aria-label','Open Zenodo DOI '+config.doi); doiPill.replaceWith(link); return; }
     doiPill.classList.toggle('is-placeholder', config.doi.includes('0000000'));
     doiPill.title = config.doi.includes('0000000') ? 'Zenodo DOI pending' : `Open Zenodo DOI ${config.doi}`;
   }

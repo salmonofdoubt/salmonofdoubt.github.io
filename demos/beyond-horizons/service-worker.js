@@ -1,5 +1,5 @@
-const CACHE_NAME='salmon-beyond-horizons-v0.7.0-20261201-070';
-const SHELL=['./','./index.html','./platform.css?v=20261201-070','./platform.js?v=20261201-070','./site-config.js?v=20261201-070','./manifest.webmanifest','./icon.svg'];
+const CACHE_NAME='salmon-beyond-horizons-v0.7.0-20261201-071';
+const SHELL=['./','./index.html','./platform.css?v=20261201-071','./platform.js?v=20261201-071','./site-config.js?v=20261201-071','./manifest.webmanifest','./icon.svg'];
 const SHARED=['../shared/demo-return.css','../shared/demo-return.js','../shared/demo-support.css','../shared/demo-support.js'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE_NAME);await cache.addAll([...SHELL,...SHARED]);await self.skipWaiting();})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('salmon-beyond-horizons-')&&key!==CACHE_NAME)await caches.delete(key);await self.clients.claim();})()));
