@@ -16,5 +16,13 @@ close(gapRates(P,14.13).net,14.13/P.hub(1)-1,1e-12);
 for(const M of [P,Q]){const c=cmbData(M),b=c.frame(c.a0),end=c.frame(1);close(b.d,b.source,1e-10);close(end.d,0,1e-10);close(end.source,c.chi,1e-10);close(end.temp,2.7255,1e-10);if(!(b.net>0&&end.net===-1))throw Error('CMB trajectory');}close(sphereOverlap(0,46),1,1e-12);close(sphereOverlap(46,46),5/16,1e-12);close(sphereOverlap(92,46),0,1e-12);close(sphereOverlap(23,46),.6328125,1e-12);
 for(const [x,L,pos,short,loops] of [[0,3,0,0,0],[3,3,0,0,1],[4,3,1,1,1],[2,3,2,1,0],[7,3,1,1,2],[8,2,0,0,4]]){const r=topologyRoute(x,L);close(r.position,pos,1e-10);close(r.shortest,short,1e-10);close(r.loops,loops,0);}
 for(const M of [P,Q,B]){for(const n of [0,1,3,9]){const r=infiniteRecession(M,n);close(r.speed/10**n,1,1e-12);close(r.d/r.hub/10**n,1,1e-12);if(!Number.isFinite(r.speed))throw Error('Finite separation must give finite recession');if(n===9&&r.visible)throw Error('Extrapolation beyond particle horizon');}}
+
+const gp=gravityRates(P,12.5,0,1),gb=gravityRates(B,12.5,0,1),gs=gravityRates(P,12.5,0,1,false);
+if(!(gp.cosmic>0&&gb.cosmic<0&&gb.H>0&&gs.H===0&&gs.K===0&&gs.cosmic===0&&gs.local===gp.local))throw Error('Gravity signs or static control');
+close(gravityRates(P,12.5,1,1).local/gp.local,.01,1e-12);
+close(gravityRates(P,12.5,1,1).cosmic/gp.cosmic,10,1e-12);
+const eq=gravityRates(P,12.5,Math.log10(gp.critical),1);close(eq.net/Math.abs(eq.local),0,1e-12);
+const earth=gravityRates(Q,0,Math.log10(149597870700/GRAV_MPC),1);close(earth.local,-.00593,.00001);if(!earth.valid||Math.abs(earth.cosmic/earth.local)>1e-20)throw Error('Solar-system control');
+if(gravityRates(P,15,-12,1).valid)throw Error('Strong field screening');
 console.log('PASS: all numerical regression checks.');
 `)();

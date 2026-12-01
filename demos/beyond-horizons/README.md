@@ -1,6 +1,6 @@
-# Beyond Horizons · v0.6.3
+# Beyond Horizons · v0.7.0
 
-An interactive scientific companion to Davis & Lineweaver (2004), with six laboratories and one scientific notebook. Open `index.html` in a browser or serve locally with `python3 -m http.server 8000`. No external runtime dependencies. Suggested deployment: `demos/beyond-horizons/` on Salmonofdoubt; no repository changes have been made.
+An interactive scientific companion to Davis & Lineweaver (2004), with seven laboratories and one scientific notebook. Open `index.html` in a browser or serve locally with `python3 -m http.server 8000`. No external runtime dependencies. Published at `demos/beyond-horizons/` on Salmon of Doubt.
 
 ## Independence and scientific attribution
 
@@ -10,7 +10,7 @@ Beyond Horizons is an independently developed scientific and educational demonst
 
 Renamed the demonstrator, clarified independent authorship, and redesigned the scientific notebook plots to show nonnegative radial distances against horizontal time axes. Published figure artwork is not embedded. The model, scientific data exports and six laboratories remain unchanged. Numerical regression tests passed; Chromium smoke checks at 1440 and 390 px passed all seven tabs without page errors or horizontal overflow. All three cosmological models rendered the redesigned plots and produced valid CSV/SVG exports. No trademark clearance or legal opinion has been obtained.
 
-## Six laboratories
+## Laboratories 01–06 (original release)
 
 1. Expansion: comoving separations, observer recentering, scale factor, density and redshift scalings.
 2. Light: instantaneous distance/rate experiment, full photon trajectory, local speed versus proper-distance derivative.
@@ -82,3 +82,7 @@ Source type: Observational journal article.
 ## Salmon of Doubt deployment
 
 Live path: https://salmonofdoubt.github.io/demos/beyond-horizons/ . Integrated using the canonical Demo Template: static Install and pending DOI controls, shared return and support controls, Cloudflare Web Analytics, build 20261201-063, demo-scoped service worker and manifest. Offline cache includes the shared controls used by this demo only. DOI pending; no Zenodo record is claimed. Numerical engine unchanged.
+
+## v0.7.0 · Laboratory 07: Where gravity meets expansion
+
+H₀ is the standard gravitational baseline; H₁ is the speculative hypothesis that ongoing expansion is necessary for gravity. Two experiments calculate radial accelerations in the selected cosmology and compare with a static-background control. Zero-angular-momentum case of Carrera & Giulini (2010), eq. (12a) of the author manuscript. SI units and conservative weak-field/sub-Hubble screening. Equal magnitude is not necessarily cancellation or a binding boundary. No statistical hypothesis test or validated alternative theory is claimed. CSV export includes the selected configuration and radial curve. Build 20261201-070; regression tests include scaling, sign, balance, static and Solar System controls.

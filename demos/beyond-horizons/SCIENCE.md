@@ -1,4 +1,4 @@
-# Scientific provenance and integrity · Beyond Horizons v0.6.3
+# Scientific provenance and integrity · Beyond Horizons v0.7.0
 
 Source verification: 1 December 2026. This is an independent educational implementation, not a publication by the cited authors, ESA or Planck. Published findings do not constitute validation of this software.
 
@@ -42,3 +42,7 @@ Bibliographic metadata and relevant claims were checked using publisher records,
 ## Independence and scientific attribution
 
 Beyond Horizons is an independently developed scientific and educational demonstrator inspired by Davis and Lineweaver (2004) and other published cosmological research. Its numerical implementations, interactive experiments and explanatory visualisations are independent implementations. The project is not affiliated with, commissioned by, or endorsed by the cited authors, their institutions, the Astronomical Society of Australia or Cambridge University Press & Assessment. Copyright in the referenced publications remains with their respective rights holders.
+
+## Laboratory 07 · Hypothesis and radial acceleration
+
+Source: Carrera & Giulini (2010), DOI 10.1103/RevModPhys.82.169; author manuscript arXiv:0810.2712, equations (12a) and (15). For zero angular momentum, r̈ = −GM/r² + Kr, with K = H₀²(ΩΛ − Ωm/(2a³) − Ωr/a⁴). Units: SI. Magnitude crossing (GM/|K|)^(1/3) is cancellation only for K > 0. Static control K=H=0 retains Newtonian attraction and corresponds to the weak-field limit of a non-expanding isolated mass spacetime. H₁ is not a derived theory: the strict version assumes zero gravity without expansion; the broad version lacks quantitative predictions. Model comparison is not empirical falsification or statistical significance testing. Screening GM/(rc²)<0.001 and Hr/c<0.1 is conservative, not sufficient for validity. No mass profile, angular momentum, backreaction, nonlinear field solution or actual observational fit is implemented.
