@@ -1,0 +1,18 @@
+{
+  "name": "Beyond Horizons · Salmon of Doubt",
+  "short_name": "Beyond Horizons",
+  "description": "Six interactive scientific laboratories on cosmic expansion, light, horizons, cosmic microwave background radiation, observer perspectives and cosmic topology.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a111d",
+  "theme_color": "#0a111d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
