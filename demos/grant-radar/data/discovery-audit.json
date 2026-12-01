@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-11-30T16:56:39+00:00",
+  "generated_at": "2026-12-01T23:53:44+00:00",
   "engine": "hub-discovery-2.0",
   "discovery_degraded": false,
   "coverage_warning": null,
   "seed_count": 26,
   "seed_pages_attempted": 26,
   "seed_pages_failed": 6,
-  "links_seen": 4640,
+  "links_seen": 4633,
   "funding_like_links": 492,
   "candidate_fetches": 300,
-  "pending_review_count": 121,
+  "pending_review_count": 116,
   "status_counts": {
-    "pending_review": 121,
-    "suppressed_non_actionable": 45,
+    "pending_review": 116,
+    "suppressed_non_actionable": 50,
     "rejected": 3,
     "promoted": 3,
     "suppressed_existing": 10,
     "suppressed_stale": 5,
     "suppressed_generic_page": 5,
-    "suppressed_fetch_error": 58
+    "suppressed_fetch_error": 55
   },
   "candidate_type_counts": {
     "recurring_programme": 60,
-    "funding_call": 94,
+    "funding_call": 89,
     "scholarship": 21,
     "generic_funding_hub": 6,
-    "tender": 11,
-    "unknown": 58
+    "tender": 16,
+    "unknown": 55
   },
   "seeds": [
     {
@@ -125,7 +125,7 @@
       "url": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-6-food-bioeconomy-natural-resources-agriculture-and-environment_en",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 135,
+      "links_seen": 136,
       "funding_like_links": 48,
       "candidates_fetched": 48
     },
@@ -275,7 +275,7 @@
       "url": "https://www.gfz.de/karriere/stellenangebote",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 161,
+      "links_seen": 157,
       "funding_like_links": 0,
       "candidates_fetched": 0
     },
@@ -285,7 +285,7 @@
       "url": "https://www.gfz.de/karriere/stellenangebote/details/10891",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 161,
+      "links_seen": 157,
       "funding_like_links": 0,
       "candidates_fetched": 0
     }
