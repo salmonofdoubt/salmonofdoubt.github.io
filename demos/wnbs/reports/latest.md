@@ -1,6 +1,6 @@
-# Water NbS Story Radar · 2026-11-30
+# Water NbS Story Radar · 2026-12-02
 
-Generated: 2026-11-30T17:10:34.328420+00:00
+Generated: 2026-12-02T00:02:14.084668+00:00
 Candidates: 160 from 12 sources
 NDRT local case-study candidates imported: 6
 
@@ -212,7 +212,7 @@ URL: https://riverbasin.ie/public-meeting-on-water-quality-in-donegal/
 
 Angle: Riparian buffers and river corridors
 
-Freshness: Fresh item; suitable for current commentary if the source is credible.
+Freshness: Current enough for LinkedIn if the practical water hook is strong.
 
 Water signal: Strong water-quality/ecology signal detected. Evidence terms: surface water, water quality, river, rivers, lake, lakes, catchment.
 
