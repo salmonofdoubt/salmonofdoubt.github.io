@@ -31,7 +31,8 @@ window.D4B_CURRICULUM=Object.freeze({
     "Hybrid Intelligence, Corporate Storytelling and Entrepreneurial Communication",
     "AI, Corporate Training and Sustainable Human Skills",
     "Strategy and Leadership: Relational Influence and Behavioural Domains",
-    "Strategy and Leadership: Leadership Styles, Trade-offs and Context"
+    "Strategy and Leadership: Leadership Styles, Trade-offs and Context",
+    "Final recap: Lecturer examination hints and cross-topic revision"
   ],
   "DTR": [
     "Digital Transformation: An Overview",
@@ -11550,6 +11551,706 @@ window.D4B_QUESTIONS=Object.freeze([
     "reviewed_at": "2026-11-29",
     "original_moodle_key_checked": false,
     "original_lecture_transcript_checked": true
+  }
+},
+{
+  "id": "inn-recap-20261203-01",
+  "module": "INN",
+  "week": 12,
+  "topic": "Invention vs innovation",
+  "stem": "An invention is patented but never adopted. What is missing?",
+  "choices": [
+    "Implementation and realised value",
+    "Originality necessarily",
+    "A larger patent portfolio",
+    "Scientific discovery necessarily"
+  ],
+  "correct": 0,
+  "explanation": "The course formula stresses value through use or commercialisation.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-02",
+  "module": "INN",
+  "week": 12,
+  "topic": "Innovation typologies",
+  "stem": "A simpler, cheaper offer starts in an overlooked segment and later displaces established providers. Which type fits?",
+  "choices": [
+    "Incremental innovation",
+    "Routine process improvement",
+    "Radical innovation by definition",
+    "Disruptive innovation"
+  ],
+  "correct": 3,
+  "explanation": "Disruption concerns a market trajectory, not simply technological novelty.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-03",
+  "module": "INN",
+  "week": 12,
+  "topic": "STI vs DUI",
+  "stem": "An organisation combines laboratory R&D with learning from users and practical experience. Which modes?",
+  "choices": [
+    "Only STI",
+    "Only DUI",
+    "STI and DUI",
+    "Neither STI nor DUI"
+  ],
+  "correct": 2,
+  "explanation": "STI is codified science-based learning; DUI is experiential and interactive.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-04",
+  "module": "INN",
+  "week": 12,
+  "topic": "Prediction vs anticipation",
+  "stem": "A city explores several plausible climate futures rather than selecting one forecast. What is it doing?",
+  "choices": [
+    "Prediction of one outcome",
+    "Anticipation",
+    "Extrapolation only",
+    "Retrospective evaluation"
+  ],
+  "correct": 1,
+  "explanation": "Anticipation prepares for alternative futures.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-05",
+  "module": "INN",
+  "week": 12,
+  "topic": "VUCA vs BANI",
+  "stem": "Which expansion belongs to BANI?",
+  "choices": [
+    "Volatile, uncertain, complex, ambiguous",
+    "Brittle, anxious, nonlinear, incomprehensible",
+    "Balanced, adaptive, networked, intelligent",
+    "Brittle, ambiguous, normal, integrated"
+  ],
+  "correct": 1,
+  "explanation": "VUCA describes volatility, uncertainty, complexity and ambiguity; BANI adds the stated dimensions.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-06",
+  "module": "INN",
+  "week": 12,
+  "topic": "Complicated vs complex",
+  "stem": "Why is a multi-stakeholder AI rollout complex rather than merely complicated?",
+  "choices": [
+    "Actors adapt and interact, creating uncertain effects",
+    "It contains many steps but fixed predictable rules",
+    "It has a single measurable objective",
+    "It requires no feedback"
+  ],
+  "correct": 0,
+  "explanation": "Interdependencies and changing behaviour make outcomes uncertain.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-07",
+  "module": "INN",
+  "week": 12,
+  "topic": "Weak signals vs megatrends",
+  "stem": "Which contrast is correct?",
+  "choices": [
+    "Weak signals are long-term forces; megatrends are isolated anomalies",
+    "Both are necessarily predictions",
+    "Megatrends are always short-lived",
+    "Weak signals are early indications; megatrends are long-term structural forces"
+  ],
+  "correct": 3,
+  "explanation": "Horizon scanning identifies early signals alongside established patterns.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-08",
+  "module": "INN",
+  "week": 12,
+  "topic": "Divergent vs convergent",
+  "stem": "A team first generates 50 options and then selects three. Which sequence?",
+  "choices": [
+    "Convergence then divergence",
+    "Only vertical thinking",
+    "Divergence then convergence",
+    "Implementation then discovery"
+  ],
+  "correct": 2,
+  "explanation": "Divergence expands the solution space; convergence narrows it.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-09",
+  "module": "INN",
+  "week": 12,
+  "topic": "Lateral vs vertical",
+  "stem": "Which approach deliberately challenges an assumption to find an unconventional solution?",
+  "choices": [
+    "Vertical thinking",
+    "Routine execution",
+    "Lateral thinking",
+    "Linear extrapolation"
+  ],
+  "correct": 2,
+  "explanation": "Lateral thinking breaks established patterns; vertical thinking proceeds logically.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-10",
+  "module": "INN",
+  "week": 12,
+  "topic": "Acquisition vs application",
+  "stem": "A team first builds a mental model of a system, then intervenes and evaluates outcomes. Which sequence?",
+  "choices": [
+    "Application then acquisition",
+    "Knowledge acquisition then application",
+    "Only acquisition",
+    "Only application"
+  ],
+  "correct": 1,
+  "explanation": "The two phases continually inform each other.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-11",
+  "module": "INN",
+  "week": 12,
+  "topic": "Persuasive vs credible",
+  "stem": "A compelling corporate sustainability story has no independent evidence. What can be concluded?",
+  "choices": [
+    "It may persuade without being credible",
+    "Persuasion proves credibility",
+    "It is independently verified",
+    "Its promises are necessarily true"
+  ],
+  "correct": 0,
+  "explanation": "Credibility depends on evidence, not narrative effectiveness alone.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-12",
+  "module": "INN",
+  "week": 12,
+  "topic": "Transactional vs transformational",
+  "stem": "A leader develops followers through shared vision, intellectual stimulation and individual support. Which style?",
+  "choices": [
+    "Transactional",
+    "Autocratic",
+    "Laissez-faire",
+    "Transformational"
+  ],
+  "correct": 3,
+  "explanation": "Transformational leadership develops followers beyond negotiated rewards.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "p. 16, most tested distinctions",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-13",
+  "module": "INN",
+  "week": 12,
+  "topic": "Tarde and Rogers",
+  "stem": "Which author is associated with social imitation as a mechanism of innovation diffusion?",
+  "choices": [
+    "Kenneth Arrow",
+    "Keith Pavitt",
+    "Joseph Schumpeter",
+    "Gabriel Tarde"
+  ],
+  "correct": 3,
+  "explanation": "Tarde emphasises observing and imitating earlier adopters; Rogers formalises diffusion categories.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-14",
+  "module": "INN",
+  "week": 12,
+  "topic": "Entrepreneurial state",
+  "stem": "Which author emphasises public investment as a primary risk-taking driver of radical technologies?",
+  "choices": [
+    "Gabriel Tarde",
+    "Everett Rogers",
+    "Mariana Mazzucato",
+    "Edward de Bono"
+  ],
+  "correct": 2,
+  "explanation": "Mazzucato challenges the view that the state merely corrects market failures.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-15",
+  "module": "INN",
+  "week": 12,
+  "topic": "Pavitt taxonomy",
+  "stem": "Which set reproduces Pavitt’s four sector categories?",
+  "choices": [
+    "Innovators, adopters, majorities, laggards",
+    "Supplier-dominated, scale-intensive, specialised suppliers, science-based",
+    "Task, relation, change, boundary",
+    "Incremental, radical, disruptive, passive"
+  ],
+  "correct": 1,
+  "explanation": "Pavitt distinguishes sectoral sources and patterns of innovation.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-16",
+  "module": "INN",
+  "week": 12,
+  "topic": "Three lenses",
+  "stem": "Which three lenses does the recap attribute to Sundbo and Kochetkov?",
+  "choices": [
+    "Entrepreneurial, technological-economic, strategic",
+    "Cognitive, affective, social",
+    "Task, relation, boundary",
+    "Projected, plausible, preferable"
+  ],
+  "correct": 0,
+  "explanation": "The recap groups entrepreneurship, innovation systems and strategic innovation into three lenses.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-17",
+  "module": "INN",
+  "week": 12,
+  "topic": "Voros futures cone",
+  "stem": "Which category expresses a value judgement rather than likelihood?",
+  "choices": [
+    "Preferable",
+    "Probable",
+    "Projected",
+    "Plausible"
+  ],
+  "correct": 0,
+  "explanation": "Preferable asks which future is desirable and for whom.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-18",
+  "module": "INN",
+  "week": 12,
+  "topic": "Foresight moods",
+  "stem": "Which mood uses humour to make apparently impossible futures thinkable?",
+  "choices": [
+    "Optimism only",
+    "Pessimism only",
+    "Linear prediction",
+    "Irony and satire"
+  ],
+  "correct": 3,
+  "explanation": "The recap identifies optimism, pessimism and irony/satire as three moods.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-19",
+  "module": "INN",
+  "week": 12,
+  "topic": "EIC funding",
+  "stem": "Which trio represents European Innovation Council funding instruments?",
+  "choices": [
+    "Discover, Define, Develop",
+    "Frame, Scan, Imagine",
+    "Pathfinder, Transition, Accelerator",
+    "H1, H2, H3"
+  ],
+  "correct": 2,
+  "explanation": "These instruments cover different stages from research toward market.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-20",
+  "module": "INN",
+  "week": 12,
+  "topic": "Nilsson creative design",
+  "stem": "Which sequence moves from lower to higher novelty in the recap’s creative design taxonomy?",
+  "choices": [
+    "Original creation, imitation, transformation, variation, combination",
+    "Imitation, variation, combination, transformation, original creation",
+    "Fluency, flexibility, originality, elaboration",
+    "Discover, define, develop, deliver"
+  ],
+  "correct": 1,
+  "explanation": "Nilsson’s taxonomy distinguishes five levels of creative novelty.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-21",
+  "module": "INN",
+  "week": 12,
+  "topic": "Evidence ladder",
+  "stem": "Which order goes from weakest to strongest credibility evidence?",
+  "choices": [
+    "Independent verification, statements, costly actions, structure",
+    "Statements, structure, costly actions, independent verification",
+    "Structure, independent verification, statements, costly actions",
+    "Statements, independent verification, structure, costly actions"
+  ],
+  "correct": 1,
+  "explanation": "Independent verification is harder to fabricate than a pledge.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-22",
+  "module": "INN",
+  "week": 12,
+  "topic": "Dörner logic of failure",
+  "stem": "A manager takes a decision and never checks whether it works. Which failure is this?",
+  "choices": [
+    "Ballistic decision-making",
+    "Knowledge acquisition",
+    "Metacognitive monitoring",
+    "Reversible experimentation"
+  ],
+  "correct": 0,
+  "explanation": "Ballistic decisions neglect feedback and follow-up.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-23",
+  "module": "INN",
+  "week": 12,
+  "topic": "Sustainable skills",
+  "stem": "Which practice protects long-term capability while adopting AI?",
+  "choices": [
+    "Automate every task and measure output alone",
+    "Remove human judgement",
+    "Assume speed proves expertise",
+    "Use hints and preserve meaningful opportunities for practice and review"
+  ],
+  "correct": 3,
+  "explanation": "The recap distinguishes performance from capability and stresses learning-oriented design.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-24",
+  "module": "INN",
+  "week": 12,
+  "topic": "Good enough leader",
+  "stem": "The recap links the good-enough-leader analogy to which author?",
+  "choices": [
+    "Everett Rogers",
+    "Joseph Schumpeter",
+    "Bruno Bettelheim",
+    "Edward de Bono"
+  ],
+  "correct": 2,
+  "explanation": "The analogy stresses consistency, responsibility and realistic expectations rather than perfection.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-25",
+  "module": "INN",
+  "week": 12,
+  "topic": "Cross-topic recombination",
+  "stem": "Which pair illustrates the same cross-topic principle of recombination?",
+  "choices": [
+    "VUCA and transactional rewards",
+    "Evidence ladder and BANI",
+    "Schumpeter’s new combinations and the adjacent possible",
+    "Laissez-faire and horizon scanning"
+  ],
+  "correct": 2,
+  "explanation": "Both view innovation as building new possibilities from existing elements.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-26",
+  "module": "INN",
+  "week": 12,
+  "topic": "Cross-topic human judgement",
+  "stem": "Which sequence links human judgement across Topics 3–5?",
+  "choices": [
+    "Pavitt taxonomy, VUCA, autocratic leadership",
+    "Centaur model, metacognition, sustainable skills",
+    "Creative destruction, futures cone, nudge",
+    "EIC funding, storytelling, feedback sandwich"
+  ],
+  "correct": 1,
+  "explanation": "The recap explicitly connects complementary human–AI work, oversight and sustaining expertise.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-27",
+  "module": "INN",
+  "week": 12,
+  "topic": "Cross-topic reframing",
+  "stem": "Which pair links question reframing and the problem-space stage of design?",
+  "choices": [
+    "Futures thinking and Double Diamond",
+    "Creative destruction and discounting",
+    "Transactional leadership and diffusion",
+    "Evidence ladder and Pavitt taxonomy"
+  ],
+  "correct": 0,
+  "explanation": "Both stress defining the right problem before developing solutions.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+  }
+},
+{
+  "id": "inn-recap-20261203-28",
+  "module": "INN",
+  "week": 12,
+  "topic": "Cross-topic complexity",
+  "stem": "Which combination shows complexity across Topics 2, 4 and 6?",
+  "choices": [
+    "Patents, tokens, feedback sandwich",
+    "Commercialisation, nudging, diffusion",
+    "Pavitt, Nilsson, Arrow",
+    "Complex systems, complex problem solving, situational leadership"
+  ],
+  "correct": 3,
+  "explanation": "The same uncertainty and interdependence require adaptive problem solving and contextual leadership.",
+  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+  "origin": "booklet-derived",
+  "verification": "pending",
+  "evidence": {
+    "source": "Innovation recap (3 December 2026)",
+    "originalMaterialChecked": true,
+    "reviewed_at": "2026-12-03",
+    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
   }
 }
 ]);
