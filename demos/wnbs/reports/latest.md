@@ -1,6 +1,6 @@
-# Water NbS Story Radar · 2026-12-02
+# Water NbS Story Radar · 2026-12-03
 
-Generated: 2026-12-02T00:02:14.084668+00:00
+Generated: 2026-12-03T05:18:23.945198+00:00
 Candidates: 160 from 12 sources
 NDRT local case-study candidates imported: 6
 
@@ -8,7 +8,105 @@ Editorial lens: practical measures that improve surface water quality, aquatic e
 
 ## Editorial picks to consider
 
-### 1. Minister O’Sullivan launches new campaign celebrating West Cork’s Blue Dot waters
+### 1. Global Wetland Watch to Launch New Wetland Monitoring Platform
+
+Score: 100 · excellent · Source: Catchments.ie
+
+URL: https://www.catchments.ie/global-wetland-watch-to-launch-new-wetland-monitoring-platform/
+
+Angle: WFD, monitoring and evidence
+
+Freshness: Fresh item; suitable for current commentary if the source is credible.
+
+Water signal: Strong water-quality/ecology signal detected. Evidence terms: catchment, water framework directive, wfd, ecological status, wetland, wetlands.
+
+Practical signal: Practical delivery signal detected. Evidence terms: measures, monitoring, design.
+
+Brand fit: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
+
+Summary: A new platform designed to help map, monitor and understand wetlands around the world will be officially launched on 2 […] The post Global Wetland Watch to Launch New Wetland Monitoring Platform appeared first on Catchments.ie .
+
+LinkedIn draft:
+
+A practical Water NbS signal for Ireland.
+
+Global Wetland Watch to Launch New Wetland Monitoring Platform
+
+This caught my attention because it connects land management with what ultimately matters in a catchment: cleaner surface water, healthier aquatic ecology, and better conditions for water-related biodiversity.
+
+For me, the useful question is not simply whether a project is green or nature-based. The useful question is whether it changes a pressure pathway.
+
+What I would look for:
+• pressure reduced: nutrients, sediment, runoff, hydromorphological alteration, or habitat fragmentation
+• catchment position: source area, pathway, riparian zone, floodplain, wetland, drain, stream, or receiving water
+• practical intervention: buffer, wetland, pond, SuDS feature, peatland rewetting, river restoration, fencing, planting, or flow attenuation
+• monitoring evidence: chemistry, sediment, flow, macroinvertebrates, fish, habitat condition, or ecological status
+• repeatability: whether this can be maintained and applied elsewhere in Ireland
+
+My take: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
+
+This is where Nature-based Solutions become serious: not as decorative greening, but as practical catchment infrastructure that supports water quality, ecology, and biodiversity.
+
+Source:
+Catchments.ie. (2026-12-02). Global Wetland Watch to Launch New Wetland Monitoring Platform.
+https://www.catchments.ie/global-wetland-watch-to-launch-new-wetland-monitoring-platform/
+
+#NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
+
+Decision: [ ] pick  [ ] watch  [ ] reject
+
+---
+
+### 2. Ripple Effect – Issue 4 – Winter 2026
+
+Score: 100 · excellent · Source: Local Authority Waters Programme
+
+URL: https://riverbasin.ie/ripple-effect-issue-4-winter-2026/
+
+Angle: Urban SuDS and rainwater quality
+
+Freshness: Fresh item; suitable for current commentary if the source is credible.
+
+Water signal: Strong water-quality/ecology signal detected. Evidence terms: surface water, catchment.
+
+Practical signal: Practical delivery signal detected. Evidence terms: nature-based surface water management, surface water management, measures, community.
+
+Brand fit: Strong fit when framed around pollutant load reduction, runoff control, river protection, and maintainable street-scale design.
+
+Summary: Potential water-NbS item detected from source title. Matched terms include: surface water, catchment, nature-based surface water management, surface water management, measures, community.
+
+LinkedIn draft:
+
+A practical Water NbS signal for Ireland.
+
+Ripple Effect – Issue 4 – Winter 2026
+
+This caught my attention because it connects land management with what ultimately matters in a catchment: cleaner surface water, healthier aquatic ecology, and better conditions for water-related biodiversity.
+
+For me, the useful question is not simply whether a project is green or nature-based. The useful question is whether it changes a pressure pathway.
+
+What I would look for:
+• pressure reduced: nutrients, sediment, runoff, hydromorphological alteration, or habitat fragmentation
+• catchment position: source area, pathway, riparian zone, floodplain, wetland, drain, stream, or receiving water
+• practical intervention: buffer, wetland, pond, SuDS feature, peatland rewetting, river restoration, fencing, planting, or flow attenuation
+• monitoring evidence: chemistry, sediment, flow, macroinvertebrates, fish, habitat condition, or ecological status
+• repeatability: whether this can be maintained and applied elsewhere in Ireland
+
+My take: Strong fit when framed around pollutant load reduction, runoff control, river protection, and maintainable street-scale design.
+
+This is where Nature-based Solutions become serious: not as decorative greening, but as practical catchment infrastructure that supports water quality, ecology, and biodiversity.
+
+Source:
+Local Authority Waters Programme. (2026-12-02). Ripple Effect – Issue 4 – Winter 2026.
+https://riverbasin.ie/ripple-effect-issue-4-winter-2026/
+
+#NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
+
+Decision: [ ] pick  [ ] watch  [ ] reject
+
+---
+
+### 3. Minister O’Sullivan launches new campaign celebrating West Cork’s Blue Dot waters
 
 Score: 100 · excellent · Source: Local Authority Waters Programme
 
@@ -57,7 +155,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 2. Research 522: HydroDARE: Detection and Attribution of Change in Hydrological Series
+### 4. Research 522: HydroDARE: Detection and Attribution of Change in Hydrological Series
 
 Score: 100 · excellent · Source: Catchments.ie
 
@@ -106,7 +204,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 3. Catchments Newsletter Series – Stranooden Group Water Scheme, Protecting Water at Source
+### 5. Catchments Newsletter Series – Stranooden Group Water Scheme, Protecting Water at Source
 
 Score: 100 · excellent · Source: Catchments.ie
 
@@ -155,7 +253,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 4. Community Water Development Fund 2027 opens for applications
+### 6. Community Water Development Fund 2027 opens for applications
 
 Score: 100 · excellent · Source: Local Authority Waters Programme
 
@@ -163,7 +261,7 @@ URL: https://riverbasin.ie/community-water-development-fund-2027-opens-for-appli
 
 Angle: Riparian buffers and river corridors
 
-Freshness: Fresh item; suitable for current commentary if the source is credible.
+Freshness: Current enough for LinkedIn if the practical water hook is strong.
 
 Water signal: Strong water-quality/ecology signal detected. Evidence terms: surface water, water quality, river, catchment.
 
@@ -204,7 +302,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 5. Public meeting on water quality in Donegal
+### 7. Public meeting on water quality in Donegal
 
 Score: 100 · excellent · Source: Local Authority Waters Programme
 
@@ -253,7 +351,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 6. A Guide for Community Groups Working with Water, Biodiversity and Climate Change
+### 8. A Guide for Community Groups Working with Water, Biodiversity and Climate Change
 
 Score: 100 · excellent · Source: Catchments.ie
 
@@ -302,7 +400,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 7. Public Meetings Announced on Water Quality in Kilkenny
+### 9. Public Meetings Announced on Water Quality in Kilkenny
 
 Score: 100 · excellent · Source: Local Authority Waters Programme
 
@@ -351,7 +449,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 8. Farmers take action on Giant Hogweed and water quality at Cappawhite training event
+### 10. Farmers take action on Giant Hogweed and water quality at Cappawhite training event
 
 Score: 100 · excellent · Source: Catchments.ie
 
@@ -400,7 +498,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 9. Minister Christopher O’Sullivan launches practical guide helping communities protect water quality, biodiversity and tackle climate change
+### 11. Minister Christopher O’Sullivan launches practical guide helping communities protect water quality, biodiversity and tackle climate change
 
 Score: 100 · excellent · Source: Local Authority Waters Programme
 
@@ -449,7 +547,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 10. Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment
+### 12. Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment
 
 Score: 100 · excellent · Source: EPA Ireland News Releases
 
@@ -491,104 +589,6 @@ This is where Nature-based Solutions become serious: not as decorative greening,
 Source:
 EPA Ireland News Releases. (2026-11-04). Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment.
 https://www.epa.ie/news-releases/news-releases-2026/poor-management-of-wastewater-treatment-plants-by-uisce-eireann-continues-to-harm-our-environment.php
-
-#NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
-
-Decision: [ ] pick  [ ] watch  [ ] reject
-
----
-
-### 11. GLOBE Ireland River Ecosystem Campaign 2027
-
-Score: 100 · excellent · Source: Catchments.ie
-
-URL: https://www.catchments.ie/globe-ireland-river-ecosystem-campaign-2027/
-
-Angle: WFD, monitoring and evidence
-
-Freshness: Current enough for LinkedIn if the practical water hook is strong.
-
-Water signal: Strong water-quality/ecology signal detected. Evidence terms: river, catchment, water framework directive, wfd, ecological status.
-
-Practical signal: Practical delivery signal detected. Evidence terms: measures, monitoring.
-
-Brand fit: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
-
-Summary: Registration is now open for the GLOBE Ireland River Ecosystem Campaign 2027. Open to primary and secondary schools nationwide, this […] The post GLOBE Ireland River Ecosystem Campaign 2027 appeared first on Catchments.ie .
-
-LinkedIn draft:
-
-A practical Water NbS signal for Ireland.
-
-GLOBE Ireland River Ecosystem Campaign 2027
-
-This caught my attention because it connects land management with what ultimately matters in a catchment: cleaner surface water, healthier aquatic ecology, and better conditions for water-related biodiversity.
-
-For me, the useful question is not simply whether a project is green or nature-based. The useful question is whether it changes a pressure pathway.
-
-What I would look for:
-• pressure reduced: nutrients, sediment, runoff, hydromorphological alteration, or habitat fragmentation
-• catchment position: source area, pathway, riparian zone, floodplain, wetland, drain, stream, or receiving water
-• practical intervention: buffer, wetland, pond, SuDS feature, peatland rewetting, river restoration, fencing, planting, or flow attenuation
-• monitoring evidence: chemistry, sediment, flow, macroinvertebrates, fish, habitat condition, or ecological status
-• repeatability: whether this can be maintained and applied elsewhere in Ireland
-
-My take: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
-
-This is where Nature-based Solutions become serious: not as decorative greening, but as practical catchment infrastructure that supports water quality, ecology, and biodiversity.
-
-Source:
-Catchments.ie. (2026-11-04). GLOBE Ireland River Ecosystem Campaign 2027.
-https://www.catchments.ie/globe-ireland-river-ecosystem-campaign-2027/
-
-#NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
-
-Decision: [ ] pick  [ ] watch  [ ] reject
-
----
-
-### 12. WiseWater Academy: Connecting People, Wellbeing and Water
-
-Score: 100 · excellent · Source: Catchments.ie
-
-URL: https://www.catchments.ie/wisewater-academy-connecting-people-wellbeing-and-water/
-
-Angle: WFD, monitoring and evidence
-
-Freshness: Current enough for LinkedIn if the practical water hook is strong.
-
-Water signal: Strong water-quality/ecology signal detected. Evidence terms: catchment, water framework directive, wfd, ecological status.
-
-Practical signal: Practical delivery signal detected. Evidence terms: measures, monitoring, community.
-
-Brand fit: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
-
-Summary: WiseWater Academy is a cork-based education and community initiative that explores the connections between water, wellbeing and the natural environment. […] The post WiseWater Academy: Connecting People, Wellbeing and Water appeared first on Catchments.ie .
-
-LinkedIn draft:
-
-A practical Water NbS signal for Ireland.
-
-WiseWater Academy: Connecting People, Wellbeing and Water
-
-This caught my attention because it connects land management with what ultimately matters in a catchment: cleaner surface water, healthier aquatic ecology, and better conditions for water-related biodiversity.
-
-For me, the useful question is not simply whether a project is green or nature-based. The useful question is whether it changes a pressure pathway.
-
-What I would look for:
-• pressure reduced: nutrients, sediment, runoff, hydromorphological alteration, or habitat fragmentation
-• catchment position: source area, pathway, riparian zone, floodplain, wetland, drain, stream, or receiving water
-• practical intervention: buffer, wetland, pond, SuDS feature, peatland rewetting, river restoration, fencing, planting, or flow attenuation
-• monitoring evidence: chemistry, sediment, flow, macroinvertebrates, fish, habitat condition, or ecological status
-• repeatability: whether this can be maintained and applied elsewhere in Ireland
-
-My take: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
-
-This is where Nature-based Solutions become serious: not as decorative greening, but as practical catchment infrastructure that supports water quality, ecology, and biodiversity.
-
-Source:
-Catchments.ie. (2026-11-03). WiseWater Academy: Connecting People, Wellbeing and Water.
-https://www.catchments.ie/wisewater-academy-connecting-people-wellbeing-and-water/
 
 #NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
 
