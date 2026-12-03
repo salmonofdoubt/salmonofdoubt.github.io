@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "last_checked_at": "2026-11-28T15:39:25.006Z",
-  "last_consolidated_at": "2026-11-27T11:32:55.986Z",
-  "last_question_bank_change_at": "2026-11-27T11:32:55.986Z",
-  "content_fingerprint": "8134af7bb7ca00e81f045c39d4057e43f0d74fa46b9ccd2be9d0ec837d16a81d",
-  "content_changed": false,
-  "bank_fingerprint": "82ccec7139374de705737761c978ce94bdec2eb08292bee0a019d73e83395e3f",
-  "question_count": 272,
+  "last_checked_at": "2026-12-03T19:26:30.440Z",
+  "last_consolidated_at": "2026-12-03T19:26:30.440Z",
+  "last_question_bank_change_at": "2026-12-03T19:26:30.440Z",
+  "content_fingerprint": "578c4e81a8a51850c94b4ac4748e5c7b0aa2bb4e1bff5f48d4ee716542b47721",
+  "content_changed": true,
+  "bank_fingerprint": "3ba0d8beba22caaa7427201e872d32adac048458d85ffb2a160578a87a9ef51c",
+  "question_count": 314,
   "question_status": {
     "verified": 215,
-    "pending": 57,
+    "pending": 99,
     "flagged": 0
   },
   "course_alignment": {
-    "supported": 231,
+    "supported": 245,
     "qualified": 2,
-    "notReviewed": 39
+    "notReviewed": 67
   },
   "by_week": {
     "GEN:1": 5,
@@ -54,14 +54,16 @@
     "DTR:8": 8,
     "DTR:9": 8,
     "DTR:10": 8,
-    "DTR:11": 8
+    "DTR:11": 8,
+    "INN:11": 14,
+    "INN:12": 28
   },
   "uncovered_weeks": [],
   "new_questions_ingested": 0,
   "ingestion_tracking": {
-    "updated_at": "2026-11-28T15:39:25.006Z",
-    "last_automated_check_at": "2026-11-28T15:39:22.796Z",
-    "last_automation_ingest_at": "2026-11-28T15:39:24.926Z",
+    "updated_at": "2026-12-03T19:26:30.440Z",
+    "last_automated_check_at": "2026-12-03T19:26:28.391Z",
+    "last_automation_ingest_at": "2026-12-03T19:26:30.359Z",
     "last_automation_ingested_count": 0,
     "last_automation_added_ids": [],
     "staged_candidate_count": 104,

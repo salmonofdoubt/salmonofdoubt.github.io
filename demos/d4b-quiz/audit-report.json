@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-11-28T15:39:24.969Z",
-  "count": 272,
-  "bank_fingerprint": "82ccec7139374de705737761c978ce94bdec2eb08292bee0a019d73e83395e3f",
+  "checked_at": "2026-12-03T19:26:30.402Z",
+  "count": 314,
+  "bank_fingerprint": "3ba0d8beba22caaa7427201e872d32adac048458d85ffb2a160578a87a9ef51c",
   "statuses": {
     "verified": 215,
-    "pending": 57,
+    "pending": 99,
     "flagged": 0
   },
   "course_alignment": {
-    "supported": 231,
+    "supported": 245,
     "qualified": 2,
-    "notReviewed": 39
+    "notReviewed": 67
   },
   "by_week": {
     "GEN:1": 5,
@@ -49,7 +49,9 @@
     "DTR:8": 8,
     "DTR:9": 8,
     "DTR:10": 8,
-    "DTR:11": 8
+    "DTR:11": 8,
+    "INN:11": 14,
+    "INN:12": 28
   },
   "uncovered_weeks": [],
   "structural_errors": [],

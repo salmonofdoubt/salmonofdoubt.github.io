@@ -1,4 +1,4 @@
-const CACHE_NAME = 'salmon-d4b-evidence-quiz-revision-dropdown-20261203-22';
+const CACHE_NAME = 'salmon-d4b-evidence-quiz-bank-3ba0d8beba';
 const APP_SHELL = [
   './',
   './index.html',
@@ -9,7 +9,7 @@ const APP_SHELL = [
   './manifest.webmanifest',
   './icon.svg',
   './quiz.css?v=notice-20261121-14',
-  './questions.js?v=inno-w12-recap-20261203-19',
+  './questions.js?v=bank-3ba0d8beba',
   './moodle-genai-w1-w6-20261121.js?v=1',
   './moodle-inno-w1-w10-20261121.js?v=2',
   './moodle-inno-w11-t6-quiz2-20261128.js?v=1',
