@@ -12278,5 +12278,4 @@ window.D4B_QUESTIONS=Object.freeze([
       "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
     }
   }
-]
 ]);
