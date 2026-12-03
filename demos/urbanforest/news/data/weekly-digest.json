@@ -1,66 +1,100 @@
 {
-  "generated_at": "2026-12-02T00:13:13.345897+00:00",
-  "latest_generated_at": "2026-12-02T00:13:13.250114+00:00",
+  "generated_at": "2026-12-03T05:30:22.234146+00:00",
+  "latest_generated_at": "2026-12-03T05:30:22.126377+00:00",
   "title": "UrbanForest weekly practical digest",
   "summary": "Top practical signals for urban forest and UrbanForest delivery, funding, evidence, maintenance, and communication.",
   "lane_counts": {
-    "ireland-urban-forest-practice": 21,
-    "funding-opportunities": 18,
-    "research-evidence": 49,
-    "design-maintenance-risk": 2,
+    "ireland-urban-forest-practice": 13,
+    "funding-opportunities": 20,
+    "research-evidence": 53,
+    "design-maintenance-risk": 4,
     "transferable-urbanforest-practice": 2
   },
   "top_benefit_categories": [
     {
       "benefit": "Biodiversity / habitat",
-      "count": 36
-    },
-    {
-      "benefit": "Funding / grants",
-      "count": 25
+      "count": 40
     },
     {
       "benefit": "Tree survival / maintenance",
-      "count": 25
+      "count": 29
+    },
+    {
+      "benefit": "Funding / grants",
+      "count": 28
     },
     {
       "benefit": "Urban heat / shade",
-      "count": 22
-    },
-    {
-      "benefit": "School / education",
-      "count": 20
-    },
-    {
-      "benefit": "Community stewardship",
-      "count": 19
+      "count": 23
     },
     {
       "benefit": "Monitoring / evaluation",
+      "count": 19
+    },
+    {
+      "benefit": "Community stewardship",
       "count": 18
     },
     {
       "benefit": "Stormwater / SuDS",
-      "count": 16
+      "count": 17
     },
     {
       "benefit": "Wellbeing / health",
       "count": 13
     },
     {
-      "benefit": "Urban forest / NbS",
-      "count": 11
+      "benefit": "School / education",
+      "count": 12
     },
     {
       "benefit": "Planning / policy",
-      "count": 8
+      "count": 12
     },
     {
       "benefit": "Risk / safety",
-      "count": 7
+      "count": 9
+    },
+    {
+      "benefit": "Soil health",
+      "count": 9
     }
   ],
   "items": [
+    {
+      "id": "acc7517efc45ad0b",
+      "title": "Funding watch: Google News: school garden tree funding Ireland",
+      "url": "https://news.google.com/rss/search?q=%28school%20garden%20OR%20school%20trees%20OR%20school%20biodiversity%20OR%20outdoor%20classroom%29%20%28grant%20OR%20funding%20OR%20scheme%20OR%20award%29%20Ireland&hl=en-IE&gl=IE&ceid=IE:en",
+      "section": "funding-opportunities",
+      "source_name": "Google News: school garden tree funding Ireland",
+      "published": null,
+      "score": 100,
+      "practical_score": 161.0,
+      "benefit_categories": [
+        "Biodiversity / habitat",
+        "School / education",
+        "Community stewardship",
+        "Tree survival / maintenance",
+        "Funding / grants",
+        "Monitoring / evaluation"
+      ],
+      "local_relevance": {
+        "score": 26,
+        "label": "Strong Ireland relevance",
+        "matched_terms": [
+          "ireland",
+          "school"
+        ]
+      },
+      "opportunity_fit": {
+        "fit": "High",
+        "score": 97,
+        "eligible_hint": "Check fit for schools, community groups, universities, local authorities, NGOs, biodiversity projects, monitoring, or maintenance.",
+        "action_needed": "Check deadline, lead applicant, match funding, eligible costs, and whether maintenance or monitoring can be funded."
+      },
+      "research_use_type": "Review / evidence synthesis",
+      "urbanforest_relevance": "Opportunity signal: may help fund biodiversity / habitat, school / education, community stewardship, school/community planting, monitoring, maintenance, or UrbanForest delivery."
+    },
     {
       "id": "54c7447c1fa8e4d6",
       "title": "Funding watch: Community Foundation Ireland Grants",
@@ -122,37 +156,6 @@
       "urbanforest_relevance": "Maintenance signal: useful because urban forests succeed or fail through watering, aftercare, replacement planting, soil care, and stewardship after launch."
     },
     {
-      "id": "04d23228324de796",
-      "title": "Double national success for Ramsgrange Community School at Nature Hero Awards - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcWRwRnExZk9TNENUU3AxcFpRZEE1VFVhczJQd3hqNHkyRlVNWjZKSmlteWQxd1VhWEJZSUJBeEZoYWUzc0NsZjk5M0J0Ykl1NWlJVnNXemI2Q3VSRXp3SnJkaThZMWVHVnowN1dJS2FYX3hZQlcwNTROUG56Q3pJLWlfWHZkQWtXX3RremlxRW5TVklhaUV5LVdtd2ZmX1FRblNCZEc1NkQwUHdWRXpVb0pWa19xLVBLaE1MSjh6YTByNGlMNFJaMm45UnRJN0Y0ZHc?oc=5",
-      "section": "funding-opportunities",
-      "source_name": "Google News: school garden tree funding Ireland",
-      "published": "2026-09-22",
-      "score": 91,
-      "practical_score": 141.0,
-      "benefit_categories": [
-        "School / education",
-        "Community stewardship",
-        "Funding / grants"
-      ],
-      "local_relevance": {
-        "score": 24,
-        "label": "Strong Ireland relevance",
-        "matched_terms": [
-          "irish",
-          "school"
-        ]
-      },
-      "opportunity_fit": {
-        "fit": "High",
-        "score": 87,
-        "eligible_hint": "Check fit for schools, community groups, universities, local authorities, NGOs, biodiversity projects, monitoring, or maintenance.",
-        "action_needed": "Check deadline, lead applicant, match funding, eligible costs, and whether maintenance or monitoring can be funded."
-      },
-      "research_use_type": null,
-      "urbanforest_relevance": "Opportunity signal: may help fund school / education, community stewardship, funding / grants, school/community planting, monitoring, maintenance, or UrbanForest delivery."
-    },
-    {
       "id": "c3b846abd3021b59",
       "title": "Comparative growth, biodiversity and cooling effects of native and adaptive Miyawaki microforests and a constructed wetland in a urban park (Reggio Emilia, Italy)",
       "url": "https://doi.org/10.1007/s11252-026-02066-5",
@@ -181,37 +184,6 @@
       },
       "research_use_type": "Monitoring method",
       "urbanforest_relevance": "Opportunity signal: may help fund urban heat / shade, biodiversity / habitat, tree survival / maintenance, school/community planting, monitoring, maintenance, or UrbanForest delivery."
-    },
-    {
-      "id": "6f4e0ae82572a3f1",
-      "title": "New Ross School Wins National Pollinator Award for Community Wildflower Project - South East Radio",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORlIteGpqajlCVE1EcXZCUnQ3TXpfeS1hVEpiVjFFVUVoVDZtcW9UZ3lHcmZ1NmtiNy1KM3NmRjdrRDJraEhUUTQyZXVqc3dwcXRjWjlzZTBzMVlSVjR4a0RpR2Z5ZkZEeTlENnFsZWFpOGwzSzNYaTEyOVBfZ0tkSmFHczBsOTBiUTlzb0RCeTB1V0xmeU56a1VSY3dyRDdtalNtMXJtemxWUjJYRjI3OGZtdGFuYWQ0QWxMT3VZV0k?oc=5",
-      "section": "funding-opportunities",
-      "source_name": "Google News: school garden tree funding Ireland",
-      "published": "2026-06-08",
-      "score": 86,
-      "practical_score": 133.0,
-      "benefit_categories": [
-        "Biodiversity / habitat",
-        "School / education",
-        "Community stewardship",
-        "Funding / grants"
-      ],
-      "local_relevance": {
-        "score": 8,
-        "label": "Transferable relevance",
-        "matched_terms": [
-          "school"
-        ]
-      },
-      "opportunity_fit": {
-        "fit": "High",
-        "score": 77,
-        "eligible_hint": "Check fit for schools, community groups, universities, local authorities, NGOs, biodiversity projects, monitoring, or maintenance.",
-        "action_needed": "Check deadline, lead applicant, match funding, eligible costs, and whether maintenance or monitoring can be funded."
-      },
-      "research_use_type": "Biodiversity evidence",
-      "urbanforest_relevance": "Opportunity signal: may help fund biodiversity / habitat, school / education, community stewardship, school/community planting, monitoring, maintenance, or UrbanForest delivery."
     },
     {
       "id": "073b2523d843a620",
@@ -334,6 +306,29 @@
       },
       "opportunity_fit": null,
       "research_use_type": "Monitoring method",
+      "urbanforest_relevance": "Maintenance signal: useful because urban forests succeed or fail through watering, aftercare, replacement planting, soil care, and stewardship after launch."
+    },
+    {
+      "id": "619ef0e33ca25d2e",
+      "title": "The beloved Davis tree canopy needs a lot of maintenance. The city is falling behind - Abridged – PBS KVIE",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XZld0UDFuUDgtOXBKUWhtYmpkbnRacDJTZjFKLUQyN3ZIZkpJNEdaZFVOd1VLalhhaDk3UlUyWVFvXzlZV3ZQTmpuVEY5OW0zZkhzNWNjZDctUFRL?oc=5",
+      "section": "design-maintenance-risk",
+      "source_name": "Google News: urban forest survival and maintenance",
+      "published": "2026-09-08",
+      "score": 96,
+      "practical_score": 126.0,
+      "benefit_categories": [
+        "Urban heat / shade",
+        "Tree survival / maintenance",
+        "Risk / safety"
+      ],
+      "local_relevance": {
+        "score": 0,
+        "label": "Transferable relevance",
+        "matched_terms": []
+      },
+      "opportunity_fit": null,
+      "research_use_type": "Survival / maintenance evidence",
       "urbanforest_relevance": "Maintenance signal: useful because urban forests succeed or fail through watering, aftercare, replacement planting, soil care, and stewardship after launch."
     }
   ]
