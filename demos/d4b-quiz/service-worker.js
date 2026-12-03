@@ -1,14 +1,15 @@
-const CACHE_NAME = 'salmon-d4b-evidence-quiz-session-save-20261129-18';
+const CACHE_NAME = 'salmon-d4b-evidence-quiz-inno-w12-flashcards-20261203-20';
 const APP_SHELL = [
   './',
   './index.html',
+  './innovation-flashcards.html',
   './styles.css?v=20261009-1',
   './app.js?v=20261008-5',
   './site-config.js?v=20261008-5',
   './manifest.webmanifest',
   './icon.svg',
   './quiz.css?v=notice-20261121-14',
-  './questions.js?v=inno-w11-lesson2-20261129-17',
+  './questions.js?v=inno-w12-recap-20261203-19',
   './moodle-genai-w1-w6-20261121.js?v=1',
   './moodle-inno-w1-w10-20261121.js?v=2',
   './moodle-inno-w11-t6-quiz2-20261128.js?v=1',
@@ -16,7 +17,7 @@ const APP_SHELL = [
   './moodle-dtr-t5-20261121.js?v=1',
   './mock-genai-20261119.js?v=20261119-1',
   './concept-groups-20261119.js?v=1',
-  './quiz.js?v=session-save-20261129-18',
+  './quiz.js?v=inno-w12-recap-20261203-19',
   './refresh.js?v=ledger-20261010-v1'
 ];
 
@@ -42,8 +43,10 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     fetch(event.request)
       .then((response) => {
-        const copy = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+        if (response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+        }
         return response;
       })
       .catch(async () => {
