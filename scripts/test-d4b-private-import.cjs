@@ -7,7 +7,7 @@ const path=require('node:path');
 const source=fs.readFileSync(path.join(__dirname,'../demos/d4b-quiz/quiz.js'),'utf8');
 
 function harness(){
- const elements=new Map(),storage=new Map();
+ const elements=new Map(),storage=new Map(),opened=[];
  const create=id=>{
   const el={id,value:'all',textContent:'',files:[],handlers:{},style:{},title:'',
    disabled:false,children:[],options:[],
@@ -17,6 +17,7 @@ function harness(){
    setAttribute(){},scrollIntoView(){},
   };
   if(id==='count')el.value='all';
+  if(id==='source'){el.value='moodle';el.options=['moodle','cram','practice','full','mock-A','mock-B','mock-C'].map(value=>({value,remove(){el.options=el.options.filter(o=>o!==this)}}));el.add=o=>{o.remove=()=>{el.options=el.options.filter(x=>x!==o)};el.options.push(o)}}
   return el;
  };
  const $=id=>{if(!elements.has(id))elements.set(id,create(id));return elements.get(id)};
@@ -26,15 +27,15 @@ function harness(){
   removeItem:key=>storage.delete(key)
  };
  const environment={
-  window:{D4B_QUESTIONS:[],D4B_CURRICULUM:{GEN:['Introduction'],AIB:['One','Two','Three','Four','Five'],INN:['One'],DTR:['One']}},
-  document:{getElementById:$},
+  window:{addEventListener(){},open(...args){opened.push(args)},D4B_QUESTIONS:[],D4B_CURRICULUM:{GEN:['Introduction'],AIB:['One','Two','Three','Four','Five'],INN:['One'],DTR:['One']}},
+  document:{getElementById:$,addEventListener(){}},
   localStorage:storageAPI,
   Option:function(label,value){return {label,value}},
   console,Date,Math,JSON,Set,Map,Number,String,Array,
   confirm:()=>true
  };
  vm.runInNewContext(source,environment,{filename:'quiz.js'});
- return {el:$,storage,async load(name,payload,type='application/json'){
+ return {el:$,storage,opened,async load(name,payload,type='application/json'){
   const data=typeof payload==='string'?payload:JSON.stringify(payload);
   const input=$('officialImport');
   input.files=[{name,size:Buffer.byteLength(data),type,text:async()=>data}];
@@ -51,6 +52,13 @@ const item={
 };
 (async()=>{
  const t=harness();
+ t.el('module').value='INN';t.el('module').handlers.change();
+ assert.ok(t.el('source').options.some(o=>o.value==='revision-INN'),'Innovation revision option missing');
+ const prior=t.el('source').value;t.el('source').value='revision-INN';t.el('source').handlers.change();
+ assert.equal(t.opened[0][0],'./innovation-flashcards.html');assert.equal(t.el('source').value,prior);
+ t.el('module').value='GEN';t.el('module').handlers.change();
+ assert.ok(!t.el('source').options.some(o=>o.value==='revision-INN'),'Innovation revision leaked into GEN');
+
  assert.match(await t.load('quiz_recovery_inventory.json',{records:[{week:5}]}),/recovery inventory/);
  assert.equal(t.storage.size,0,'inventory must not write private data');
  assert.match(await t.load('D4B_Private_Quiz_Recovery.zip','not json','application/zip'),/ZIP archive/);
