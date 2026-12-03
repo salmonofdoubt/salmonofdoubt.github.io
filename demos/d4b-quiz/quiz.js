@@ -99,6 +99,18 @@ function sourceMatches(q){
 }
 function sourcePriority(q){if(q.verification==='official-key-confirmed')return 0;if(isOfficial(q))return 1;if(isMock(q))return 4;return q.verification==='verified'?2:3}
 function evidenceStatus(q){return isMock(q)?'Supplied mock answer key; unofficial and not independently verified':q.verification==='verified'?'Independently checked':q.verification==='official-key-confirmed'?'Official Moodle key confirmed':isOfficial(q)?'Original Moodle key pending':'Independent verification pending'}
+const revisionResources=[{module:'INN',value:'revision-INN',label:'Lecturer flashcards & self-check (opens new page)',url:'./innovation-flashcards.html'}];
+let previousQuizSource='moodle';
+function syncRevisionOptions(module){
+ const select=$('source');
+ for(const item of revisionResources){
+  const existing=[...select.options].find(o=>o.value===item.value);
+  if(item.module===module){
+   if(!existing)select.add(new Option(item.label,item.value));
+  }else if(existing)existing.remove();
+ }
+ if(!revisionResources.some(item=>item.value===select.value))previousQuizSource=select.value||'moodle';
+}
 function syncModuleFocus(){
  const context={
   GEN:{eyebrow:'GENERATIVE AI EXAM · 30 NOVEMBER 2026',title:'Generative AI · original Moodle questions by week',desc:'61 verified Moodle questions from Weeks 1, 2, 3 and 5, with the original wording, options and confirmed correct answers. Weeks 4 and 6 have no retrieved quiz entries in this archive. The exam covers Weeks 1–9.'},
@@ -108,7 +120,7 @@ function syncModuleFocus(){
   all:{eyebrow:'DIGITAL4BUSINESS · ALL MODULES',title:'All four modules',desc:'Practise across all four Digital4Business modules, with similar questions reduced and no time limit unless you choose one.'}
  };
  const selected=$('module').value;
- document.querySelectorAll('[data-revision-module]').forEach(panel=>{panel.hidden=selected!=='all'&&panel.dataset.revisionModule!==selected;});
+ syncRevisionOptions(selected);
  const focus=context[selected]||context.all;
  $('moduleFocusEyebrow').textContent=focus.eyebrow;
  $('examFocusTitle').textContent=focus.title;
@@ -269,7 +281,7 @@ if(mockWritten&&$('mockWrittenPrompt')&&$('mockWrittenAnswer')){
  $('mockWrittenPrompt').textContent=mockWritten.prompt;
  $('mockWrittenAnswer').textContent=mockWritten.answer;
 }
-$('module').addEventListener('change',weeks);$('source').addEventListener('change',()=>{if($('source').value==='moodle'&&$('week').value!=='all')$('count').value='all';if(/^mock-[ABC]$/.test($('source').value)){$('module').value='GEN';$('mode').value='exam';$('count').value='all';$('week').value='all';}weeks();});$('week').addEventListener('change',()=>{if($('source').value==='moodle'&&$('week').value!=='all')$('count').value='all';updateAvailability()});$('mode').addEventListener('change',updateAvailability);$('timing').addEventListener('change',updateAvailability);$('count').addEventListener('change',updateAvailability);$('start').addEventListener('click',start);$('reviewDue').addEventListener('click',startDueReview);$('next').addEventListener('click',next);$('stop').addEventListener('click',finish);
+$('module').addEventListener('change',weeks);$('source').addEventListener('change',()=>{const resource=revisionResources.find(item=>item.value===$('source').value);if(resource){$('source').value=previousQuizSource; if(!$('source').value)$('source').value='moodle';window.open(resource.url,'_blank','noopener');return;}previousQuizSource=$('source').value;if($('source').value==='moodle'&&$('week').value!=='all')$('count').value='all';if(/^mock-[ABC]$/.test($('source').value)){$('module').value='GEN';$('mode').value='exam';$('count').value='all';$('week').value='all';}weeks();});$('week').addEventListener('change',()=>{if($('source').value==='moodle'&&$('week').value!=='all')$('count').value='all';updateAvailability()});$('mode').addEventListener('change',updateAvailability);$('timing').addEventListener('change',updateAvailability);$('count').addEventListener('change',updateAvailability);$('start').addEventListener('click',start);$('reviewDue').addEventListener('click',startDueReview);$('next').addEventListener('click',next);$('stop').addEventListener('click',finish);
 $('reset').addEventListener('click',()=>{if(confirm('Delete all quiz history stored in this browser?')){history={};save()}});
 $('export').addEventListener('click',()=>{const blob=new Blob([JSON.stringify({format:'d4b-evidence-quiz-v1',exported:new Date().toISOString(),history},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download='d4b-quiz-progress.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
 $('officialImport').addEventListener('change',async function(){
