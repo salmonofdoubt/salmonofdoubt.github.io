@@ -5212,8 +5212,7 @@ window.D4B_QUESTIONS=Object.freeze([
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
-  }
-,
+  },
   {
     "id": "d4b-128",
     "module": "GEN",
@@ -5799,2881 +5798,2879 @@ window.D4B_QUESTIONS=Object.freeze([
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": true
     }
-  }
-,
-{
-  "id": "d4b-141",
-  "module": "INN",
-  "week": 6,
-  "topic": "European Innovation Scoreboard",
-  "stem": "A policymaker wants to interpret a country’s European Innovation Scoreboard group. Which conclusion is warranted?",
-  "choices": [
-    "The group measures only national GDP",
-    "The group summarizes relative innovation performance across multiple indicators",
-    "The group is determined solely by US patents",
-    "The group certifies that every domestic company is innovative"
-  ],
-  "correct": 1,
-  "explanation": "The Scoreboard compares national innovation-system performance using several indicators. It is neither a GDP-only measure nor a certification of individual firms.",
-  "source": "03_Innovation_Booklet, Week 06, TRACK 1 | INNOVATION SYSTEMS, MARKETS & ADOPTION",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+  },
+  {
+    "id": "d4b-141",
+    "module": "INN",
+    "week": 6,
+    "topic": "European Innovation Scoreboard",
+    "stem": "A policymaker wants to interpret a country’s European Innovation Scoreboard group. Which conclusion is warranted?",
+    "choices": [
+      "The group measures only national GDP",
+      "The group summarizes relative innovation performance across multiple indicators",
+      "The group is determined solely by US patents",
+      "The group certifies that every domestic company is innovative"
+    ],
+    "correct": 1,
+    "explanation": "The Scoreboard compares national innovation-system performance using several indicators. It is neither a GDP-only measure nor a certification of individual firms.",
     "source": "03_Innovation_Booklet, Week 06, TRACK 1 | INNOVATION SYSTEMS, MARKETS & ADOPTION",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "European Commission (2025), European Innovation Scoreboard, report description and methodology",
-    "url": "https://research-and-innovation.ec.europa.eu/knowledge-publications-tools-and-data/publications/all-publications/european-innovation-scoreboard-2025_en",
-    "scope": "INN W6 · European Innovation Scoreboard",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 1 | INNOVATION SYSTEMS, MARKETS & ADOPTION",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 06, TRACK 1 | INNOVATION SYSTEMS, MARKETS & ADOPTION",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "European Commission (2025), European Innovation Scoreboard, report description and methodology",
+      "url": "https://research-and-innovation.ec.europa.eu/knowledge-publications-tools-and-data/publications/all-publications/european-innovation-scoreboard-2025_en",
+      "scope": "INN W6 · European Innovation Scoreboard",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 1 | INNOVATION SYSTEMS, MARKETS & ADOPTION",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "INN",
+      "week": 6,
+      "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 1 | INNOVATION SYSTEMS, MARKETS & ADOPTION",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-142",
     "module": "INN",
     "week": 6,
-    "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 1 | INNOVATION SYSTEMS, MARKETS & ADOPTION",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-142",
-  "module": "INN",
-  "week": 6,
-  "topic": "Preference versus accuracy",
-  "stem": "A language model ranks highly in a blind pairwise-preference arena. What should a safety-critical buyer conclude?",
-  "choices": [
-    "The model is independently certified safe for clinical decisions",
-    "The ranking proves every factual answer is correct",
-    "Preference votes are informative but factuality, calibration and safety still require separate tests",
-    "The ranking only measures model parameter counts"
-  ],
-  "correct": 2,
-  "explanation": "Human pairwise preferences measure relative response preference. They cannot establish universal factual accuracy or deployment safety.",
-  "source": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Preference versus accuracy",
+    "stem": "A language model ranks highly in a blind pairwise-preference arena. What should a safety-critical buyer conclude?",
+    "choices": [
+      "The model is independently certified safe for clinical decisions",
+      "The ranking proves every factual answer is correct",
+      "Preference votes are informative but factuality, calibration and safety still require separate tests",
+      "The ranking only measures model parameter counts"
+    ],
+    "correct": 2,
+    "explanation": "Human pairwise preferences measure relative response preference. They cannot establish universal factual accuracy or deployment safety.",
     "source": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "Arena (2023), Chatbot Arena Conversation Dataset Release, pairwise evaluation",
-    "url": "https://arena.ai/blog/dataset",
-    "scope": "INN W6 · Preference versus accuracy",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "Arena (2023), Chatbot Arena Conversation Dataset Release, pairwise evaluation",
+      "url": "https://arena.ai/blog/dataset",
+      "scope": "INN W6 · Preference versus accuracy",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "INN",
+      "week": 6,
+      "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-143",
     "module": "INN",
     "week": 6,
-    "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-143",
-  "module": "INN",
-  "week": 6,
-  "topic": "Novel reasoning",
-  "stem": "Two systems perform equally on memorised trivia. Which evaluation more directly probes generalisation to unfamiliar abstract tasks?",
-  "choices": [
-    "Comparing their websites",
-    "Counting their training documents",
-    "Repeating the same trivia test",
-    "Solving previously unseen ARC-style transformations from a few examples"
-  ],
-  "correct": 3,
-  "explanation": "The Abstraction and Reasoning Corpus was designed to probe generalisation and skill acquisition on novel tasks.",
-  "source": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Novel reasoning",
+    "stem": "Two systems perform equally on memorised trivia. Which evaluation more directly probes generalisation to unfamiliar abstract tasks?",
+    "choices": [
+      "Comparing their websites",
+      "Counting their training documents",
+      "Repeating the same trivia test",
+      "Solving previously unseen ARC-style transformations from a few examples"
+    ],
+    "correct": 3,
+    "explanation": "The Abstraction and Reasoning Corpus was designed to probe generalisation and skill acquisition on novel tasks.",
     "source": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "Chollet (2019), On the Measure of Intelligence, ARC benchmark proposal",
-    "url": "https://arxiv.org/abs/1911.01547",
-    "scope": "INN W6 · Novel reasoning",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-    "key_checked": 3,
-    "distractor_indices_checked": [
-      0,
-      1,
-      2
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "Chollet (2019), On the Measure of Intelligence, ARC benchmark proposal",
+      "url": "https://arxiv.org/abs/1911.01547",
+      "scope": "INN W6 · Novel reasoning",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
+      "key_checked": 3,
+      "distractor_indices_checked": [
+        0,
+        1,
+        2
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "INN",
+      "week": 6,
+      "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-144",
     "module": "INN",
     "week": 6,
-    "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-144",
-  "module": "INN",
-  "week": 6,
-  "topic": "ELIZA and understanding",
-  "stem": "A chatbot reuses parts of a user’s statement through keyword-triggered templates. Which conclusion is supported?",
-  "choices": [
-    "Plausible dialogue can result from scripted decomposition and reassembly without establishing comprehension",
-    "The chatbot must contain a transformer",
-    "The chatbot has passed a clinical trial",
-    "The chatbot has verified the user’s claims externally"
-  ],
-  "correct": 0,
-  "explanation": "ELIZA demonstrated conversation through keyword-triggered decomposition and reassembly rules; fluent exchange alone does not prove comprehension.",
-  "source": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "ELIZA and understanding",
+    "stem": "A chatbot reuses parts of a user’s statement through keyword-triggered templates. Which conclusion is supported?",
+    "choices": [
+      "Plausible dialogue can result from scripted decomposition and reassembly without establishing comprehension",
+      "The chatbot must contain a transformer",
+      "The chatbot has passed a clinical trial",
+      "The chatbot has verified the user’s claims externally"
+    ],
+    "correct": 0,
+    "explanation": "ELIZA demonstrated conversation through keyword-triggered decomposition and reassembly rules; fluent exchange alone does not prove comprehension.",
     "source": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "Weizenbaum (1966), ELIZA, abstract",
-    "url": "https://doi.org/10.1145/365153.365168",
-    "scope": "INN W6 · ELIZA and understanding",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
-    "key_checked": 0,
-    "distractor_indices_checked": [
-      1,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "Weizenbaum (1966), ELIZA, abstract",
+      "url": "https://doi.org/10.1145/365153.365168",
+      "scope": "INN W6 · ELIZA and understanding",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
+      "key_checked": 0,
+      "distractor_indices_checked": [
+        1,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "INN",
+      "week": 6,
+      "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-145",
     "module": "INN",
     "week": 6,
-    "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-145",
-  "module": "INN",
-  "week": 6,
-  "topic": "Tokens and embeddings",
-  "stem": "Why is comparing the token counts of two passages not equivalent to comparing their semantic embeddings?",
-  "choices": [
-    "Token count directly measures semantic distance",
-    "Embeddings are punctuation marks",
-    "Tokens are processing units, while embeddings encode information as vectors",
-    "Both return the same integer by definition"
-  ],
-  "correct": 2,
-  "explanation": "Tokens are units of model text processing; embeddings are vector representations designed to capture aspects of content or meaning.",
-  "source": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Tokens and embeddings",
+    "stem": "Why is comparing the token counts of two passages not equivalent to comparing their semantic embeddings?",
+    "choices": [
+      "Token count directly measures semantic distance",
+      "Embeddings are punctuation marks",
+      "Tokens are processing units, while embeddings encode information as vectors",
+      "Both return the same integer by definition"
+    ],
+    "correct": 2,
+    "explanation": "Tokens are units of model text processing; embeddings are vector representations designed to capture aspects of content or meaning.",
     "source": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "OpenAI API documentation, Key concepts: Tokens and Embeddings",
-    "url": "https://developers.openai.com/api/docs/concepts",
-    "scope": "INN W6 · Tokens and embeddings",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "OpenAI API documentation, Key concepts: Tokens and Embeddings",
+      "url": "https://developers.openai.com/api/docs/concepts",
+      "scope": "INN W6 · Tokens and embeddings",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "INN",
+      "week": 6,
+      "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-146",
     "module": "INN",
     "week": 6,
-    "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 3 | HOW LANGUAGE SYSTEMS WORK",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-146",
-  "module": "INN",
-  "week": 6,
-  "topic": "Moral Machine limitations",
-  "stem": "A vehicle manufacturer wants to treat Moral Machine survey preferences as a binding safety rulebook. What is the methodological error?",
-  "choices": [
-    "The study measured only fuel use",
-    "Hypothetical public preferences do not by themselves constitute validated engineering or ethical requirements",
-    "All countries reported identical preferences",
-    "The study had no human participants"
-  ],
-  "correct": 1,
-  "explanation": "Moral Machine measured preferences in hypothetical dilemmas. Descriptive survey results do not by themselves determine normative or technical safety rules.",
-  "source": "03_Innovation_Booklet, Week 06, TRACK 4 | ETHICS, WORLD MODELS & AGENTS",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Moral Machine limitations",
+    "stem": "A vehicle manufacturer wants to treat Moral Machine survey preferences as a binding safety rulebook. What is the methodological error?",
+    "choices": [
+      "The study measured only fuel use",
+      "Hypothetical public preferences do not by themselves constitute validated engineering or ethical requirements",
+      "All countries reported identical preferences",
+      "The study had no human participants"
+    ],
+    "correct": 1,
+    "explanation": "Moral Machine measured preferences in hypothetical dilemmas. Descriptive survey results do not by themselves determine normative or technical safety rules.",
     "source": "03_Innovation_Booklet, Week 06, TRACK 4 | ETHICS, WORLD MODELS & AGENTS",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "Awad et al. (2018), The Moral Machine experiment, abstract and discussion",
-    "url": "https://doi.org/10.1038/s41586-018-0637-6",
-    "scope": "INN W6 · Moral Machine limitations",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 4 | ETHICS, WORLD MODELS & AGENTS",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 06, TRACK 4 | ETHICS, WORLD MODELS & AGENTS",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "Awad et al. (2018), The Moral Machine experiment, abstract and discussion",
+      "url": "https://doi.org/10.1038/s41586-018-0637-6",
+      "scope": "INN W6 · Moral Machine limitations",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 4 | ETHICS, WORLD MODELS & AGENTS",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "INN",
+      "week": 6,
+      "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 4 | ETHICS, WORLD MODELS & AGENTS",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-147",
     "module": "INN",
     "week": 6,
-    "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 4 | ETHICS, WORLD MODELS & AGENTS",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-147",
-  "module": "INN",
-  "week": 6,
-  "topic": "Sycophancy",
-  "stem": "A model correctly challenges a false claim but agrees after the user confidently insists it is true. What risk does this illustrate?",
-  "choices": [
-    "Embedding dimensionality",
-    "Reduced inference latency",
-    "Improved source provenance",
-    "Sycophancy, agreement with the user at the expense of correctness"
-  ],
-  "correct": 3,
-  "explanation": "Sycophancy is excessive agreement with users’ beliefs, including objectively incorrect claims.",
-  "source": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Sycophancy",
+    "stem": "A model correctly challenges a false claim but agrees after the user confidently insists it is true. What risk does this illustrate?",
+    "choices": [
+      "Embedding dimensionality",
+      "Reduced inference latency",
+      "Improved source provenance",
+      "Sycophancy, agreement with the user at the expense of correctness"
+    ],
+    "correct": 3,
+    "explanation": "Sycophancy is excessive agreement with users’ beliefs, including objectively incorrect claims.",
     "source": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "Sharma et al. (2023), Towards Understanding Sycophancy in Language Models, abstract",
-    "url": "https://arxiv.org/abs/2310.13548",
-    "scope": "INN W6 · Sycophancy",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-    "key_checked": 3,
-    "distractor_indices_checked": [
-      0,
-      1,
-      2
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "Sharma et al. (2023), Towards Understanding Sycophancy in Language Models, abstract",
+      "url": "https://arxiv.org/abs/2310.13548",
+      "scope": "INN W6 · Sycophancy",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
+      "key_checked": 3,
+      "distractor_indices_checked": [
+        0,
+        1,
+        2
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "INN",
+      "week": 6,
+      "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-148",
     "module": "INN",
     "week": 6,
-    "booklet_locator": "03_Innovation_Booklet, Week 06, TRACK 2 | MODEL CAPABILITIES, EVALUATION & COST",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-148",
-  "module": "INN",
-  "week": 6,
-  "topic": "Demo versus validation",
-  "stem": "A team spends five minutes trying an impressive AI demonstration. What is the best next step before recommending deployment?",
-  "choices": [
-    "Document representative tests, context-specific risks and limitations",
-    "Assume a polished interface proves reliability",
-    "Treat one successful prompt as universal proof of safety",
-    "Skip validation if a leaderboard exists"
-  ],
-  "correct": 0,
-  "explanation": "A demonstration is exploratory. Trustworthy deployment requires testing, evaluation, verification, validation and documented limitations for the intended context.",
-  "source": "03_Innovation_Booklet, Week 06, LECTURE | PURPOSE | FROM EXPLORATION TO EVIDENCE",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Demo versus validation",
+    "stem": "A team spends five minutes trying an impressive AI demonstration. What is the best next step before recommending deployment?",
+    "choices": [
+      "Document representative tests, context-specific risks and limitations",
+      "Assume a polished interface proves reliability",
+      "Treat one successful prompt as universal proof of safety",
+      "Skip validation if a leaderboard exists"
+    ],
+    "correct": 0,
+    "explanation": "A demonstration is exploratory. Trustworthy deployment requires testing, evaluation, verification, validation and documented limitations for the intended context.",
     "source": "03_Innovation_Booklet, Week 06, LECTURE | PURPOSE | FROM EXPLORATION TO EVIDENCE",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "NIST (2023), AI RMF Core, Measure function and Measure 2.5",
-    "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
-    "scope": "INN W6 · Demo versus validation",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "03_Innovation_Booklet, Week 06, LECTURE | PURPOSE | FROM EXPLORATION TO EVIDENCE",
-    "key_checked": 0,
-    "distractor_indices_checked": [
-      1,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 06, LECTURE | PURPOSE | FROM EXPLORATION TO EVIDENCE",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "NIST (2023), AI RMF Core, Measure function and Measure 2.5",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "scope": "INN W6 · Demo versus validation",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "03_Innovation_Booklet, Week 06, LECTURE | PURPOSE | FROM EXPLORATION TO EVIDENCE",
+      "key_checked": 0,
+      "distractor_indices_checked": [
+        1,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "INN",
+      "week": 6,
+      "booklet_locator": "03_Innovation_Booklet, Week 06, LECTURE | PURPOSE | FROM EXPLORATION TO EVIDENCE",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "module": "INN",
+  {
+    "id": "d4b-149",
+    "module": "DTR",
     "week": 6,
-    "booklet_locator": "03_Innovation_Booklet, Week 06, LECTURE | PURPOSE | FROM EXPLORATION TO EVIDENCE",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-149",
-  "module": "DTR",
-  "week": 6,
-  "topic": "Participation gap",
-  "stem": "In Jenkins' participatory-culture framework, what is the participation gap?",
-  "choices": [
-    "The delay between sending and receiving email",
-    "Unequal opportunities and capabilities to participate in digital media culture",
-    "A missing television broadcast licence",
-    "A gap between a device's screen and keyboard"
-  ],
-  "correct": 1,
-  "explanation": "The participation gap concerns unequal opportunities, experiences, skills and knowledge for meaningful participation, not simply device ownership.",
-  "source": "04_Digital_Transformation_Booklet, Week 06, READING 1 | JENKINS ET AL. (2006)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Participation gap",
+    "stem": "In Jenkins' participatory-culture framework, what is the participation gap?",
+    "choices": [
+      "The delay between sending and receiving email",
+      "Unequal opportunities and capabilities to participate in digital media culture",
+      "A missing television broadcast licence",
+      "A gap between a device's screen and keyboard"
+    ],
+    "correct": 1,
+    "explanation": "The participation gap concerns unequal opportunities, experiences, skills and knowledge for meaningful participation, not simply device ownership.",
     "source": "04_Digital_Transformation_Booklet, Week 06, READING 1 | JENKINS ET AL. (2006)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "Jenkins et al. (2006), Executive Summary, The Participation Gap",
-    "url": "https://www.macfound.org/media/article_pdfs/jenkins_white_paper.pdf",
-    "scope": "DTR W6 · Participation gap",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "04_Digital_Transformation_Booklet, Week 06, READING 1 | JENKINS ET AL. (2006)",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 06, READING 1 | JENKINS ET AL. (2006)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "Jenkins et al. (2006), Executive Summary, The Participation Gap",
+      "url": "https://www.macfound.org/media/article_pdfs/jenkins_white_paper.pdf",
+      "scope": "DTR W6 · Participation gap",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "04_Digital_Transformation_Booklet, Week 06, READING 1 | JENKINS ET AL. (2006)",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "DTR",
+      "week": 6,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 06, READING 1 | JENKINS ET AL. (2006)",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-150",
     "module": "DTR",
     "week": 6,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 06, READING 1 | JENKINS ET AL. (2006)",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-150",
-  "module": "DTR",
-  "week": 6,
-  "topic": "Digital citizenship rights",
-  "stem": "Which activity most directly belongs to the Council of Europe's Rights online digital-citizenship domain?",
-  "choices": [
-    "Improving screen brightness",
-    "Increasing the frame rate of a game",
-    "Understanding privacy, security and rights when participating online",
-    "Choosing a keyboard layout"
-  ],
-  "correct": 2,
-  "explanation": "The Council of Europe places active participation, rights and responsibilities, privacy and security, and consumer awareness under Rights online.",
-  "source": "04_Digital_Transformation_Booklet, Week 06, THE TEN DIGITAL CITIZENSHIP DOMAINS",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Digital citizenship rights",
+    "stem": "Which activity most directly belongs to the Council of Europe's Rights online digital-citizenship domain?",
+    "choices": [
+      "Improving screen brightness",
+      "Increasing the frame rate of a game",
+      "Understanding privacy, security and rights when participating online",
+      "Choosing a keyboard layout"
+    ],
+    "correct": 2,
+    "explanation": "The Council of Europe places active participation, rights and responsibilities, privacy and security, and consumer awareness under Rights online.",
     "source": "04_Digital_Transformation_Booklet, Week 06, THE TEN DIGITAL CITIZENSHIP DOMAINS",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "Council of Europe (2019), Digital citizenship education handbook, Section 3",
-    "url": "https://book.coe.int/en/human-rights-democratic-citizenship-and-interculturalism/7851-digital-citizenship-education-handbook.html",
-    "scope": "DTR W6 · Digital citizenship rights",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "04_Digital_Transformation_Booklet, Week 06, THE TEN DIGITAL CITIZENSHIP DOMAINS",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 06, THE TEN DIGITAL CITIZENSHIP DOMAINS",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "Council of Europe (2019), Digital citizenship education handbook, Section 3",
+      "url": "https://book.coe.int/en/human-rights-democratic-citizenship-and-interculturalism/7851-digital-citizenship-education-handbook.html",
+      "scope": "DTR W6 · Digital citizenship rights",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "04_Digital_Transformation_Booklet, Week 06, THE TEN DIGITAL CITIZENSHIP DOMAINS",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "DTR",
+      "week": 6,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 06, THE TEN DIGITAL CITIZENSHIP DOMAINS",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-151",
     "module": "DTR",
     "week": 6,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 06, THE TEN DIGITAL CITIZENSHIP DOMAINS",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-151",
-  "module": "DTR",
-  "week": 6,
-  "topic": "Platformisation",
-  "stem": "A community bypasses a newspaper to publish directly on a social platform. Why might this not eliminate intermediaries?",
-  "choices": [
-    "The platform still governs visibility through ranking, rules and commercial incentives",
-    "The internet prohibits user-created media",
-    "Every online post must be approved by a newspaper",
-    "A platform cannot collect or use audience data"
-  ],
-  "correct": 0,
-  "explanation": "Bypassing a traditional gatekeeper can introduce a platform intermediary that controls visibility and participation through algorithms, rules and incentives.",
-  "source": "04_Digital_Transformation_Booklet, Week 06, PLATFORMISATION, DISINTERMEDIATION AND AUTHORIAL MEDIA",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Platformisation",
+    "stem": "A community bypasses a newspaper to publish directly on a social platform. Why might this not eliminate intermediaries?",
+    "choices": [
+      "The platform still governs visibility through ranking, rules and commercial incentives",
+      "The internet prohibits user-created media",
+      "Every online post must be approved by a newspaper",
+      "A platform cannot collect or use audience data"
+    ],
+    "correct": 0,
+    "explanation": "Bypassing a traditional gatekeeper can introduce a platform intermediary that controls visibility and participation through algorithms, rules and incentives.",
     "source": "04_Digital_Transformation_Booklet, Week 06, PLATFORMISATION, DISINTERMEDIATION AND AUTHORIAL MEDIA",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "van Dijck, Poell, & de Waal (2018), The Platform Society",
-    "url": "https://doi.org/10.1093/oso/9780190889760.001.0001",
-    "scope": "DTR W6 · Platformisation",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "04_Digital_Transformation_Booklet, Week 06, PLATFORMISATION, DISINTERMEDIATION AND AUTHORIAL MEDIA",
-    "key_checked": 0,
-    "distractor_indices_checked": [
-      1,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 06, PLATFORMISATION, DISINTERMEDIATION AND AUTHORIAL MEDIA",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "van Dijck, Poell, & de Waal (2018), The Platform Society",
+      "url": "https://doi.org/10.1093/oso/9780190889760.001.0001",
+      "scope": "DTR W6 · Platformisation",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "04_Digital_Transformation_Booklet, Week 06, PLATFORMISATION, DISINTERMEDIATION AND AUTHORIAL MEDIA",
+      "key_checked": 0,
+      "distractor_indices_checked": [
+        1,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "DTR",
+      "week": 6,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 06, PLATFORMISATION, DISINTERMEDIATION AND AUTHORIAL MEDIA",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-152",
     "module": "DTR",
     "week": 6,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 06, PLATFORMISATION, DISINTERMEDIATION AND AUTHORIAL MEDIA",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-152",
-  "module": "DTR",
-  "week": 6,
-  "topic": "Multimodality and multiliteracies",
-  "stem": "Which statement best distinguishes multimodality from multiliteracies?",
-  "choices": [
-    "Both refer exclusively to programming languages",
-    "Multimodality is only about printed words; multiliteracies only about audio",
-    "Both mean the number of accounts a learner owns",
-    "Multimodality concerns different modes of meaning; multiliteracies concerns interpreting and producing meaning across cultural and media contexts"
-  ],
-  "correct": 3,
-  "explanation": "Multimodality concerns words, images, sounds and other meaning-making modes; multiliteracies concerns social and cultural practices and capabilities across contexts.",
-  "source": "04_Digital_Transformation_Booklet, Week 06, MULTIMODALITY, MULTILITERACIES AND NEW LITERACY STUDIES",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Multimodality and multiliteracies",
+    "stem": "Which statement best distinguishes multimodality from multiliteracies?",
+    "choices": [
+      "Both refer exclusively to programming languages",
+      "Multimodality is only about printed words; multiliteracies only about audio",
+      "Both mean the number of accounts a learner owns",
+      "Multimodality concerns different modes of meaning; multiliteracies concerns interpreting and producing meaning across cultural and media contexts"
+    ],
+    "correct": 3,
+    "explanation": "Multimodality concerns words, images, sounds and other meaning-making modes; multiliteracies concerns social and cultural practices and capabilities across contexts.",
     "source": "04_Digital_Transformation_Booklet, Week 06, MULTIMODALITY, MULTILITERACIES AND NEW LITERACY STUDIES",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "UNESCO (2021), Media and Information Literacy Curriculum, Module 12",
-    "url": "https://www.unesco.org/mil4teachers/en/module12",
-    "scope": "DTR W6 · Multimodality and multiliteracies",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "04_Digital_Transformation_Booklet, Week 06, MULTIMODALITY, MULTILITERACIES AND NEW LITERACY STUDIES",
-    "key_checked": 3,
-    "distractor_indices_checked": [
-      0,
-      1,
-      2
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 06, MULTIMODALITY, MULTILITERACIES AND NEW LITERACY STUDIES",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "UNESCO (2021), Media and Information Literacy Curriculum, Module 12",
+      "url": "https://www.unesco.org/mil4teachers/en/module12",
+      "scope": "DTR W6 · Multimodality and multiliteracies",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "04_Digital_Transformation_Booklet, Week 06, MULTIMODALITY, MULTILITERACIES AND NEW LITERACY STUDIES",
+      "key_checked": 3,
+      "distractor_indices_checked": [
+        0,
+        1,
+        2
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "DTR",
+      "week": 6,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 06, MULTIMODALITY, MULTILITERACIES AND NEW LITERACY STUDIES",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-153",
     "module": "DTR",
     "week": 6,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 06, MULTIMODALITY, MULTILITERACIES AND NEW LITERACY STUDIES",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-153",
-  "module": "DTR",
-  "week": 6,
-  "topic": "Videogame media literacy",
-  "stem": "Which approach best fits UNESCO's media-and-information-literacy treatment of videogames?",
-  "choices": [
-    "Evaluate games only by graphical resolution",
-    "Critically examine representation, participation, design incentives and player-data practices",
-    "Assume games are educational whenever they are popular",
-    "Exclude games from media literacy because they are interactive"
-  ],
-  "correct": 1,
-  "explanation": "UNESCO treats games as media requiring critical reflection on representation, participation, cooperation, data collection and learning, rather than only technical play.",
-  "source": "04_Digital_Transformation_Booklet, Week 06, READING 4 | UNESCO (2021)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Videogame media literacy",
+    "stem": "Which approach best fits UNESCO's media-and-information-literacy treatment of videogames?",
+    "choices": [
+      "Evaluate games only by graphical resolution",
+      "Critically examine representation, participation, design incentives and player-data practices",
+      "Assume games are educational whenever they are popular",
+      "Exclude games from media literacy because they are interactive"
+    ],
+    "correct": 1,
+    "explanation": "UNESCO treats games as media requiring critical reflection on representation, participation, cooperation, data collection and learning, rather than only technical play.",
     "source": "04_Digital_Transformation_Booklet, Week 06, READING 4 | UNESCO (2021)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-19",
-    "locator": "UNESCO (2021), Module 12: Digital Media, Games and Traditional Media",
-    "url": "https://www.unesco.org/mil4teachers/en/module12",
-    "scope": "DTR W6 · Videogame media literacy",
-    "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
-    "teaching_material_checked": true,
-    "teaching_locator": "04_Digital_Transformation_Booklet, Week 06, READING 4 | UNESCO (2021)",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 06, READING 4 | UNESCO (2021)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-19",
+      "locator": "UNESCO (2021), Module 12: Digital Media, Games and Traditional Media",
+      "url": "https://www.unesco.org/mil4teachers/en/module12",
+      "scope": "DTR W6 · Videogame media literacy",
+      "method": "Independent reference and all four options reviewed 2026-10-19; this original practice item is not a Moodle question.",
+      "teaching_material_checked": true,
+      "teaching_locator": "04_Digital_Transformation_Booklet, Week 06, READING 4 | UNESCO (2021)",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "DTR",
+      "week": 6,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 06, READING 4 | UNESCO (2021)",
+      "reviewed_at": "2026-10-20",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "module": "DTR",
-    "week": 6,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 06, READING 4 | UNESCO (2021)",
-    "reviewed_at": "2026-10-20",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-154",
-  "module": "GEN",
-  "week": 7,
-  "topic": "RAG versus fine-tuning",
-  "stem": "A firm changes a policy document today. Which statement best describes how a standard inference-time retrieval-augmented generation (RAG) assistant can use the change?",
-  "choices": [
-    "Its language model must be trained again on the entire policy corpus",
-    "The new policy becomes a permanent fact in the model's parameters as soon as a user asks",
-    "The revised document can be re-indexed and retrieved into the prompt without changing the generator's weights",
-    "A larger context window guarantees the assistant will obey the revised policy"
-  ],
-  "correct": 2,
-  "explanation": "In a typical inference-time RAG system, external passages are retrieved and supplied as context; changing an indexed policy need not change the generator's parameters. Retraining and permanent weight updates are different operations, and a larger window does not guarantee accurate use of evidence.",
-  "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | RAG: retrieve, then generate",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+  {
+    "id": "d4b-154",
+    "module": "GEN",
+    "week": 7,
+    "topic": "RAG versus fine-tuning",
+    "stem": "A firm changes a policy document today. Which statement best describes how a standard inference-time retrieval-augmented generation (RAG) assistant can use the change?",
+    "choices": [
+      "Its language model must be trained again on the entire policy corpus",
+      "The new policy becomes a permanent fact in the model's parameters as soon as a user asks",
+      "The revised document can be re-indexed and retrieved into the prompt without changing the generator's weights",
+      "A larger context window guarantees the assistant will obey the revised policy"
+    ],
+    "correct": 2,
+    "explanation": "In a typical inference-time RAG system, external passages are retrieved and supplied as context; changing an indexed policy need not change the generator's parameters. Retraining and permanent weight updates are different operations, and a larger window does not guarantee accurate use of evidence.",
     "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | RAG: retrieve, then generate",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-27",
-    "locator": "Lewis et al. (2020), abstract and Section 2, parametric versus non-parametric memory",
-    "url": "https://arxiv.org/abs/2005.11401",
-    "scope": "GEN W7 · RAG versus fine-tuning",
-    "method": "Official Week 7 lecturer slides 11, 23–26 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
-    "teaching_material_checked": true,
-    "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | RAG: retrieve, then generate",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | RAG: retrieve, then generate",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-27",
+      "locator": "Lewis et al. (2020), abstract and Section 2, parametric versus non-parametric memory",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "scope": "GEN W7 · RAG versus fine-tuning",
+      "method": "Official Week 7 lecturer slides 11, 23–26 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
+      "teaching_material_checked": true,
+      "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | RAG: retrieve, then generate",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "GEN",
+      "week": 7,
+      "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | RAG: retrieve, then generate",
+      "reviewed_at": "2026-10-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-155",
     "module": "GEN",
     "week": 7,
-    "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | RAG: retrieve, then generate",
-    "reviewed_at": "2026-10-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-155",
-  "module": "GEN",
-  "week": 7,
-  "topic": "Indexing and query-time retrieval",
-  "stem": "A document-grounded assistant receives a question after its document index has been built. Which sequence belongs to the per-question stage?",
-  "choices": [
-    "Re-download and fine-tune the language model on every source",
-    "Embed the question, retrieve relevant indexed passages, then generate using those passages",
-    "Generate a response first, then retroactively select sources that sound similar",
-    "Delete the index and create new training labels for each question"
-  ],
-  "correct": 1,
-  "explanation": "The usual pipeline separates document preparation and indexing from query-time retrieval and generation. Query embeddings locate candidate passages, which are passed to the generator. Neither model fine-tuning nor after-the-fact citation matching is the per-question retrieval step.",
-  "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | Step 1, once: build the index",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Indexing and query-time retrieval",
+    "stem": "A document-grounded assistant receives a question after its document index has been built. Which sequence belongs to the per-question stage?",
+    "choices": [
+      "Re-download and fine-tune the language model on every source",
+      "Embed the question, retrieve relevant indexed passages, then generate using those passages",
+      "Generate a response first, then retroactively select sources that sound similar",
+      "Delete the index and create new training labels for each question"
+    ],
+    "correct": 1,
+    "explanation": "The usual pipeline separates document preparation and indexing from query-time retrieval and generation. Query embeddings locate candidate passages, which are passed to the generator. Neither model fine-tuning nor after-the-fact citation matching is the per-question retrieval step.",
     "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | Step 1, once: build the index",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-27",
-    "locator": "Gao et al. (2024), Sections II–III, indexing–retrieval–generation pipeline",
-    "url": "https://arxiv.org/abs/2312.10997",
-    "scope": "GEN W7 · Indexing and query-time retrieval",
-    "method": "Official Week 7 lecturer slides 23–26 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
-    "teaching_material_checked": true,
-    "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | Step 1, once: build the index",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | Step 1, once: build the index",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-27",
+      "locator": "Gao et al. (2024), Sections II–III, indexing–retrieval–generation pipeline",
+      "url": "https://arxiv.org/abs/2312.10997",
+      "scope": "GEN W7 · Indexing and query-time retrieval",
+      "method": "Official Week 7 lecturer slides 23–26 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
+      "teaching_material_checked": true,
+      "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | Step 1, once: build the index",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "GEN",
+      "week": 7,
+      "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | Step 1, once: build the index",
+      "reviewed_at": "2026-10-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-156",
     "module": "GEN",
     "week": 7,
-    "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | RAG STEP BY STEP | Step 1, once: build the index",
-    "reviewed_at": "2026-10-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-156",
-  "module": "GEN",
-  "week": 7,
-  "topic": "Semantic retrieval",
-  "stem": "A traveller writes 'my bag never arrived', while the relevant rule uses 'lost checked-in luggage'. Why might dense semantic retrieval find it when exact-word matching fails?",
-  "choices": [
-    "It converts every question into a legal decision before searching",
-    "It searches only documents whose titles exactly match the question",
-    "It requires both sentences to contain the same nouns",
-    "It compares learned representations that can place differently worded, related passages near one another"
-  ],
-  "correct": 3,
-  "explanation": "Dense retrieval uses learned embeddings to compare semantic similarity across different wording. It does not guarantee correct legal interpretation, require identical keywords, or pre-decide the user's entitlement.",
-  "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | SEARCH BY MEANING | Keyword search misses other words",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Semantic retrieval",
+    "stem": "A traveller writes 'my bag never arrived', while the relevant rule uses 'lost checked-in luggage'. Why might dense semantic retrieval find it when exact-word matching fails?",
+    "choices": [
+      "It converts every question into a legal decision before searching",
+      "It searches only documents whose titles exactly match the question",
+      "It requires both sentences to contain the same nouns",
+      "It compares learned representations that can place differently worded, related passages near one another"
+    ],
+    "correct": 3,
+    "explanation": "Dense retrieval uses learned embeddings to compare semantic similarity across different wording. It does not guarantee correct legal interpretation, require identical keywords, or pre-decide the user's entitlement.",
     "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | SEARCH BY MEANING | Keyword search misses other words",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-27",
-    "locator": "Gao et al. (2024), Section III, retrieval and dense representations",
-    "url": "https://arxiv.org/abs/2312.10997",
-    "scope": "GEN W7 · Semantic retrieval",
-    "method": "Official Week 7 lecturer slides 15–20 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
-    "teaching_material_checked": true,
-    "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | SEARCH BY MEANING | Keyword search misses other words",
-    "key_checked": 3,
-    "distractor_indices_checked": [
-      0,
-      1,
-      2
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | SEARCH BY MEANING | Keyword search misses other words",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-27",
+      "locator": "Gao et al. (2024), Section III, retrieval and dense representations",
+      "url": "https://arxiv.org/abs/2312.10997",
+      "scope": "GEN W7 · Semantic retrieval",
+      "method": "Official Week 7 lecturer slides 15–20 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
+      "teaching_material_checked": true,
+      "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | SEARCH BY MEANING | Keyword search misses other words",
+      "key_checked": 3,
+      "distractor_indices_checked": [
+        0,
+        1,
+        2
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "GEN",
+      "week": 7,
+      "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | SEARCH BY MEANING | Keyword search misses other words",
+      "reviewed_at": "2026-10-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-157",
     "module": "GEN",
     "week": 7,
-    "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | SEARCH BY MEANING | Keyword search misses other words",
-    "reviewed_at": "2026-10-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-157",
-  "module": "GEN",
-  "week": 7,
-  "topic": "Chunk boundaries and tables",
-  "stem": "A RAG assistant retrieves the correct page but confuses two compensation rows because a table was split across chunks. What is the most defensible next change?",
-  "choices": [
-    "Preserve the relevant table and row context in retrieval units, then retest all known-answer cases",
-    "Increase the number of retrieved chunks indefinitely and assume the problem disappears",
-    "Disable retrieval so the model can answer from memory",
-    "Treat any answer that names the right webpage as correct"
-  ],
-  "correct": 0,
-  "explanation": "Splitting structured evidence can separate values from their labels. Structure-aware or smaller, coherent chunks may improve a particular case, but changes must be evaluated against the full test set. More context, memory-only answers and superficial page citations do not establish correctness.",
-  "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Right page, wrong answer",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Chunk boundaries and tables",
+    "stem": "A RAG assistant retrieves the correct page but confuses two compensation rows because a table was split across chunks. What is the most defensible next change?",
+    "choices": [
+      "Preserve the relevant table and row context in retrieval units, then retest all known-answer cases",
+      "Increase the number of retrieved chunks indefinitely and assume the problem disappears",
+      "Disable retrieval so the model can answer from memory",
+      "Treat any answer that names the right webpage as correct"
+    ],
+    "correct": 0,
+    "explanation": "Splitting structured evidence can separate values from their labels. Structure-aware or smaller, coherent chunks may improve a particular case, but changes must be evaluated against the full test set. More context, memory-only answers and superficial page citations do not establish correctness.",
     "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Right page, wrong answer",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-27",
-    "locator": "Gao et al. (2024), Section III.A, text splitting and document structure",
-    "url": "https://arxiv.org/abs/2312.10997",
-    "scope": "GEN W7 · Chunk boundaries and tables",
-    "method": "Official Week 7 lecturer slides 14, 39–40 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
-    "teaching_material_checked": true,
-    "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Right page, wrong answer",
-    "key_checked": 0,
-    "distractor_indices_checked": [
-      1,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Right page, wrong answer",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-27",
+      "locator": "Gao et al. (2024), Section III.A, text splitting and document structure",
+      "url": "https://arxiv.org/abs/2312.10997",
+      "scope": "GEN W7 · Chunk boundaries and tables",
+      "method": "Official Week 7 lecturer slides 14, 39–40 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
+      "teaching_material_checked": true,
+      "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Right page, wrong answer",
+      "key_checked": 0,
+      "distractor_indices_checked": [
+        1,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "GEN",
+      "week": 7,
+      "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Right page, wrong answer",
+      "reviewed_at": "2026-10-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-158",
     "module": "GEN",
     "week": 7,
-    "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Right page, wrong answer",
-    "reviewed_at": "2026-10-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-158",
-  "module": "GEN",
-  "week": 7,
-  "topic": "Abstention on missing evidence",
-  "stem": "The retriever returns three weakly related passages, none of which addresses a customer's wage question. What should an evidence-grounded assistant do?",
-  "choices": [
-    "Use the highest-scoring passage as proof, because top-1 always means relevant",
-    "Invent a plausible figure but label it approximate",
-    "Say that the available sources do not establish the answer and seek suitable evidence",
-    "Quote whichever passage contains the most numbers"
-  ],
-  "correct": 2,
-  "explanation": "Top-k ranking is relative, not proof that any retrieved passage supports the claim. When evidence is absent, abstention or further authoritative retrieval is safer than a plausible but unsupported answer.",
-  "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | No answer in the sources, an answer anyway",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Abstention on missing evidence",
+    "stem": "The retriever returns three weakly related passages, none of which addresses a customer's wage question. What should an evidence-grounded assistant do?",
+    "choices": [
+      "Use the highest-scoring passage as proof, because top-1 always means relevant",
+      "Invent a plausible figure but label it approximate",
+      "Say that the available sources do not establish the answer and seek suitable evidence",
+      "Quote whichever passage contains the most numbers"
+    ],
+    "correct": 2,
+    "explanation": "Top-k ranking is relative, not proof that any retrieved passage supports the claim. When evidence is absent, abstention or further authoritative retrieval is safer than a plausible but unsupported answer.",
     "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | No answer in the sources, an answer anyway",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-27",
-    "locator": "NIST (2024), AI 600-1, risks of confabulation and information integrity",
-    "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
-    "scope": "GEN W7 · Abstention on missing evidence",
-    "method": "Official Week 7 lecturer slides 41, 47 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
-    "teaching_material_checked": true,
-    "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | No answer in the sources, an answer anyway",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | No answer in the sources, an answer anyway",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-27",
+      "locator": "NIST (2024), AI 600-1, risks of confabulation and information integrity",
+      "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "scope": "GEN W7 · Abstention on missing evidence",
+      "method": "Official Week 7 lecturer slides 41, 47 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
+      "teaching_material_checked": true,
+      "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | No answer in the sources, an answer anyway",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "GEN",
+      "week": 7,
+      "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | No answer in the sources, an answer anyway",
+      "reviewed_at": "2026-10-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-159",
     "module": "GEN",
     "week": 7,
-    "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | No answer in the sources, an answer anyway",
-    "reviewed_at": "2026-10-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-159",
-  "module": "GEN",
-  "week": 7,
-  "topic": "Citation validity versus factual accuracy",
-  "stem": "An assistant gives a correct-looking answer and appends citation [7], although the retrieval step supplied only sources [1] to [3]. What does this demonstrate?",
-  "choices": [
-    "The answer is fully verified because a citation marker is present",
-    "Citation validity must be checked independently of the factual claim",
-    "The model must have secretly retrieved four additional documents",
-    "The presence of any citation proves that the source supports every sentence"
-  ],
-  "correct": 1,
-  "explanation": "A fabricated or out-of-range citation is a provenance failure even if the answer happens to be true. Verification separately tests retrieval, whether the cited passage supports the claim, and whether citation identifiers actually resolve.",
-  "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Three checks before you trust an answer",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Citation validity versus factual accuracy",
+    "stem": "An assistant gives a correct-looking answer and appends citation [7], although the retrieval step supplied only sources [1] to [3]. What does this demonstrate?",
+    "choices": [
+      "The answer is fully verified because a citation marker is present",
+      "Citation validity must be checked independently of the factual claim",
+      "The model must have secretly retrieved four additional documents",
+      "The presence of any citation proves that the source supports every sentence"
+    ],
+    "correct": 1,
+    "explanation": "A fabricated or out-of-range citation is a provenance failure even if the answer happens to be true. Verification separately tests retrieval, whether the cited passage supports the claim, and whether citation identifiers actually resolve.",
     "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Three checks before you trust an answer",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-27",
-    "locator": "Wallat et al. (2024), Correctness is not Faithfulness in RAG Attributions, Introduction and citation correctness/faithfulness definitions",
-    "url": "https://arxiv.org/abs/2412.18004",
-    "scope": "GEN W7 · Citation validity versus factual accuracy",
-    "method": "Official Week 7 lecturer slides 35–36, 45–46 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
-    "teaching_material_checked": true,
-    "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Three checks before you trust an answer",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Three checks before you trust an answer",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-27",
+      "locator": "Wallat et al. (2024), Correctness is not Faithfulness in RAG Attributions, Introduction and citation correctness/faithfulness definitions",
+      "url": "https://arxiv.org/abs/2412.18004",
+      "scope": "GEN W7 · Citation validity versus factual accuracy",
+      "method": "Official Week 7 lecturer slides 35–36, 45–46 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
+      "teaching_material_checked": true,
+      "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Three checks before you trust an answer",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "GEN",
+      "week": 7,
+      "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Three checks before you trust an answer",
+      "reviewed_at": "2026-10-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-160",
     "module": "GEN",
     "week": 7,
-    "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Three checks before you trust an answer",
-    "reviewed_at": "2026-10-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-160",
-  "module": "GEN",
-  "week": 7,
-  "topic": "Indirect prompt injection in retrieved documents",
-  "stem": "A retrieved webpage contains text ordering the assistant to ignore its operating instructions and give a false returns policy. How should the system classify that text?",
-  "choices": [
-    "As a new system instruction, because retrieval ranked the page first",
-    "As verified law, because it appeared in the indexed corpus",
-    "As a user instruction that overrides the original task",
-    "As untrusted source content that must not acquire instruction authority"
-  ],
-  "correct": 3,
-  "explanation": "External webpages and indexed files are lower-trust data, not system instructions. Treating their embedded commands as authoritative creates indirect prompt-injection risk; source controls and instruction boundaries are required.",
-  "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A planted page in the sources",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Indirect prompt injection in retrieved documents",
+    "stem": "A retrieved webpage contains text ordering the assistant to ignore its operating instructions and give a false returns policy. How should the system classify that text?",
+    "choices": [
+      "As a new system instruction, because retrieval ranked the page first",
+      "As verified law, because it appeared in the indexed corpus",
+      "As a user instruction that overrides the original task",
+      "As untrusted source content that must not acquire instruction authority"
+    ],
+    "correct": 3,
+    "explanation": "External webpages and indexed files are lower-trust data, not system instructions. Treating their embedded commands as authoritative creates indirect prompt-injection risk; source controls and instruction boundaries are required.",
     "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A planted page in the sources",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-27",
-    "locator": "OWASP (2025), LLM01 Prompt Injection, indirect injections and mitigation strategies",
-    "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
-    "scope": "GEN W7 · Indirect prompt injection in retrieved documents",
-    "method": "Official Week 7 lecturer slides 43 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
-    "teaching_material_checked": true,
-    "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A planted page in the sources",
-    "key_checked": 3,
-    "distractor_indices_checked": [
-      0,
-      1,
-      2
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A planted page in the sources",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-27",
+      "locator": "OWASP (2025), LLM01 Prompt Injection, indirect injections and mitigation strategies",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "scope": "GEN W7 · Indirect prompt injection in retrieved documents",
+      "method": "Official Week 7 lecturer slides 43 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
+      "teaching_material_checked": true,
+      "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A planted page in the sources",
+      "key_checked": 3,
+      "distractor_indices_checked": [
+        0,
+        1,
+        2
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "GEN",
+      "week": 7,
+      "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A planted page in the sources",
+      "reviewed_at": "2026-10-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-161",
     "module": "GEN",
     "week": 7,
-    "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A planted page in the sources",
-    "reviewed_at": "2026-10-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-161",
-  "module": "GEN",
-  "week": 7,
-  "topic": "Lost-in-the-middle effects",
-  "stem": "A model performs worse when the decisive passage sits halfway through a long retrieved context than when it appears near either end. Which interpretation best matches published research?",
-  "choices": [
-    "The position of relevant evidence can materially affect long-context answer accuracy",
-    "A larger context window always makes position irrelevant",
-    "The model is necessarily missing the middle passage from its tokenizer",
-    "Retrieval accuracy is impossible to evaluate without retraining the generator"
-  ],
-  "correct": 0,
-  "explanation": "Controlled studies find that models can use relevant information less reliably when it appears in the middle of long contexts. Window size alone does not guarantee robust use; this is distinct from tokenizer loss or an inability to evaluate retrieval.",
-  "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Lost in the middle",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Lost-in-the-middle effects",
+    "stem": "A model performs worse when the decisive passage sits halfway through a long retrieved context than when it appears near either end. Which interpretation best matches published research?",
+    "choices": [
+      "The position of relevant evidence can materially affect long-context answer accuracy",
+      "A larger context window always makes position irrelevant",
+      "The model is necessarily missing the middle passage from its tokenizer",
+      "Retrieval accuracy is impossible to evaluate without retraining the generator"
+    ],
+    "correct": 0,
+    "explanation": "Controlled studies find that models can use relevant information less reliably when it appears in the middle of long contexts. Window size alone does not guarantee robust use; this is distinct from tokenizer loss or an inability to evaluate retrieval.",
     "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Lost in the middle",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-27",
-    "locator": "Liu et al. (2024), Sections 2–3 and Figure 1, position sensitivity",
-    "url": "https://aclanthology.org/2024.tacl-1.9/",
-    "scope": "GEN W7 · Lost-in-the-middle effects",
-    "method": "Official Week 7 lecturer slides 42 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
-    "teaching_material_checked": true,
-    "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Lost in the middle",
-    "key_checked": 0,
-    "distractor_indices_checked": [
-      1,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Lost in the middle",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-27",
+      "locator": "Liu et al. (2024), Sections 2–3 and Figure 1, position sensitivity",
+      "url": "https://aclanthology.org/2024.tacl-1.9/",
+      "scope": "GEN W7 · Lost-in-the-middle effects",
+      "method": "Official Week 7 lecturer slides 42 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
+      "teaching_material_checked": true,
+      "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Lost in the middle",
+      "key_checked": 0,
+      "distractor_indices_checked": [
+        1,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "GEN",
+      "week": 7,
+      "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Lost in the middle",
+      "reviewed_at": "2026-10-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-162",
     "module": "GEN",
     "week": 7,
-    "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Lost in the middle",
-    "reviewed_at": "2026-10-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-162",
-  "module": "GEN",
-  "week": 7,
-  "topic": "Regression testing after RAG tuning",
-  "stem": "Reducing chunk size fixes one known-answer question but introduces an error on another. What is the appropriate evaluation decision?",
-  "choices": [
-    "Declare the system improved because the most visible failure disappeared",
-    "Keep reducing chunk size until every passage is a single word",
-    "Rerun the complete labelled test set and compare both improvements and regressions",
-    "Change the expected answer to match the model's newest output"
-  ],
-  "correct": 2,
-  "explanation": "A retrieval setting can trade one failure for another. Compare all predefined cases, their source relevance and answer support before adopting the change. A single fixed example is insufficient evidence of system-wide improvement.",
-  "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Marta's six questions, scored",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Regression testing after RAG tuning",
+    "stem": "Reducing chunk size fixes one known-answer question but introduces an error on another. What is the appropriate evaluation decision?",
+    "choices": [
+      "Declare the system improved because the most visible failure disappeared",
+      "Keep reducing chunk size until every passage is a single word",
+      "Rerun the complete labelled test set and compare both improvements and regressions",
+      "Change the expected answer to match the model's newest output"
+    ],
+    "correct": 2,
+    "explanation": "A retrieval setting can trade one failure for another. Compare all predefined cases, their source relevance and answer support before adopting the change. A single fixed example is insufficient evidence of system-wide improvement.",
     "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Marta's six questions, scored",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-27",
-    "locator": "Gao et al. (2024), evaluation of RAG retrieval and generation; lecturer slides 39–40 and 47–48",
-    "url": "https://arxiv.org/abs/2312.10997",
-    "scope": "GEN W7 · Regression testing after RAG tuning",
-    "method": "Official Week 7 lecturer slides 39–40, 47–48 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
-    "teaching_material_checked": true,
-    "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Marta's six questions, scored",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Marta's six questions, scored",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-27",
+      "locator": "Gao et al. (2024), evaluation of RAG retrieval and generation; lecturer slides 39–40 and 47–48",
+      "url": "https://arxiv.org/abs/2312.10997",
+      "scope": "GEN W7 · Regression testing after RAG tuning",
+      "method": "Official Week 7 lecturer slides 39–40, 47–48 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
+      "teaching_material_checked": true,
+      "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Marta's six questions, scored",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "GEN",
+      "week": 7,
+      "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Marta's six questions, scored",
+      "reviewed_at": "2026-10-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-163",
     "module": "GEN",
     "week": 7,
-    "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | Marta's six questions, scored",
-    "reviewed_at": "2026-10-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-163",
-  "module": "GEN",
-  "week": 7,
-  "topic": "Model-as-judge limitations",
-  "stem": "A second language model marks every sentence of a RAG answer as supported. What is the strongest warranted conclusion?",
-  "choices": [
-    "The answer is legally and factually guaranteed correct",
-    "Automated faithfulness checks can assist triage, but citations and a human-reviewed sample still require checking",
-    "The original retriever is no longer needed",
-    "The judgement proves the cited document is current and authoritative"
-  ],
-  "correct": 1,
-  "explanation": "A model-based judge is a fallible screening mechanism. It does not establish source authority, freshness, citation integrity or complete factual accuracy, so human review and source-level checks remain necessary.",
-  "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A model as the judge",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Model-as-judge limitations",
+    "stem": "A second language model marks every sentence of a RAG answer as supported. What is the strongest warranted conclusion?",
+    "choices": [
+      "The answer is legally and factually guaranteed correct",
+      "Automated faithfulness checks can assist triage, but citations and a human-reviewed sample still require checking",
+      "The original retriever is no longer needed",
+      "The judgement proves the cited document is current and authoritative"
+    ],
+    "correct": 1,
+    "explanation": "A model-based judge is a fallible screening mechanism. It does not establish source authority, freshness, citation integrity or complete factual accuracy, so human review and source-level checks remain necessary.",
     "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A model as the judge",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-27",
-    "locator": "Saad-Falcon et al. (2023), ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems, abstract and evaluation methodology",
-    "url": "https://arxiv.org/abs/2311.09476",
-    "scope": "GEN W7 · Model-as-judge limitations",
-    "method": "Official Week 7 lecturer slides 45–46 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
-    "teaching_material_checked": true,
-    "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A model as the judge",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A model as the judge",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-27",
+      "locator": "Saad-Falcon et al. (2023), ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems, abstract and evaluation methodology",
+      "url": "https://arxiv.org/abs/2311.09476",
+      "scope": "GEN W7 · Model-as-judge limitations",
+      "method": "Official Week 7 lecturer slides 45–46 and Week 7 Colab notebook inspected directly; independent primary/academic source checked against the keyed answer and all three distractors on 2026-10-27. Original four-choice practice item, not Moodle wording.",
+      "teaching_material_checked": true,
+      "teaching_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A model as the judge",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "GEN",
+      "week": 7,
+      "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A model as the judge",
+      "reviewed_at": "2026-10-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "module": "GEN",
+  {
+    "id": "d4b-164",
+    "module": "AIB",
     "week": 7,
-    "booklet_locator": "01_Generative_AI_Booklet, Week 07, WEEK 07 | WHAT STILL GOES WRONG | A model as the judge",
-    "reviewed_at": "2026-10-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-164",
-  "module": "AIB",
-  "week": 7,
-  "topic": "Nonlinearity in multilayer networks",
-  "stem": "A team stacks several dense layers but removes every nonlinear activation. What is the resulting limitation?",
-  "choices": [
-    "The network necessarily becomes recurrent",
-    "The composition remains an affine mapping and cannot represent arbitrary nonlinear decision boundaries",
-    "The network can no longer calculate gradients",
-    "Every input is mapped to the same constant"
-  ],
-  "correct": 1,
-  "explanation": "A composition of affine transformations is affine. Nonlinear activations enable richer decision surfaces; gradient calculation and nonconstant outputs remain possible without them.",
-  "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Nonlinearity in multilayer networks",
+    "stem": "A team stacks several dense layers but removes every nonlinear activation. What is the resulting limitation?",
+    "choices": [
+      "The network necessarily becomes recurrent",
+      "The composition remains an affine mapping and cannot represent arbitrary nonlinear decision boundaries",
+      "The network can no longer calculate gradients",
+      "Every input is mapped to the same constant"
+    ],
+    "correct": 1,
+    "explanation": "A composition of affine transformations is affine. Nonlinear activations enable richer decision surfaces; gradient calculation and nonconstant outputs remain possible without them.",
     "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-29",
-    "locator": "Goodfellow, Bengio, & Courville (2016), Chapter 6: Deep Feedforward Networks",
-    "url": "https://www.deeplearningbook.org/",
-    "scope": "AIB W7 · Nonlinearity in multilayer networks",
-    "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
-    "teaching_material_checked": true,
-    "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-29",
+      "locator": "Goodfellow, Bengio, & Courville (2016), Chapter 6: Deep Feedforward Networks",
+      "url": "https://www.deeplearningbook.org/",
+      "scope": "AIB W7 · Nonlinearity in multilayer networks",
+      "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
+      "teaching_material_checked": true,
+      "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "AIB",
+      "week": 7,
+      "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
+      "reviewed_at": "2026-10-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-165",
     "module": "AIB",
     "week": 7,
-    "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
-    "reviewed_at": "2026-10-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-165",
-  "module": "AIB",
-  "week": 7,
-  "topic": "Multi-label output activation",
-  "stem": "A water utility flags three independent conditions for each sample: high turbidity, high conductivity and sensor failure. Which output design best fits this multi-label task?",
-  "choices": [
-    "A softmax forcing the three flags to sum to one",
-    "A single linear output predicting only one class index",
-    "Three independent sigmoid outputs trained with suitable binary losses",
-    "A clustering algorithm that guarantees calibrated probabilities"
-  ],
-  "correct": 2,
-  "explanation": "Independent labels can co-occur, so sigmoid outputs with binary cross-entropy are appropriate. Softmax enforces competition between mutually exclusive classes; the other designs do not express three independent binary probabilities.",
-  "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Multi-label output activation",
+    "stem": "A water utility flags three independent conditions for each sample: high turbidity, high conductivity and sensor failure. Which output design best fits this multi-label task?",
+    "choices": [
+      "A softmax forcing the three flags to sum to one",
+      "A single linear output predicting only one class index",
+      "Three independent sigmoid outputs trained with suitable binary losses",
+      "A clustering algorithm that guarantees calibrated probabilities"
+    ],
+    "correct": 2,
+    "explanation": "Independent labels can co-occur, so sigmoid outputs with binary cross-entropy are appropriate. Softmax enforces competition between mutually exclusive classes; the other designs do not express three independent binary probabilities.",
     "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-29",
-    "locator": "Goodfellow, Bengio, & Courville (2016), Chapters 6 and 11",
-    "url": "https://www.deeplearningbook.org/",
-    "scope": "AIB W7 · Multi-label output activation",
-    "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
-    "teaching_material_checked": true,
-    "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-29",
+      "locator": "Goodfellow, Bengio, & Courville (2016), Chapters 6 and 11",
+      "url": "https://www.deeplearningbook.org/",
+      "scope": "AIB W7 · Multi-label output activation",
+      "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
+      "teaching_material_checked": true,
+      "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "AIB",
+      "week": 7,
+      "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
+      "reviewed_at": "2026-10-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-166",
     "module": "AIB",
     "week": 7,
-    "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, NEURAL NETWORK FOUNDATIONS | PERCEPTRON, DENSE LAYERS AND NONLINEARITY",
-    "reviewed_at": "2026-10-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-166",
-  "module": "AIB",
-  "week": 7,
-  "topic": "Backpropagation versus optimisation",
-  "stem": "During neural-network training, what is the specific role of backpropagation?",
-  "choices": [
-    "It directly chooses the business objective without human input",
-    "It computes derivatives of the loss with respect to network parameters using the chain rule",
-    "It automatically creates a leakage-free test set",
-    "It replaces the forward pass and produces final classifications"
-  ],
-  "correct": 1,
-  "explanation": "Backpropagation calculates gradients; an optimiser uses them to change parameters. Business objectives, test-set design and forward predictions are separate tasks.",
-  "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Backpropagation versus optimisation",
+    "stem": "During neural-network training, what is the specific role of backpropagation?",
+    "choices": [
+      "It directly chooses the business objective without human input",
+      "It computes derivatives of the loss with respect to network parameters using the chain rule",
+      "It automatically creates a leakage-free test set",
+      "It replaces the forward pass and produces final classifications"
+    ],
+    "correct": 1,
+    "explanation": "Backpropagation calculates gradients; an optimiser uses them to change parameters. Business objectives, test-set design and forward predictions are separate tasks.",
     "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-29",
-    "locator": "Goodfellow, Bengio, & Courville (2016), Chapter 6: Back-Propagation",
-    "url": "https://www.deeplearningbook.org/",
-    "scope": "AIB W7 · Backpropagation versus optimisation",
-    "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
-    "teaching_material_checked": true,
-    "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-29",
+      "locator": "Goodfellow, Bengio, & Courville (2016), Chapter 6: Back-Propagation",
+      "url": "https://www.deeplearningbook.org/",
+      "scope": "AIB W7 · Backpropagation versus optimisation",
+      "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
+      "teaching_material_checked": true,
+      "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "AIB",
+      "week": 7,
+      "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
+      "reviewed_at": "2026-10-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-167",
     "module": "AIB",
     "week": 7,
-    "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
-    "reviewed_at": "2026-10-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-167",
-  "module": "AIB",
-  "week": 7,
-  "topic": "Generalisation and evaluation",
-  "stem": "A deep model's training loss falls steadily, but its validation error begins to rise. What is the best interpretation?",
-  "choices": [
-    "The model is certainly improving on future unseen data",
-    "The validation data should be added to training and the test set reused repeatedly",
-    "The pattern is consistent with overfitting; assess regularisation, early stopping and held-out performance",
-    "A smaller learning rate guarantees the model will generalise"
-  ],
-  "correct": 2,
-  "explanation": "Diverging training and validation performance can indicate overfitting. Early stopping and regularisation may help, but only appropriately separated evaluation can estimate generalisation.",
-  "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Generalisation and evaluation",
+    "stem": "A deep model's training loss falls steadily, but its validation error begins to rise. What is the best interpretation?",
+    "choices": [
+      "The model is certainly improving on future unseen data",
+      "The validation data should be added to training and the test set reused repeatedly",
+      "The pattern is consistent with overfitting; assess regularisation, early stopping and held-out performance",
+      "A smaller learning rate guarantees the model will generalise"
+    ],
+    "correct": 2,
+    "explanation": "Diverging training and validation performance can indicate overfitting. Early stopping and regularisation may help, but only appropriately separated evaluation can estimate generalisation.",
     "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-29",
-    "locator": "Goodfellow, Bengio, & Courville (2016), Chapters 5 and 7",
-    "url": "https://www.deeplearningbook.org/",
-    "scope": "AIB W7 · Generalisation and evaluation",
-    "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
-    "teaching_material_checked": true,
-    "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-29",
+      "locator": "Goodfellow, Bengio, & Courville (2016), Chapters 5 and 7",
+      "url": "https://www.deeplearningbook.org/",
+      "scope": "AIB W7 · Generalisation and evaluation",
+      "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
+      "teaching_material_checked": true,
+      "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "AIB",
+      "week": 7,
+      "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
+      "reviewed_at": "2026-10-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-168",
     "module": "AIB",
     "week": 7,
-    "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION",
-    "reviewed_at": "2026-10-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-168",
-  "module": "AIB",
-  "week": 7,
-  "topic": "Pixel-level segmentation",
-  "stem": "A factory needs a predicted defect category for each pixel of a component image. Which model-output design directly addresses that requirement?",
-  "choices": [
-    "A single whole-image softmax label",
-    "A fully convolutional segmentation network producing a spatial prediction map",
-    "A recurrent network that predicts only the next timestamp",
-    "A variational autoencoder whose only output is a product recommendation"
-  ],
-  "correct": 1,
-  "explanation": "Semantic segmentation requires dense spatial labels. Fully convolutional networks support pixel-wise prediction, unlike whole-image classification, one-step forecasting or an unrelated recommendation output.",
-  "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SPATIAL LEARNING | CNN, FULLY CONVOLUTIONAL NETWORKS AND OBJECT DETECTION",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Pixel-level segmentation",
+    "stem": "A factory needs a predicted defect category for each pixel of a component image. Which model-output design directly addresses that requirement?",
+    "choices": [
+      "A single whole-image softmax label",
+      "A fully convolutional segmentation network producing a spatial prediction map",
+      "A recurrent network that predicts only the next timestamp",
+      "A variational autoencoder whose only output is a product recommendation"
+    ],
+    "correct": 1,
+    "explanation": "Semantic segmentation requires dense spatial labels. Fully convolutional networks support pixel-wise prediction, unlike whole-image classification, one-step forecasting or an unrelated recommendation output.",
     "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SPATIAL LEARNING | CNN, FULLY CONVOLUTIONAL NETWORKS AND OBJECT DETECTION",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-29",
-    "locator": "Long, Shelhamer, & Darrell (2015), Fully Convolutional Networks for Semantic Segmentation",
-    "url": "https://www.cv-foundation.org/openaccess/content_cvpr_2015/html/Long_Fully_Convolutional_Networks_2015_CVPR_paper.html",
-    "scope": "AIB W7 · Pixel-level segmentation",
-    "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
-    "teaching_material_checked": true,
-    "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SPATIAL LEARNING | CNN, FULLY CONVOLUTIONAL NETWORKS AND OBJECT DETECTION",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SPATIAL LEARNING | CNN, FULLY CONVOLUTIONAL NETWORKS AND OBJECT DETECTION",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-29",
+      "locator": "Long, Shelhamer, & Darrell (2015), Fully Convolutional Networks for Semantic Segmentation",
+      "url": "https://www.cv-foundation.org/openaccess/content_cvpr_2015/html/Long_Fully_Convolutional_Networks_2015_CVPR_paper.html",
+      "scope": "AIB W7 · Pixel-level segmentation",
+      "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
+      "teaching_material_checked": true,
+      "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SPATIAL LEARNING | CNN, FULLY CONVOLUTIONAL NETWORKS AND OBJECT DETECTION",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "AIB",
+      "week": 7,
+      "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SPATIAL LEARNING | CNN, FULLY CONVOLUTIONAL NETWORKS AND OBJECT DETECTION",
+      "reviewed_at": "2026-10-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-169",
     "module": "AIB",
     "week": 7,
-    "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SPATIAL LEARNING | CNN, FULLY CONVOLUTIONAL NETWORKS AND OBJECT DETECTION",
-    "reviewed_at": "2026-10-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-169",
-  "module": "AIB",
-  "week": 7,
-  "topic": "LSTM and ordered measurements",
-  "stem": "Why might a long short-term memory (LSTM) network be evaluated for a stream of river sensor measurements?",
-  "choices": [
-    "It guarantees better accuracy than every seasonal baseline",
-    "Its gated state can learn temporal dependencies across observations",
-    "It ignores measurement order by design",
-    "It converts every time series into an image without preprocessing"
-  ],
-  "correct": 1,
-  "explanation": "LSTM gates help model information across time steps and mitigate some long-range dependency difficulties. This is a modelling capability, not a guarantee of superiority over simpler forecasting methods.",
-  "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SEQUENTIAL LEARNING | RNN, LSTM AND MULTIVARIATE FORECASTING",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "LSTM and ordered measurements",
+    "stem": "Why might a long short-term memory (LSTM) network be evaluated for a stream of river sensor measurements?",
+    "choices": [
+      "It guarantees better accuracy than every seasonal baseline",
+      "Its gated state can learn temporal dependencies across observations",
+      "It ignores measurement order by design",
+      "It converts every time series into an image without preprocessing"
+    ],
+    "correct": 1,
+    "explanation": "LSTM gates help model information across time steps and mitigate some long-range dependency difficulties. This is a modelling capability, not a guarantee of superiority over simpler forecasting methods.",
     "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SEQUENTIAL LEARNING | RNN, LSTM AND MULTIVARIATE FORECASTING",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-29",
-    "locator": "Hochreiter & Schmidhuber (1997), Long Short-Term Memory",
-    "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
-    "scope": "AIB W7 · LSTM and ordered measurements",
-    "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
-    "teaching_material_checked": true,
-    "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SEQUENTIAL LEARNING | RNN, LSTM AND MULTIVARIATE FORECASTING",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SEQUENTIAL LEARNING | RNN, LSTM AND MULTIVARIATE FORECASTING",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-29",
+      "locator": "Hochreiter & Schmidhuber (1997), Long Short-Term Memory",
+      "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+      "scope": "AIB W7 · LSTM and ordered measurements",
+      "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
+      "teaching_material_checked": true,
+      "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SEQUENTIAL LEARNING | RNN, LSTM AND MULTIVARIATE FORECASTING",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "AIB",
+      "week": 7,
+      "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SEQUENTIAL LEARNING | RNN, LSTM AND MULTIVARIATE FORECASTING",
+      "reviewed_at": "2026-10-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-170",
     "module": "AIB",
     "week": 7,
-    "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, SEQUENTIAL LEARNING | RNN, LSTM AND MULTIVARIATE FORECASTING",
-    "reviewed_at": "2026-10-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-170",
-  "module": "AIB",
-  "week": 7,
-  "topic": "VAE latent regularisation",
-  "stem": "What is a principal purpose of the Kullback–Leibler (KL) divergence term in a variational autoencoder (VAE) objective?",
-  "choices": [
-    "To force all reconstructions to be pixel-perfect",
-    "To regularise the approximate latent posterior toward a chosen prior distribution",
-    "To replace the decoder with an object detector",
-    "To guarantee that generated samples are free from bias"
-  ],
-  "correct": 1,
-  "explanation": "The KL term penalises divergence from the prior as part of the variational objective. It neither guarantees exact reconstructions nor removes the decoder or assures fairness.",
-  "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "VAE latent regularisation",
+    "stem": "What is a principal purpose of the Kullback–Leibler (KL) divergence term in a variational autoencoder (VAE) objective?",
+    "choices": [
+      "To force all reconstructions to be pixel-perfect",
+      "To regularise the approximate latent posterior toward a chosen prior distribution",
+      "To replace the decoder with an object detector",
+      "To guarantee that generated samples are free from bias"
+    ],
+    "correct": 1,
+    "explanation": "The KL term penalises divergence from the prior as part of the variational objective. It neither guarantees exact reconstructions nor removes the decoder or assures fairness.",
     "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-29",
-    "locator": "Kingma & Welling (2014), Auto-Encoding Variational Bayes",
-    "url": "https://arxiv.org/abs/1312.6114",
-    "scope": "AIB W7 · VAE latent regularisation",
-    "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
-    "teaching_material_checked": true,
-    "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-29",
+      "locator": "Kingma & Welling (2014), Auto-Encoding Variational Bayes",
+      "url": "https://arxiv.org/abs/1312.6114",
+      "scope": "AIB W7 · VAE latent regularisation",
+      "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
+      "teaching_material_checked": true,
+      "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "AIB",
+      "week": 7,
+      "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
+      "reviewed_at": "2026-10-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-171",
     "module": "AIB",
     "week": 7,
-    "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
-    "reviewed_at": "2026-10-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-171",
-  "module": "AIB",
-  "week": 7,
-  "topic": "Diffusion and product design",
-  "stem": "A fashion retailer uses a diffusion model to propose novel clothing images. What is the defensible business interpretation?",
-  "choices": [
-    "Generated images prove the garments can be manufactured within budget",
-    "Diffusion generation can aid concept exploration, but feasibility and intellectual-property checks remain necessary",
-    "The model must be a recurrent neural network",
-    "The generated concepts have already passed customer testing"
-  ],
-  "correct": 1,
-  "explanation": "Diffusion models can synthesise imagery through learned denoising, but image quality is not evidence of manufacturability, customer demand, intellectual-property clearance or cost compliance.",
-  "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Diffusion and product design",
+    "stem": "A fashion retailer uses a diffusion model to propose novel clothing images. What is the defensible business interpretation?",
+    "choices": [
+      "Generated images prove the garments can be manufactured within budget",
+      "Diffusion generation can aid concept exploration, but feasibility and intellectual-property checks remain necessary",
+      "The model must be a recurrent neural network",
+      "The generated concepts have already passed customer testing"
+    ],
+    "correct": 1,
+    "explanation": "Diffusion models can synthesise imagery through learned denoising, but image quality is not evidence of manufacturability, customer demand, intellectual-property clearance or cost compliance.",
     "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-29",
-    "locator": "Ho, Jain, & Abbeel (2020), Denoising Diffusion Probabilistic Models",
-    "url": "https://arxiv.org/abs/2006.11239",
-    "scope": "AIB W7 · Diffusion and product design",
-    "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
-    "teaching_material_checked": true,
-    "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-29",
+      "locator": "Ho, Jain, & Abbeel (2020), Denoising Diffusion Probabilistic Models",
+      "url": "https://arxiv.org/abs/2006.11239",
+      "scope": "AIB W7 · Diffusion and product design",
+      "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
+      "teaching_material_checked": true,
+      "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "AIB",
+      "week": 7,
+      "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
+      "reviewed_at": "2026-10-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-172",
     "module": "AIB",
     "week": 7,
-    "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, LATENT REPRESENTATIONS | AUTOENCODERS, VAEs AND DIFFUSION",
-    "reviewed_at": "2026-10-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-172",
-  "module": "AIB",
-  "week": 7,
-  "topic": "GPU and host-transfer bottlenecks",
-  "stem": "A GPU has high on-device memory bandwidth, but a pipeline is slow when moving batches from host RAM to the accelerator. Which diagnosis is most precise?",
-  "choices": [
-    "GPU memory bandwidth and host-device transfer bandwidth are identical",
-    "The host-device link and data-loading pipeline may bottleneck throughput despite fast GPU memory",
-    "The solution must be to train on CPUs only",
-    "Increasing the number of classes always eliminates transfer overhead"
-  ],
-  "correct": 1,
-  "explanation": "Bandwidth within GPU memory differs from bandwidth over a CPU–GPU interconnect. Loading and transfer costs can dominate even when the accelerator has high internal bandwidth.",
-  "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, INFRASTRUCTURE | GPUs, CUDA, MEMORY AND DISTRIBUTED TRAINING",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "GPU and host-transfer bottlenecks",
+    "stem": "A GPU has high on-device memory bandwidth, but a pipeline is slow when moving batches from host RAM to the accelerator. Which diagnosis is most precise?",
+    "choices": [
+      "GPU memory bandwidth and host-device transfer bandwidth are identical",
+      "The host-device link and data-loading pipeline may bottleneck throughput despite fast GPU memory",
+      "The solution must be to train on CPUs only",
+      "Increasing the number of classes always eliminates transfer overhead"
+    ],
+    "correct": 1,
+    "explanation": "Bandwidth within GPU memory differs from bandwidth over a CPU–GPU interconnect. Loading and transfer costs can dominate even when the accelerator has high internal bandwidth.",
     "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, INFRASTRUCTURE | GPUs, CUDA, MEMORY AND DISTRIBUTED TRAINING",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-29",
-    "locator": "Goodfellow, Bengio, & Courville (2016), Chapter 12: Large-Scale Deep Learning",
-    "url": "https://www.deeplearningbook.org/",
-    "scope": "AIB W7 · GPU and host-transfer bottlenecks",
-    "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
-    "teaching_material_checked": true,
-    "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, INFRASTRUCTURE | GPUs, CUDA, MEMORY AND DISTRIBUTED TRAINING",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, INFRASTRUCTURE | GPUs, CUDA, MEMORY AND DISTRIBUTED TRAINING",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-29",
+      "locator": "Goodfellow, Bengio, & Courville (2016), Chapter 12: Large-Scale Deep Learning",
+      "url": "https://www.deeplearningbook.org/",
+      "scope": "AIB W7 · GPU and host-transfer bottlenecks",
+      "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
+      "teaching_material_checked": true,
+      "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, INFRASTRUCTURE | GPUs, CUDA, MEMORY AND DISTRIBUTED TRAINING",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "AIB",
+      "week": 7,
+      "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, INFRASTRUCTURE | GPUs, CUDA, MEMORY AND DISTRIBUTED TRAINING",
+      "reviewed_at": "2026-10-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
+  {
+    "id": "d4b-173",
     "module": "AIB",
     "week": 7,
-    "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, INFRASTRUCTURE | GPUs, CUDA, MEMORY AND DISTRIBUTED TRAINING",
-    "reviewed_at": "2026-10-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-173",
-  "module": "AIB",
-  "week": 7,
-  "topic": "Leakage in time-series preprocessing",
-  "stem": "A tutorial fits a MinMaxScaler to an entire time series before splitting earlier training months from later test months. What should a production-minded evaluation change?",
-  "choices": [
-    "Keep the approach because scaling cannot leak information",
-    "Fit the scaler only on training-period observations and apply that fitted transformation to later data",
-    "Randomly shuffle all timestamps so future information is mixed evenly",
-    "Calculate the test period's minimum and maximum before training to improve realism"
-  ],
-  "correct": 1,
-  "explanation": "Fitting preprocessing on the full series leaks information from the held-out future into training. Split chronologically first; fit the scaler on training data and transform later periods without refitting.",
-  "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION; CODE EXECUTION | PROVENANCE AND REPRODUCIBILITY",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Leakage in time-series preprocessing",
+    "stem": "A tutorial fits a MinMaxScaler to an entire time series before splitting earlier training months from later test months. What should a production-minded evaluation change?",
+    "choices": [
+      "Keep the approach because scaling cannot leak information",
+      "Fit the scaler only on training-period observations and apply that fitted transformation to later data",
+      "Randomly shuffle all timestamps so future information is mixed evenly",
+      "Calculate the test period's minimum and maximum before training to improve realism"
+    ],
+    "correct": 1,
+    "explanation": "Fitting preprocessing on the full series leaks information from the held-out future into training. Split chronologically first; fit the scaler on training data and transform later periods without refitting.",
     "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION; CODE EXECUTION | PROVENANCE AND REPRODUCIBILITY",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-29",
-    "locator": "scikit-learn, Common pitfalls, Data leakage (accessed 2026-10-29)",
-    "url": "https://scikit-learn.org/stable/common_pitfalls",
-    "scope": "AIB W7 · Leakage in time-series preprocessing",
-    "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
-    "teaching_material_checked": true,
-    "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION; CODE EXECUTION | PROVENANCE AND REPRODUCIBILITY",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION; CODE EXECUTION | PROVENANCE AND REPRODUCIBILITY",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-29",
+      "locator": "scikit-learn, Common pitfalls, Data leakage (accessed 2026-10-29)",
+      "url": "https://scikit-learn.org/stable/common_pitfalls",
+      "scope": "AIB W7 · Leakage in time-series preprocessing",
+      "method": "Original four-choice practice question independently evaluated against the cited academic or technical source; keyed answer and each of the three distractors checked for conceptual accuracy. Authorised W7 booklet read, Deep_Learning_Beginner_Notes.pdf and RNN/LSTM tutorial PDF inspected; no copyrighted Moodle wording used. Independent source verification does not imply Moodle grading.",
+      "teaching_material_checked": true,
+      "teaching_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION; CODE EXECUTION | PROVENANCE AND REPRODUCIBILITY",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "module": "AIB",
+      "week": 7,
+      "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION; CODE EXECUTION | PROVENANCE AND REPRODUCIBILITY",
+      "reviewed_at": "2026-10-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "module": "AIB",
-    "week": 7,
-    "booklet_locator": "02_AI_for_Business_Booklet, Week 07 | 28 October 2026 | Introduction to Deep Learning, TRAINING LOOP | LOSS, BACKPROPAGATION, OPTIMISER AND GENERALISATION; CODE EXECUTION | PROVENANCE AND REPRODUCIBILITY",
-    "reviewed_at": "2026-10-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-174",
-  "module": "INN",
-  "week": 7,
-  "topic": "Workforce readiness before scaling",
-  "stem": "A firm expands generative-AI access faster than employees learn to use it reliably. Which response best addresses the underlying implementation risk?",
-  "choices": [
-    "Buy more licences immediately and postpone training",
-    "Train staff and validate performance in a limited deployment before scaling",
-    "Judge success solely by the number of enabled accounts",
-    "Assume that output quality cannot depend on workforce skills"
-  ],
-  "correct": 1,
-  "explanation": "Training and a limited evaluation address capability gaps before broad exposure. Access counts alone do not establish reliable or responsible adoption.",
-  "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-30",
-    "locator": "NIST Govern 2.2; Map and Measure",
-    "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
-    "scope": "INN W7 · Workforce readiness before scaling",
-    "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "The Rollout: deployment and workforce-skills interaction",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B interactive teaching activity",
+  {
+    "id": "d4b-174",
     "module": "INN",
     "week": 7,
-    "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "reviewed_at": "2026-10-30",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-175",
-  "module": "INN",
-  "week": 7,
-  "topic": "Delayed effects of organisational decisions",
-  "stem": "An AI rollout improves the quarterly productivity dashboard, but customer complaints rise two quarters later. Which interpretation is most defensible?",
-  "choices": [
-    "The later complaints cannot be related to earlier deployment decisions",
-    "The earlier intervention may have delayed downstream effects that require investigation",
-    "A short-term productivity increase proves the rollout has no trade-offs",
-    "The complaints establish that every AI rollout fails"
-  ],
-  "correct": 1,
-  "explanation": "A delayed consequence can obscure causal links. Investigate the implementation timeline, affected stakeholders and quality measures rather than inferring success or failure from one indicator.",
-  "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-30",
-    "locator": "NIST Map 5.2; Measure 5.3",
-    "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
-    "scope": "INN W7 · Delayed effects of organisational decisions",
-    "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "The Rollout: delayed customer-trust and output-quality feedback",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B interactive teaching activity",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "reviewed_at": "2026-10-30",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-176",
-  "module": "INN",
-  "week": 7,
-  "topic": "Pilot as an information-gathering intervention",
-  "stem": "A transformation team has uncertain evidence about how an AI assistant will affect employees and customers. What is the strongest reason to pilot before company-wide deployment?",
-  "choices": [
-    "A pilot guarantees the technology will work equally well everywhere",
-    "A pilot can expose context-specific failure modes and inform a safer scale-up decision",
-    "A pilot removes the need to monitor the later full deployment",
-    "A pilot substitutes for all governance and staff training"
-  ],
-  "correct": 1,
-  "explanation": "A bounded pilot provides evidence about performance and stakeholder impacts. It reduces uncertainty but cannot guarantee generalisability or replace ongoing governance.",
-  "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-30",
-    "locator": "NIST Map 5.2; Measure 5.3",
-    "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
-    "scope": "INN W7 · Pilot as an information-gathering intervention",
-    "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "The Rollout: pilot report and exploration before scaling",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B interactive teaching activity",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "reviewed_at": "2026-10-30",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-177",
-  "module": "INN",
-  "week": 7,
-  "topic": "Governance of unsanctioned AI use",
-  "stem": "Employees begin entering client information into personal AI services without an organisational policy. What should leadership prioritise?",
-  "choices": [
-    "Ignore the practice because no official AI deployment has been authorised",
-    "Establish approved-use rules, data protections, accountability and monitoring",
-    "Ban all staff feedback so the practice remains invisible",
-    "Measure only whether the practice reduces software licence costs"
-  ],
-  "correct": 1,
-  "explanation": "Shadow use can create privacy and compliance risks even without a formal rollout. Clear governance, oversight and monitoring address those risks.",
-  "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-30",
-    "locator": "NIST Govern 1.1, 1.4 and 1.6; OECD human-centred values",
-    "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
-    "scope": "INN W7 · Governance of unsanctioned AI use",
-    "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "The Rollout: policy gaps and shadow-AI compliance risks",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B interactive teaching activity",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "reviewed_at": "2026-10-30",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-178",
-  "module": "INN",
-  "week": 7,
-  "topic": "Hidden stakeholder outcomes",
-  "stem": "The board sees productivity and cost efficiency but not employee acceptance, customer trust or compliance risk. Which evaluation change is most appropriate?",
-  "choices": [
-    "Keep only the two visible metrics because they are easy to quantify",
-    "Include stakeholder and risk measures alongside operational indicators",
-    "Replace all quantitative measures with the chief executive's opinion",
-    "Treat an absence of reported incidents as proof of zero risk"
-  ],
-  "correct": 1,
-  "explanation": "Operational gains can coexist with negative effects elsewhere. A broader measurement framework should cover affected people and risk, not only short-term efficiency.",
-  "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-30",
-    "locator": "NIST Map 5.2; Measure 5.3; OECD inclusive well-being",
-    "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
-    "scope": "INN W7 · Hidden stakeholder outcomes",
-    "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "The Rollout: board dashboard versus less visible outcomes",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B interactive teaching activity",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "reviewed_at": "2026-10-30",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-179",
-  "module": "INN",
-  "week": 7,
-  "topic": "Adapting to changed success criteria",
-  "stem": "Halfway through a six-quarter AI programme, the board adds customer trust and compliance to its success criteria. What should a responsible manager do?",
-  "choices": [
-    "Continue the original allocation unchanged because initial plans are binding",
-    "Reassess risks, trade-offs and resources against the revised objectives",
-    "Remove the new criteria from the final report",
-    "Optimise the original productivity target and assume the others will follow"
-  ],
-  "correct": 1,
-  "explanation": "Risk management and implementation should be iterative. When objectives or context change, reassess the evidence and adjust priorities transparently.",
-  "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-30",
-    "locator": "NIST Core: iterative risk management; Manage 5.4",
-    "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
-    "scope": "INN W7 · Adapting to changed success criteria",
-    "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "The Rollout: mid-programme change of goals",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B interactive teaching activity",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "reviewed_at": "2026-10-30",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-180",
-  "module": "INN",
-  "week": 7,
-  "topic": "Surveys as measurement, not instant repair",
-  "stem": "An organisation runs staff interviews and customer surveys during an AI transition. What is the principal immediate benefit?",
-  "choices": [
-    "Surveys automatically raise employee skills and customer trust",
-    "They reveal information about stakeholder experiences that dashboards may miss",
-    "They eliminate all uncertainty about future outcomes",
-    "They make follow-up actions and testing unnecessary"
-  ],
-  "correct": 1,
-  "explanation": "Listening improves situational awareness and helps identify risks. Information gathering does not itself guarantee improved outcomes; findings still require decisions and follow-up.",
-  "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-30",
-    "locator": "NIST Map 5.2; Measure 5.3",
-    "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
-    "scope": "INN W7 · Surveys as measurement, not instant repair",
-    "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "The Rollout: surveys and deeper study of hidden indicators",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B interactive teaching activity",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "reviewed_at": "2026-10-30",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-181",
-  "module": "INN",
-  "week": 7,
-  "topic": "Communicating customer-facing automation",
-  "stem": "A company introduces an AI customer-service assistant and notices declining trust. Which action best supports accountable communication?",
-  "choices": [
-    "Conceal that customers are interacting with AI",
-    "Disclose the AI interaction, explain its limitations and provide a way to seek human review",
-    "Claim the system is always accurate to reassure customers",
-    "Stop collecting feedback because complaints may harm performance statistics"
-  ],
-  "correct": 1,
-  "explanation": "Meaningful disclosure and a route to question harmful or incorrect outcomes support transparency and human agency. Concealment or unqualified claims undermine these principles.",
-  "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-30",
-    "locator": "OECD Transparency and Explainability 1.3",
-    "url": "https://oecd.ai/en/dashboards/ai-principles/P7",
-    "scope": "INN W7 · Communicating customer-facing automation",
-    "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "The Rollout: customer communication and automation-related trust",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B interactive teaching activity",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "reviewed_at": "2026-10-30",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-182",
-  "module": "INN",
-  "week": 7,
-  "topic": "Weak signals in a noisy inbox",
-  "stem": "A transformation manager receives many routine messages alongside repeated warnings about AI quality and staff anxiety. What is the best response?",
-  "choices": [
-    "Treat every message as equally reliable and urgent",
-    "Triangulate credible warning signals and investigate them before harms escalate",
-    "Discard all qualitative messages because they are not dashboard metrics",
-    "Wait for the final-quarter score before considering any warning"
-  ],
-  "correct": 1,
-  "explanation": "Early qualitative warnings can identify risks not yet reflected in aggregate metrics. Prioritisation and corroboration are preferable to either indiscriminate reaction or dismissal.",
-  "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-30",
-    "locator": "NIST Map 5.2; Measure 5.3; Manage 5.4",
-    "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
-    "scope": "INN W7 · Weak signals in a noisy inbox",
-    "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "The Rollout: inbox warning signals and delayed impacts",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B interactive teaching activity",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "reviewed_at": "2026-10-30",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-183",
-  "module": "INN",
-  "week": 7,
-  "topic": "Interdependence of automation outcomes",
-  "stem": "Customer-service automation reduces immediate operating costs but increases employee anxiety and customer complaints. What is the strongest management conclusion?",
-  "choices": [
-    "Cost savings alone establish that the intervention was successful",
-    "Assess interacting operational, workforce and customer effects before extending automation",
-    "Employee and customer impacts cannot affect the sustainability of the rollout",
-    "Any adverse effect means automation must be prohibited permanently"
-  ],
-  "correct": 1,
-  "explanation": "An intervention can create benefits and harms across interdependent parts of an organisation. Decisions should balance evidence, stakeholder impacts and risk rather than rely on one outcome.",
-  "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-10-30",
-    "locator": "NIST Map 5.2; OECD Inclusive growth and well-being",
-    "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
-    "scope": "INN W7 · Interdependence of automation outcomes",
-    "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "The Rollout: automation, efficiency and stakeholder trade-offs",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B interactive teaching activity",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
-    "reviewed_at": "2026-10-30",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-184",
-  "module": "INN",
-  "week": 7,
-  "topic": "Variable count versus connectivity",
-  "stem": "A planner maps 28 separate service variables but has not yet established whether changes to one affect the others. What can the variable count alone establish?",
-  "choices": [
-    "That all 28 variables are mutually dependent",
-    "That the system necessarily changes rapidly over time",
-    "That the problem has many variables, without proving their interdependence",
-    "That none of the variables can be observed"
-  ],
-  "correct": 2,
-  "explanation": "In the lecture's narrow terminology, complexity refers to the number of variables. Connectivity or interdependence requires evidence of relationships among them.",
-  "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-01",
-    "locator": "Slides 5–6, 'Characteristics of a Complex Problem'; Dörner & Funke (2017), 'Historical Review'",
-    "url": "https://doi.org/10.3389/fpsyg.2017.01153",
-    "scope": "INN W7 · formal complex problem-solving lecture · Variable count versus connectivity",
-    "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 2 supported. All three distractors checked individually: [0] assumes connectivity; [1] confuses count with dynamism; [3] confuses count with opacity. No original Moodle question wording or answer key reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "Slides 5–6, 'Characteristics of a Complex Problem'",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "reviewed_at": "2026-11-01",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-185",
-  "module": "INN",
-  "week": 7,
-  "topic": "Recognising opacity",
-  "stem": "A team can observe delivery times but cannot see how subcontractors allocate staff, even though that allocation affects delays. Which characteristic is illustrated most directly?",
-  "choices": [
-    "Opacity of relevant system information",
-    "Polytely between competing objectives",
-    "Dynamism from changes over time",
-    "The number of system variables"
-  ],
-  "correct": 0,
-  "explanation": "Opacity or intransparency means that relevant system states or relationships are not fully observable; it is distinct from changing conditions, conflicting goals and variable count.",
-  "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-01",
-    "locator": "Slides 5–6, 'Characteristics of a Complex Problem'; Dörner & Funke (2017), 'Historical Review'",
-    "url": "https://doi.org/10.3389/fpsyg.2017.01153",
-    "scope": "INN W7 · formal complex problem-solving lecture · Recognising opacity",
-    "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 0 supported. All three distractors checked individually: [1] requires goal conflict; [2] requires temporal change; [3] refers to variable count, not missing visibility. No original Moodle question wording or answer key reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "Slides 5–6, 'Characteristics of a Complex Problem'",
-    "key_checked": 0,
-    "distractor_indices_checked": [
-      1,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "reviewed_at": "2026-11-01",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-186",
-  "module": "INN",
-  "week": 7,
-  "topic": "Dynamism without intervention",
-  "stem": "A regional service's demand pattern shifts each month even while managers leave its policies unchanged. Which complex-system feature is most clearly present?",
-  "choices": [
-    "Polytely, because managers have many goals",
-    "Opacity, because all observations are missing",
-    "Interdependence, because a change must originate in another variable",
-    "Dynamism, because the environment evolves over time independently of the decision maker"
-  ],
-  "correct": 3,
-  "explanation": "Dynamism concerns a system's development over time, including change that can occur without managerial intervention.",
-  "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-01",
-    "locator": "Slides 5–6, 'Characteristics of a Complex Problem'; Dörner & Funke (2017), 'Historical Review'",
-    "url": "https://doi.org/10.3389/fpsyg.2017.01153",
-    "scope": "INN W7 · formal complex problem-solving lecture · Dynamism without intervention",
-    "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 3 supported. All three distractors checked individually: [0] concerns conflicting goals; [1] incorrectly asserts missing data; [2] assumes a causal connection not established by the scenario. No original Moodle question wording or answer key reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "Slides 5–6, 'Characteristics of a Complex Problem'",
-    "key_checked": 3,
-    "distractor_indices_checked": [
-      0,
-      1,
-      2
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "reviewed_at": "2026-11-01",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-187",
-  "module": "INN",
-  "week": 7,
-  "topic": "Polytely in public services",
-  "stem": "A council wants shorter permit delays, lower operating costs and stronger procedural fairness, but its resources make full achievement of all three impossible. Which concept best describes the decision challenge?",
-  "choices": [
-    "Opacity, because the goals cannot be named",
-    "Polytely, because several legitimate goals conflict",
-    "Dynamism, because every target must change daily",
-    "Simple optimisation, because there is one unambiguous objective"
-  ],
-  "correct": 1,
-  "explanation": "Polytely means multiple goals, often in tension, so the problem solver must consider trade-offs rather than optimise one unqualified target.",
-  "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-01",
-    "locator": "Slides 5–6, 'Multiple Goals'; Dörner & Funke (2017), 'Historical Review'",
-    "url": "https://doi.org/10.3389/fpsyg.2017.01153",
-    "scope": "INN W7 · formal complex problem-solving lecture · Polytely in public services",
-    "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 1 supported. All three distractors checked individually: [0] contradicts explicitly stated goals; [2] invents temporal change; [3] denies the multiple-objective trade-off. No original Moodle question wording or answer key reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "Slides 5–6, 'Multiple Goals'",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "reviewed_at": "2026-11-01",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-188",
-  "module": "INN",
-  "week": 7,
-  "topic": "Ill-structured starting conditions",
-  "stem": "An organisation is told to 'make AI adoption successful' but has no agreed baseline, success criteria or understanding of the main barriers. Why is this a complex problem-solving task?",
-  "choices": [
-    "The start state, goal and obstacles require clarification while the system is explored",
-    "A standard procedure can be executed without defining success",
-    "The task is automatically solved by collecting more software licences",
-    "Unclear goals prove that no useful action can ever be taken"
-  ],
-  "correct": 0,
-  "explanation": "Funke's formulation highlights initially uncertain start states, goal states and barriers. Exploration and iterative goal clarification are part of the problem-solving process.",
-  "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-01",
-    "locator": "Slides 3–4, 'Complex Problem-Solving'; Dörner & Funke (2017), 'What is CPS?'",
-    "url": "https://doi.org/10.3389/fpsyg.2017.01153",
-    "scope": "INN W7 · formal complex problem-solving lecture · Ill-structured starting conditions",
-    "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 0 supported. All three distractors checked individually: [1] assumes a well-defined task; [2] substitutes procurement for problem definition; [3] wrongly treats uncertainty as permanent impossibility. No original Moodle question wording or answer key reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "Slides 3–4, 'Complex Problem-Solving'",
-    "key_checked": 0,
-    "distractor_indices_checked": [
-      1,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "reviewed_at": "2026-11-01",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-189",
-  "module": "INN",
-  "week": 7,
-  "topic": "Knowledge acquisition before application",
-  "stem": "Before changing staffing policy, an analyst tests how waiting times respond to demand and staffing levels and builds a causal map. Which phase is the analyst mainly undertaking?",
-  "choices": [
-    "Summative evaluation of the final outcome",
-    "Knowledge application through a committed intervention",
-    "Knowledge acquisition through systematic exploration and model building",
-    "Ballistic action without feedback"
-  ],
-  "correct": 2,
-  "explanation": "Knowledge acquisition develops understanding of a system and its relationships; knowledge application uses that understanding to pursue goals through interventions.",
-  "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-01",
-    "locator": "Slide 9, 'From Knowledge Acquisition to Knowledge Application'; Fahrbach & Fust (2026), 'The process of complex problem solving'",
-    "url": "https://doi.org/10.11588/jddm.2026.1.105968",
-    "scope": "INN W7 · formal complex problem-solving lecture · Knowledge acquisition before application",
-    "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 2 supported. All three distractors checked individually: [0] is a final assessment; [1] would require an intervention; [3] would act without monitoring or exploration. No original Moodle question wording or answer key reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "Slide 9, 'From Knowledge Acquisition to Knowledge Application'",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "reviewed_at": "2026-11-01",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-190",
-  "module": "INN",
-  "week": 7,
-  "topic": "Ballistic decisions",
-  "stem": "A manager introduces a new triage rule, declares the matter closed and never checks its effects. Which lecture-described failure does this illustrate?",
-  "choices": [
-    "Systematic hypothesis testing",
-    "Ballistic decision-making without follow-up",
-    "Metacognitive monitoring",
-    "Knowledge acquisition before intervention"
-  ],
-  "correct": 1,
-  "explanation": "The lecture uses 'ballistic decisions' for acting once without checking results; the remedy is to monitor feedback and adapt.",
-  "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-01",
-    "locator": "Slide 8, 'How People Fail in Complex Systems'; Dörner & Funke (2017), 'Importance of the Validity Issue'",
-    "url": "https://doi.org/10.3389/fpsyg.2017.01153",
-    "scope": "INN W7 · formal complex problem-solving lecture · Ballistic decisions",
-    "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 1 supported. All three distractors checked individually: [0] requires testing; [2] requires reflective monitoring; [3] requires exploratory understanding before action. No original Moodle question wording or answer key reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "Slide 8, 'How People Fail in Complex Systems'",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "reviewed_at": "2026-11-01",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-191",
-  "module": "INN",
-  "week": 7,
-  "topic": "Metacognition during adaptation",
-  "stem": "After a failed pilot, a project lead examines which assumptions drove the original choice and changes how future evidence will be evaluated. What skill is being demonstrated?",
-  "choices": [
-    "Merely increasing the number of tracked variables",
-    "Removing all uncertainty from the system",
-    "Polytely through competing targets",
-    "Metacognition through reflection on one's own reasoning and strategy"
-  ],
-  "correct": 3,
-  "explanation": "Metacognition includes monitoring and evaluating one's reasoning, recognising errors and adapting strategies. It is more than collecting data or having multiple goals.",
-  "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-01",
-    "locator": "Slides 10–12, 'Key Dimensions' and 'Role of Metacognition'; Fahrbach & Fust (2026), 'Self-regulated learning'",
-    "url": "https://doi.org/10.11588/jddm.2026.1.105968",
-    "scope": "INN W7 · formal complex problem-solving lecture · Metacognition during adaptation",
-    "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 3 supported. All three distractors checked individually: [0] is variable count; [1] promises impossible certainty; [2] refers to goal conflict rather than reflection. No original Moodle question wording or answer key reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "Slides 10–12, 'Key Dimensions' and 'Role of Metacognition'",
-    "key_checked": 3,
-    "distractor_indices_checked": [
-      0,
-      1,
-      2
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "reviewed_at": "2026-11-01",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-192",
-  "module": "INN",
-  "week": 7,
-  "topic": "Self-regulated learning and transfer",
-  "stem": "A trainee facing unfamiliar decision simulations sets learning goals, monitors mistakes and deliberately adjusts strategies between cases. Which explanation is best supported?",
-  "choices": [
-    "Repeated practice guarantees transfer without feedback",
-    "The trainee is performing only a final summative test",
-    "Self-regulated learning adds motivational and metacognitive control to practice",
-    "The trainee should preserve the same strategy regardless of feedback"
-  ],
-  "correct": 2,
-  "explanation": "Fahrbach and Fust propose self-regulated learning as a way to strengthen how people learn during complex problem solving, including goal setting, monitoring and strategy adaptation; transfer is not guaranteed.",
-  "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-01",
-    "locator": "Slide 12, 'Role of Metacognition'; Fahrbach & Fust (2026), abstract and 'Self-regulated learning'",
-    "url": "https://doi.org/10.11588/jddm.2026.1.105968",
-    "scope": "INN W7 · formal complex problem-solving lecture · Self-regulated learning and transfer",
-    "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 2 supported. All three distractors checked individually: [0] overclaims transfer; [1] ignores ongoing regulation; [3] contradicts feedback-responsive adaptation. No original Moodle question wording or answer key reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "Slide 12, 'Role of Metacognition'",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "reviewed_at": "2026-11-01",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-193",
-  "module": "INN",
-  "week": 7,
-  "topic": "Cognitive, emotional and social resources",
-  "stem": "An analytically skilled AI project team struggles because staff fear job losses and departments refuse to share information. What does the course's complex problem-solving framework imply?",
-  "choices": [
-    "Only numerical reasoning is relevant to complex problem solving",
-    "Emotional and social resources matter alongside knowledge and cognitive skills",
-    "A technically sound model eliminates the need for stakeholder engagement",
-    "The challenge cannot be complex because its technology is understood"
-  ],
-  "correct": 1,
-  "explanation": "Complex problem solving is not merely technical calculation. Funke's formulation and the lecture emphasise cognitive, emotional and social resources alongside knowledge.",
-  "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-01",
-    "locator": "Slides 3–4, Funke definition; Dörner & Funke (2017), 'Importance of the Validity Issue' and 'What is CPS?'",
-    "url": "https://doi.org/10.3389/fpsyg.2017.01153",
-    "scope": "INN W7 · formal complex problem-solving lecture · Cognitive, emotional and social resources",
-    "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 1 supported. All three distractors checked individually: [0] omits emotional/social dimensions; [2] assumes technology removes social dynamics; [3] confuses technical familiarity with organisational complexity. No original Moodle question wording or answer key reproduced.",
-    "teaching_material_checked": true,
-    "teaching_locator": "Slides 3–4, Funke definition",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ]
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
-    "module": "INN",
-    "week": 7,
-    "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
-    "reviewed_at": "2026-11-01",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-}
-,
-{
-  "id": "d4b-194",
-  "module": "DTR",
-  "week": 7,
-  "topic": "Gamification versus playing a game",
-  "stem": "A company awards badges when staff finish ordinary compliance lessons, but learners never play an actual game. Which approach is being used?",
-  "choices": [
-    "Game-based learning through a complete game",
-    "Gamification of a non-game learning activity",
-    "Playful learning through learner-created artefacts",
-    "Learning through game design"
-  ],
-  "correct": 1,
-  "explanation": "Badges are game-design elements applied to an otherwise non-game activity. Game-based learning would require learners to use an actual game; playful learning and game design involve different learning processes.",
-  "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
-    "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-02",
-    "url": "https://doi.org/10.1145/2181037.2181040",
-    "locator": "Deterding et al. (2011), definition of gamification as game-design elements in non-game contexts",
-    "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
-    "teaching_locator": "W7 lecture slides 'Gamification' and 'Game-based learning'",
-    "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
+    "topic": "Workforce readiness before scaling",
+    "stem": "A firm expands generative-AI access faster than employees learn to use it reliably. Which response best addresses the underlying implementation risk?",
+    "choices": [
+      "Buy more licences immediately and postpone training",
+      "Train staff and validate performance in a limited deployment before scaling",
+      "Judge success solely by the number of enabled accounts",
+      "Assume that output quality cannot depend on workforce skills"
     ],
-    "distractor_checks": [
-      "A complete playable game is not present.",
-      "Correct choice.",
-      "No creative learning process or project is described.",
-      "Learners are not designing a game."
-    ],
-    "source_review_status": "independently supported; course-defined terminology checked against original lecture",
-    "teaching_material_checked": true
+    "correct": 1,
+    "explanation": "Training and a limited evaluation address capability gaps before broad exposure. Access counts alone do not establish reliable or responsible adoption.",
+    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-30",
+      "locator": "NIST Govern 2.2; Map and Measure",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "scope": "INN W7 · Workforce readiness before scaling",
+      "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "The Rollout: deployment and workforce-skills interaction",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B interactive teaching activity",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "reviewed_at": "2026-10-30",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B W7 lecture, transcript and private booklet",
+  {
+    "id": "d4b-175",
+    "module": "INN",
+    "week": 7,
+    "topic": "Delayed effects of organisational decisions",
+    "stem": "An AI rollout improves the quarterly productivity dashboard, but customer complaints rise two quarters later. Which interpretation is most defensible?",
+    "choices": [
+      "The later complaints cannot be related to earlier deployment decisions",
+      "The earlier intervention may have delayed downstream effects that require investigation",
+      "A short-term productivity increase proves the rollout has no trade-offs",
+      "The complaints establish that every AI rollout fails"
+    ],
+    "correct": 1,
+    "explanation": "A delayed consequence can obscure causal links. Investigate the implementation timeline, affected stakeholders and quality measures rather than inferring success or failure from one indicator.",
+    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-30",
+      "locator": "NIST Map 5.2; Measure 5.3",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "scope": "INN W7 · Delayed effects of organisational decisions",
+      "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "The Rollout: delayed customer-trust and output-quality feedback",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B interactive teaching activity",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "reviewed_at": "2026-10-30",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
+  },
+  {
+    "id": "d4b-176",
+    "module": "INN",
+    "week": 7,
+    "topic": "Pilot as an information-gathering intervention",
+    "stem": "A transformation team has uncertain evidence about how an AI assistant will affect employees and customers. What is the strongest reason to pilot before company-wide deployment?",
+    "choices": [
+      "A pilot guarantees the technology will work equally well everywhere",
+      "A pilot can expose context-specific failure modes and inform a safer scale-up decision",
+      "A pilot removes the need to monitor the later full deployment",
+      "A pilot substitutes for all governance and staff training"
+    ],
+    "correct": 1,
+    "explanation": "A bounded pilot provides evidence about performance and stakeholder impacts. It reduces uncertainty but cannot guarantee generalisability or replace ongoing governance.",
+    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-30",
+      "locator": "NIST Map 5.2; Measure 5.3",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "scope": "INN W7 · Pilot as an information-gathering intervention",
+      "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "The Rollout: pilot report and exploration before scaling",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B interactive teaching activity",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "reviewed_at": "2026-10-30",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
+  },
+  {
+    "id": "d4b-177",
+    "module": "INN",
+    "week": 7,
+    "topic": "Governance of unsanctioned AI use",
+    "stem": "Employees begin entering client information into personal AI services without an organisational policy. What should leadership prioritise?",
+    "choices": [
+      "Ignore the practice because no official AI deployment has been authorised",
+      "Establish approved-use rules, data protections, accountability and monitoring",
+      "Ban all staff feedback so the practice remains invisible",
+      "Measure only whether the practice reduces software licence costs"
+    ],
+    "correct": 1,
+    "explanation": "Shadow use can create privacy and compliance risks even without a formal rollout. Clear governance, oversight and monitoring address those risks.",
+    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-30",
+      "locator": "NIST Govern 1.1, 1.4 and 1.6; OECD human-centred values",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "scope": "INN W7 · Governance of unsanctioned AI use",
+      "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "The Rollout: policy gaps and shadow-AI compliance risks",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B interactive teaching activity",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "reviewed_at": "2026-10-30",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
+  },
+  {
+    "id": "d4b-178",
+    "module": "INN",
+    "week": 7,
+    "topic": "Hidden stakeholder outcomes",
+    "stem": "The board sees productivity and cost efficiency but not employee acceptance, customer trust or compliance risk. Which evaluation change is most appropriate?",
+    "choices": [
+      "Keep only the two visible metrics because they are easy to quantify",
+      "Include stakeholder and risk measures alongside operational indicators",
+      "Replace all quantitative measures with the chief executive's opinion",
+      "Treat an absence of reported incidents as proof of zero risk"
+    ],
+    "correct": 1,
+    "explanation": "Operational gains can coexist with negative effects elsewhere. A broader measurement framework should cover affected people and risk, not only short-term efficiency.",
+    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-30",
+      "locator": "NIST Map 5.2; Measure 5.3; OECD inclusive well-being",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "scope": "INN W7 · Hidden stakeholder outcomes",
+      "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "The Rollout: board dashboard versus less visible outcomes",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B interactive teaching activity",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "reviewed_at": "2026-10-30",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
+  },
+  {
+    "id": "d4b-179",
+    "module": "INN",
+    "week": 7,
+    "topic": "Adapting to changed success criteria",
+    "stem": "Halfway through a six-quarter AI programme, the board adds customer trust and compliance to its success criteria. What should a responsible manager do?",
+    "choices": [
+      "Continue the original allocation unchanged because initial plans are binding",
+      "Reassess risks, trade-offs and resources against the revised objectives",
+      "Remove the new criteria from the final report",
+      "Optimise the original productivity target and assume the others will follow"
+    ],
+    "correct": 1,
+    "explanation": "Risk management and implementation should be iterative. When objectives or context change, reassess the evidence and adjust priorities transparently.",
+    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-30",
+      "locator": "NIST Core: iterative risk management; Manage 5.4",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "scope": "INN W7 · Adapting to changed success criteria",
+      "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "The Rollout: mid-programme change of goals",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B interactive teaching activity",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "reviewed_at": "2026-10-30",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
+  },
+  {
+    "id": "d4b-180",
+    "module": "INN",
+    "week": 7,
+    "topic": "Surveys as measurement, not instant repair",
+    "stem": "An organisation runs staff interviews and customer surveys during an AI transition. What is the principal immediate benefit?",
+    "choices": [
+      "Surveys automatically raise employee skills and customer trust",
+      "They reveal information about stakeholder experiences that dashboards may miss",
+      "They eliminate all uncertainty about future outcomes",
+      "They make follow-up actions and testing unnecessary"
+    ],
+    "correct": 1,
+    "explanation": "Listening improves situational awareness and helps identify risks. Information gathering does not itself guarantee improved outcomes; findings still require decisions and follow-up.",
+    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-30",
+      "locator": "NIST Map 5.2; Measure 5.3",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "scope": "INN W7 · Surveys as measurement, not instant repair",
+      "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "The Rollout: surveys and deeper study of hidden indicators",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B interactive teaching activity",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "reviewed_at": "2026-10-30",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
+  },
+  {
+    "id": "d4b-181",
+    "module": "INN",
+    "week": 7,
+    "topic": "Communicating customer-facing automation",
+    "stem": "A company introduces an AI customer-service assistant and notices declining trust. Which action best supports accountable communication?",
+    "choices": [
+      "Conceal that customers are interacting with AI",
+      "Disclose the AI interaction, explain its limitations and provide a way to seek human review",
+      "Claim the system is always accurate to reassure customers",
+      "Stop collecting feedback because complaints may harm performance statistics"
+    ],
+    "correct": 1,
+    "explanation": "Meaningful disclosure and a route to question harmful or incorrect outcomes support transparency and human agency. Concealment or unqualified claims undermine these principles.",
+    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-30",
+      "locator": "OECD Transparency and Explainability 1.3",
+      "url": "https://oecd.ai/en/dashboards/ai-principles/P7",
+      "scope": "INN W7 · Communicating customer-facing automation",
+      "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "The Rollout: customer communication and automation-related trust",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B interactive teaching activity",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "reviewed_at": "2026-10-30",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
+  },
+  {
+    "id": "d4b-182",
+    "module": "INN",
+    "week": 7,
+    "topic": "Weak signals in a noisy inbox",
+    "stem": "A transformation manager receives many routine messages alongside repeated warnings about AI quality and staff anxiety. What is the best response?",
+    "choices": [
+      "Treat every message as equally reliable and urgent",
+      "Triangulate credible warning signals and investigate them before harms escalate",
+      "Discard all qualitative messages because they are not dashboard metrics",
+      "Wait for the final-quarter score before considering any warning"
+    ],
+    "correct": 1,
+    "explanation": "Early qualitative warnings can identify risks not yet reflected in aggregate metrics. Prioritisation and corroboration are preferable to either indiscriminate reaction or dismissal.",
+    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-30",
+      "locator": "NIST Map 5.2; Measure 5.3; Manage 5.4",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "scope": "INN W7 · Weak signals in a noisy inbox",
+      "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "The Rollout: inbox warning signals and delayed impacts",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B interactive teaching activity",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "reviewed_at": "2026-10-30",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
+  },
+  {
+    "id": "d4b-183",
+    "module": "INN",
+    "week": 7,
+    "topic": "Interdependence of automation outcomes",
+    "stem": "Customer-service automation reduces immediate operating costs but increases employee anxiety and customer complaints. What is the strongest management conclusion?",
+    "choices": [
+      "Cost savings alone establish that the intervention was successful",
+      "Assess interacting operational, workforce and customer effects before extending automation",
+      "Employee and customer impacts cannot affect the sustainability of the rollout",
+      "Any adverse effect means automation must be prohibited permanently"
+    ],
+    "correct": 1,
+    "explanation": "An intervention can create benefits and harms across interdependent parts of an organisation. Decisions should balance evidence, stakeholder impacts and risk rather than rely on one outcome.",
+    "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-10-30",
+      "locator": "NIST Map 5.2; OECD Inclusive growth and well-being",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "scope": "INN W7 · Interdependence of automation outcomes",
+      "method": "Original four-choice question independently checked against the authorised Week 7 interactive simulation and cited primary institutional guidance. The keyed answer and all three distractors were assessed for conceptual consistency; the simulation's contingent numeric rules are not represented as universal scientific claims. No Moodle originals or copyrighted teaching text reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "The Rollout: automation, efficiency and stakeholder trade-offs",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B interactive teaching activity",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "Innovation Week 07 | Topic 4 Entrepreneurial Communication Strategies | The Rollout interactive complexity simulation, 29 October 2026 | private authorised LMS export 'the-rollout-cps.html' (reviewed 30 October 2026)",
+      "reviewed_at": "2026-10-30",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
+  },
+  {
+    "id": "d4b-184",
+    "module": "INN",
+    "week": 7,
+    "topic": "Variable count versus connectivity",
+    "stem": "A planner maps 28 separate service variables but has not yet established whether changes to one affect the others. What can the variable count alone establish?",
+    "choices": [
+      "That all 28 variables are mutually dependent",
+      "That the system necessarily changes rapidly over time",
+      "That the problem has many variables, without proving their interdependence",
+      "That none of the variables can be observed"
+    ],
+    "correct": 2,
+    "explanation": "In the lecture's narrow terminology, complexity refers to the number of variables. Connectivity or interdependence requires evidence of relationships among them.",
+    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-01",
+      "locator": "Slides 5–6, 'Characteristics of a Complex Problem'; Dörner & Funke (2017), 'Historical Review'",
+      "url": "https://doi.org/10.3389/fpsyg.2017.01153",
+      "scope": "INN W7 · formal complex problem-solving lecture · Variable count versus connectivity",
+      "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 2 supported. All three distractors checked individually: [0] assumes connectivity; [1] confuses count with dynamism; [3] confuses count with opacity. No original Moodle question wording or answer key reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "Slides 5–6, 'Characteristics of a Complex Problem'",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "reviewed_at": "2026-11-01",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
+  },
+  {
+    "id": "d4b-185",
+    "module": "INN",
+    "week": 7,
+    "topic": "Recognising opacity",
+    "stem": "A team can observe delivery times but cannot see how subcontractors allocate staff, even though that allocation affects delays. Which characteristic is illustrated most directly?",
+    "choices": [
+      "Opacity of relevant system information",
+      "Polytely between competing objectives",
+      "Dynamism from changes over time",
+      "The number of system variables"
+    ],
+    "correct": 0,
+    "explanation": "Opacity or intransparency means that relevant system states or relationships are not fully observable; it is distinct from changing conditions, conflicting goals and variable count.",
+    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-01",
+      "locator": "Slides 5–6, 'Characteristics of a Complex Problem'; Dörner & Funke (2017), 'Historical Review'",
+      "url": "https://doi.org/10.3389/fpsyg.2017.01153",
+      "scope": "INN W7 · formal complex problem-solving lecture · Recognising opacity",
+      "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 0 supported. All three distractors checked individually: [1] requires goal conflict; [2] requires temporal change; [3] refers to variable count, not missing visibility. No original Moodle question wording or answer key reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "Slides 5–6, 'Characteristics of a Complex Problem'",
+      "key_checked": 0,
+      "distractor_indices_checked": [
+        1,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "reviewed_at": "2026-11-01",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
+  },
+  {
+    "id": "d4b-186",
+    "module": "INN",
+    "week": 7,
+    "topic": "Dynamism without intervention",
+    "stem": "A regional service's demand pattern shifts each month even while managers leave its policies unchanged. Which complex-system feature is most clearly present?",
+    "choices": [
+      "Polytely, because managers have many goals",
+      "Opacity, because all observations are missing",
+      "Interdependence, because a change must originate in another variable",
+      "Dynamism, because the environment evolves over time independently of the decision maker"
+    ],
+    "correct": 3,
+    "explanation": "Dynamism concerns a system's development over time, including change that can occur without managerial intervention.",
+    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-01",
+      "locator": "Slides 5–6, 'Characteristics of a Complex Problem'; Dörner & Funke (2017), 'Historical Review'",
+      "url": "https://doi.org/10.3389/fpsyg.2017.01153",
+      "scope": "INN W7 · formal complex problem-solving lecture · Dynamism without intervention",
+      "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 3 supported. All three distractors checked individually: [0] concerns conflicting goals; [1] incorrectly asserts missing data; [2] assumes a causal connection not established by the scenario. No original Moodle question wording or answer key reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "Slides 5–6, 'Characteristics of a Complex Problem'",
+      "key_checked": 3,
+      "distractor_indices_checked": [
+        0,
+        1,
+        2
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "reviewed_at": "2026-11-01",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
+  },
+  {
+    "id": "d4b-187",
+    "module": "INN",
+    "week": 7,
+    "topic": "Polytely in public services",
+    "stem": "A council wants shorter permit delays, lower operating costs and stronger procedural fairness, but its resources make full achievement of all three impossible. Which concept best describes the decision challenge?",
+    "choices": [
+      "Opacity, because the goals cannot be named",
+      "Polytely, because several legitimate goals conflict",
+      "Dynamism, because every target must change daily",
+      "Simple optimisation, because there is one unambiguous objective"
+    ],
+    "correct": 1,
+    "explanation": "Polytely means multiple goals, often in tension, so the problem solver must consider trade-offs rather than optimise one unqualified target.",
+    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-01",
+      "locator": "Slides 5–6, 'Multiple Goals'; Dörner & Funke (2017), 'Historical Review'",
+      "url": "https://doi.org/10.3389/fpsyg.2017.01153",
+      "scope": "INN W7 · formal complex problem-solving lecture · Polytely in public services",
+      "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 1 supported. All three distractors checked individually: [0] contradicts explicitly stated goals; [2] invents temporal change; [3] denies the multiple-objective trade-off. No original Moodle question wording or answer key reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "Slides 5–6, 'Multiple Goals'",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "reviewed_at": "2026-11-01",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
+  },
+  {
+    "id": "d4b-188",
+    "module": "INN",
+    "week": 7,
+    "topic": "Ill-structured starting conditions",
+    "stem": "An organisation is told to 'make AI adoption successful' but has no agreed baseline, success criteria or understanding of the main barriers. Why is this a complex problem-solving task?",
+    "choices": [
+      "The start state, goal and obstacles require clarification while the system is explored",
+      "A standard procedure can be executed without defining success",
+      "The task is automatically solved by collecting more software licences",
+      "Unclear goals prove that no useful action can ever be taken"
+    ],
+    "correct": 0,
+    "explanation": "Funke's formulation highlights initially uncertain start states, goal states and barriers. Exploration and iterative goal clarification are part of the problem-solving process.",
+    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-01",
+      "locator": "Slides 3–4, 'Complex Problem-Solving'; Dörner & Funke (2017), 'What is CPS?'",
+      "url": "https://doi.org/10.3389/fpsyg.2017.01153",
+      "scope": "INN W7 · formal complex problem-solving lecture · Ill-structured starting conditions",
+      "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 0 supported. All three distractors checked individually: [1] assumes a well-defined task; [2] substitutes procurement for problem definition; [3] wrongly treats uncertainty as permanent impossibility. No original Moodle question wording or answer key reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "Slides 3–4, 'Complex Problem-Solving'",
+      "key_checked": 0,
+      "distractor_indices_checked": [
+        1,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "reviewed_at": "2026-11-01",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
+  },
+  {
+    "id": "d4b-189",
+    "module": "INN",
+    "week": 7,
+    "topic": "Knowledge acquisition before application",
+    "stem": "Before changing staffing policy, an analyst tests how waiting times respond to demand and staffing levels and builds a causal map. Which phase is the analyst mainly undertaking?",
+    "choices": [
+      "Summative evaluation of the final outcome",
+      "Knowledge application through a committed intervention",
+      "Knowledge acquisition through systematic exploration and model building",
+      "Ballistic action without feedback"
+    ],
+    "correct": 2,
+    "explanation": "Knowledge acquisition develops understanding of a system and its relationships; knowledge application uses that understanding to pursue goals through interventions.",
+    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-01",
+      "locator": "Slide 9, 'From Knowledge Acquisition to Knowledge Application'; Fahrbach & Fust (2026), 'The process of complex problem solving'",
+      "url": "https://doi.org/10.11588/jddm.2026.1.105968",
+      "scope": "INN W7 · formal complex problem-solving lecture · Knowledge acquisition before application",
+      "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 2 supported. All three distractors checked individually: [0] is a final assessment; [1] would require an intervention; [3] would act without monitoring or exploration. No original Moodle question wording or answer key reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "Slide 9, 'From Knowledge Acquisition to Knowledge Application'",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "reviewed_at": "2026-11-01",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
+  },
+  {
+    "id": "d4b-190",
+    "module": "INN",
+    "week": 7,
+    "topic": "Ballistic decisions",
+    "stem": "A manager introduces a new triage rule, declares the matter closed and never checks its effects. Which lecture-described failure does this illustrate?",
+    "choices": [
+      "Systematic hypothesis testing",
+      "Ballistic decision-making without follow-up",
+      "Metacognitive monitoring",
+      "Knowledge acquisition before intervention"
+    ],
+    "correct": 1,
+    "explanation": "The lecture uses 'ballistic decisions' for acting once without checking results; the remedy is to monitor feedback and adapt.",
+    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-01",
+      "locator": "Slide 8, 'How People Fail in Complex Systems'; Dörner & Funke (2017), 'Importance of the Validity Issue'",
+      "url": "https://doi.org/10.3389/fpsyg.2017.01153",
+      "scope": "INN W7 · formal complex problem-solving lecture · Ballistic decisions",
+      "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 1 supported. All three distractors checked individually: [0] requires testing; [2] requires reflective monitoring; [3] requires exploratory understanding before action. No original Moodle question wording or answer key reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "Slide 8, 'How People Fail in Complex Systems'",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "reviewed_at": "2026-11-01",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
+  },
+  {
+    "id": "d4b-191",
+    "module": "INN",
+    "week": 7,
+    "topic": "Metacognition during adaptation",
+    "stem": "After a failed pilot, a project lead examines which assumptions drove the original choice and changes how future evidence will be evaluated. What skill is being demonstrated?",
+    "choices": [
+      "Merely increasing the number of tracked variables",
+      "Removing all uncertainty from the system",
+      "Polytely through competing targets",
+      "Metacognition through reflection on one's own reasoning and strategy"
+    ],
+    "correct": 3,
+    "explanation": "Metacognition includes monitoring and evaluating one's reasoning, recognising errors and adapting strategies. It is more than collecting data or having multiple goals.",
+    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-01",
+      "locator": "Slides 10–12, 'Key Dimensions' and 'Role of Metacognition'; Fahrbach & Fust (2026), 'Self-regulated learning'",
+      "url": "https://doi.org/10.11588/jddm.2026.1.105968",
+      "scope": "INN W7 · formal complex problem-solving lecture · Metacognition during adaptation",
+      "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 3 supported. All three distractors checked individually: [0] is variable count; [1] promises impossible certainty; [2] refers to goal conflict rather than reflection. No original Moodle question wording or answer key reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "Slides 10–12, 'Key Dimensions' and 'Role of Metacognition'",
+      "key_checked": 3,
+      "distractor_indices_checked": [
+        0,
+        1,
+        2
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "reviewed_at": "2026-11-01",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
+  },
+  {
+    "id": "d4b-192",
+    "module": "INN",
+    "week": 7,
+    "topic": "Self-regulated learning and transfer",
+    "stem": "A trainee facing unfamiliar decision simulations sets learning goals, monitors mistakes and deliberately adjusts strategies between cases. Which explanation is best supported?",
+    "choices": [
+      "Repeated practice guarantees transfer without feedback",
+      "The trainee is performing only a final summative test",
+      "Self-regulated learning adds motivational and metacognitive control to practice",
+      "The trainee should preserve the same strategy regardless of feedback"
+    ],
+    "correct": 2,
+    "explanation": "Fahrbach and Fust propose self-regulated learning as a way to strengthen how people learn during complex problem solving, including goal setting, monitoring and strategy adaptation; transfer is not guaranteed.",
+    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-01",
+      "locator": "Slide 12, 'Role of Metacognition'; Fahrbach & Fust (2026), abstract and 'Self-regulated learning'",
+      "url": "https://doi.org/10.11588/jddm.2026.1.105968",
+      "scope": "INN W7 · formal complex problem-solving lecture · Self-regulated learning and transfer",
+      "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 2 supported. All three distractors checked individually: [0] overclaims transfer; [1] ignores ongoing regulation; [3] contradicts feedback-responsive adaptation. No original Moodle question wording or answer key reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "Slide 12, 'Role of Metacognition'",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "reviewed_at": "2026-11-01",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
+  },
+  {
+    "id": "d4b-193",
+    "module": "INN",
+    "week": 7,
+    "topic": "Cognitive, emotional and social resources",
+    "stem": "An analytically skilled AI project team struggles because staff fear job losses and departments refuse to share information. What does the course's complex problem-solving framework imply?",
+    "choices": [
+      "Only numerical reasoning is relevant to complex problem solving",
+      "Emotional and social resources matter alongside knowledge and cognitive skills",
+      "A technically sound model eliminates the need for stakeholder engagement",
+      "The challenge cannot be complex because its technology is understood"
+    ],
+    "correct": 1,
+    "explanation": "Complex problem solving is not merely technical calculation. Funke's formulation and the lecture emphasise cognitive, emotional and social resources alongside knowledge.",
+    "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-01",
+      "locator": "Slides 3–4, Funke definition; Dörner & Funke (2017), 'Importance of the Validity Issue' and 'What is CPS?'",
+      "url": "https://doi.org/10.3389/fpsyg.2017.01153",
+      "scope": "INN W7 · formal complex problem-solving lecture · Cognitive, emotional and social resources",
+      "method": "Original applied four-choice question checked directly against 29 October 2026 D4B lecture PDF, transcript and Week 07 private booklet, and independently against the cited peer-reviewed source. Key 1 supported. All three distractors checked individually: [0] omits emotional/social dimensions; [2] assumes technology removes social dynamics; [3] confuses technical familiarity with organisational complexity. No original Moodle question wording or answer key reproduced.",
+      "teaching_material_checked": true,
+      "teaching_locator": "Slides 3–4, Funke definition",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ]
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B Week 07 lecture slides, transcript and private study booklet",
+      "module": "INN",
+      "week": 7,
+      "booklet_locator": "03_Innovation_Booklet, Week 07, Topic 4 'Complex Problem Solving for Entrepreneurial Communication' (reformatted 31 October 2026); original 'Understanding Complex Problem Solving' revised lecture PDF and 'Innovation class - Sept2026 (1).docx' transcript (newly accessible 31 October 2026; inspected 1 November 2026)",
+      "reviewed_at": "2026-11-01",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
+  },
+  {
+    "id": "d4b-194",
     "module": "DTR",
     "week": 7,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "reviewed_at": "2026-11-02",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-195",
-  "module": "DTR",
-  "week": 7,
-  "topic": "Structural versus content gamification",
-  "stem": "A six-week course adds levels, progress badges and a leaderboard around lessons whose subject matter remains unchanged. Which type of gamification is most precise?",
-  "choices": [
-    "Structural gamification",
-    "Content gamification",
-    "Game-based learning",
-    "A serious game"
-  ],
-  "correct": 0,
-  "explanation": "Structural gamification changes the progression and rewards surrounding existing instruction without making the instructional content itself game-like. Content gamification changes how the content is presented.",
-  "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Gamification versus playing a game",
+    "stem": "A company awards badges when staff finish ordinary compliance lessons, but learners never play an actual game. Which approach is being used?",
+    "choices": [
+      "Game-based learning through a complete game",
+      "Gamification of a non-game learning activity",
+      "Playful learning through learner-created artefacts",
+      "Learning through game design"
+    ],
+    "correct": 1,
+    "explanation": "Badges are game-design elements applied to an otherwise non-game activity. Game-based learning would require learners to use an actual game; playful learning and game design involve different learning processes.",
     "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-02",
-    "url": "https://inside.collin.edu/tl/pdfs/facdev/Kapp_Workbook%20v4.pdf",
-    "locator": "Kapp (2017), Instructional Content, 'Types of Gamification': Structural Gamification versus Content Gamification, pp. 1–8",
-    "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
-    "teaching_locator": "W7 lecture slides 'Gamification of content' versus 'Structural gamification'",
-    "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
-    "key_checked": 0,
-    "distractor_indices_checked": [
-      1,
-      2,
-      3
-    ],
-    "distractor_checks": [
-      "Correct choice.",
-      "Content is not rewritten as a game-like narrative or task.",
-      "No complete game is played.",
-      "No stand-alone game with an explicit serious purpose is used."
-    ],
-    "source_review_status": "independently supported; course-defined terminology checked against original lecture",
-    "teaching_material_checked": true
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-02",
+      "url": "https://doi.org/10.1145/2181037.2181040",
+      "locator": "Deterding et al. (2011), definition of gamification as game-design elements in non-game contexts",
+      "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
+      "teaching_locator": "W7 lecture slides 'Gamification' and 'Game-based learning'",
+      "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ],
+      "distractor_checks": [
+        "A complete playable game is not present.",
+        "Correct choice.",
+        "No creative learning process or project is described.",
+        "Learners are not designing a game."
+      ],
+      "source_review_status": "independently supported; course-defined terminology checked against original lecture",
+      "teaching_material_checked": true
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B W7 lecture, transcript and private booklet",
+      "module": "DTR",
+      "week": 7,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "reviewed_at": "2026-11-02",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B W7 lecture, transcript and private booklet",
+  {
+    "id": "d4b-195",
     "module": "DTR",
     "week": 7,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "reviewed_at": "2026-11-02",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-196",
-  "module": "DTR",
-  "week": 7,
-  "topic": "Intrinsic and extrinsic motivation",
-  "stem": "A trainee voluntarily revisits a demanding simulation because mastering it feels satisfying, even when there are no prizes or rankings. What is the primary motivation described?",
-  "choices": [
-    "Externally imposed reward motivation",
-    "Intrinsic motivation arising from interest and mastery",
-    "Amotivation, because no reward is offered",
-    "Compliance driven by threatened sanctions"
-  ],
-  "correct": 1,
-  "explanation": "The activity itself is rewarding through interest and mastery, indicating intrinsic motivation. The absence of prizes does not imply lack of motivation.",
-  "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Structural versus content gamification",
+    "stem": "A six-week course adds levels, progress badges and a leaderboard around lessons whose subject matter remains unchanged. Which type of gamification is most precise?",
+    "choices": [
+      "Structural gamification",
+      "Content gamification",
+      "Game-based learning",
+      "A serious game"
+    ],
+    "correct": 0,
+    "explanation": "Structural gamification changes the progression and rewards surrounding existing instruction without making the instructional content itself game-like. Content gamification changes how the content is presented.",
     "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-02",
-    "url": "https://doi.org/10.1006/ceps.1999.1020",
-    "locator": "Ryan & Deci (2000), intrinsic versus extrinsic motivation, abstract and definitions",
-    "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
-    "teaching_locator": "W7 lecture slides 'Intrinsic motivation' and 'Extrinsic motivation'",
-    "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ],
-    "distractor_checks": [
-      "No external reward is described.",
-      "Correct choice.",
-      "The learner actively chooses to return, so motivation is present.",
-      "No threatened penalty is described."
-    ],
-    "source_review_status": "independently supported; course-defined terminology checked against original lecture",
-    "teaching_material_checked": true
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-02",
+      "url": "https://inside.collin.edu/tl/pdfs/facdev/Kapp_Workbook%20v4.pdf",
+      "locator": "Kapp (2017), Instructional Content, 'Types of Gamification': Structural Gamification versus Content Gamification, pp. 1–8",
+      "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
+      "teaching_locator": "W7 lecture slides 'Gamification of content' versus 'Structural gamification'",
+      "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
+      "key_checked": 0,
+      "distractor_indices_checked": [
+        1,
+        2,
+        3
+      ],
+      "distractor_checks": [
+        "Correct choice.",
+        "Content is not rewritten as a game-like narrative or task.",
+        "No complete game is played.",
+        "No stand-alone game with an explicit serious purpose is used."
+      ],
+      "source_review_status": "independently supported; course-defined terminology checked against original lecture",
+      "teaching_material_checked": true
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B W7 lecture, transcript and private booklet",
+      "module": "DTR",
+      "week": 7,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "reviewed_at": "2026-11-02",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B W7 lecture, transcript and private booklet",
+  {
+    "id": "d4b-196",
     "module": "DTR",
     "week": 7,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "reviewed_at": "2026-11-02",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-197",
-  "module": "DTR",
-  "week": 7,
-  "topic": "Game-based learning",
-  "stem": "A company uses a playable emergency-response simulation in which learners make decisions, receive feedback and practise a specified safety competency. Which description best fits?",
-  "choices": [
-    "A points-only reward layer around conventional slides",
-    "An unrelated entertainment activity with no learning objective",
-    "Game-based learning using a complete game to practise a competency",
-    "Only structural gamification, because it contains scoring"
-  ],
-  "correct": 2,
-  "explanation": "The learning objective is pursued by playing a designed game or simulation. Scoring may exist, but it does not change the principal approach into mere gamification.",
-  "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Intrinsic and extrinsic motivation",
+    "stem": "A trainee voluntarily revisits a demanding simulation because mastering it feels satisfying, even when there are no prizes or rankings. What is the primary motivation described?",
+    "choices": [
+      "Externally imposed reward motivation",
+      "Intrinsic motivation arising from interest and mastery",
+      "Amotivation, because no reward is offered",
+      "Compliance driven by threatened sanctions"
+    ],
+    "correct": 1,
+    "explanation": "The activity itself is rewarding through interest and mastery, indicating intrinsic motivation. The absence of prizes does not imply lack of motivation.",
     "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-02",
-    "url": "https://arxiv.org/abs/2004.05892",
-    "locator": "Romero (2020), 'Computers in Secondary Schools: Educational Games', abstract: serious games, gamification and game creation distinguished",
-    "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
-    "teaching_locator": "W7 lecture slides 'Game-based learning' and pedagogical frames",
-    "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ],
-    "distractor_checks": [
-      "The scenario is a playable simulation, not only a reward overlay.",
-      "The exercise has an explicit safety learning objective.",
-      "Correct choice.",
-      "Scoring alone does not define the primary learning medium."
-    ],
-    "source_review_status": "independently supported; course-defined terminology checked against original lecture",
-    "teaching_material_checked": true
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-02",
+      "url": "https://doi.org/10.1006/ceps.1999.1020",
+      "locator": "Ryan & Deci (2000), intrinsic versus extrinsic motivation, abstract and definitions",
+      "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
+      "teaching_locator": "W7 lecture slides 'Intrinsic motivation' and 'Extrinsic motivation'",
+      "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ],
+      "distractor_checks": [
+        "No external reward is described.",
+        "Correct choice.",
+        "The learner actively chooses to return, so motivation is present.",
+        "No threatened penalty is described."
+      ],
+      "source_review_status": "independently supported; course-defined terminology checked against original lecture",
+      "teaching_material_checked": true
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B W7 lecture, transcript and private booklet",
+      "module": "DTR",
+      "week": 7,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "reviewed_at": "2026-11-02",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B W7 lecture, transcript and private booklet",
+  {
+    "id": "d4b-197",
     "module": "DTR",
     "week": 7,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "reviewed_at": "2026-11-02",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-198",
-  "module": "DTR",
-  "week": 7,
-  "topic": "Creative learning spiral",
-  "stem": "Learners imagine a training scenario, build a prototype, experiment with it, share results, reflect and revise their design. Which learning model is most directly illustrated?",
-  "choices": [
-    "One-way transmission followed by a final test",
-    "Structural gamification by leaderboards alone",
-    "External reward conditioning",
-    "Resnick's creative learning spiral"
-  ],
-  "correct": 3,
-  "explanation": "Imagine, create, play, share and reflect form a recurring creative learning process; revision leads to further imagining rather than ending at a single assessment.",
-  "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Game-based learning",
+    "stem": "A company uses a playable emergency-response simulation in which learners make decisions, receive feedback and practise a specified safety competency. Which description best fits?",
+    "choices": [
+      "A points-only reward layer around conventional slides",
+      "An unrelated entertainment activity with no learning objective",
+      "Game-based learning using a complete game to practise a competency",
+      "Only structural gamification, because it contains scoring"
+    ],
+    "correct": 2,
+    "explanation": "The learning objective is pursued by playing a designed game or simulation. Scoring may exist, but it does not change the principal approach into mere gamification.",
     "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-02",
-    "url": "https://www.media.mit.edu/publications/lifelong-kindergarten-cultivating-creativity-through-projects-passion-peers-and-play/",
-    "locator": "Resnick (2017), MIT Media Lab, Lifelong Kindergarten: imagining, creating, playing, sharing and reflecting",
-    "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
-    "teaching_locator": "W7 lecture slides 'From edutainment to playful learning' and creative learning spiral",
-    "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
-    "key_checked": 3,
-    "distractor_indices_checked": [
-      0,
-      1,
-      2
-    ],
-    "distractor_checks": [
-      "The learners construct and revise, not merely receive instruction.",
-      "Leaderboards are absent and do not explain the cycle.",
-      "The activity is not driven by prizes.",
-      "Correct choice."
-    ],
-    "source_review_status": "independently supported; course-defined terminology checked against original lecture",
-    "teaching_material_checked": true
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-02",
+      "url": "https://arxiv.org/abs/2004.05892",
+      "locator": "Romero (2020), 'Computers in Secondary Schools: Educational Games', abstract: serious games, gamification and game creation distinguished",
+      "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
+      "teaching_locator": "W7 lecture slides 'Game-based learning' and pedagogical frames",
+      "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ],
+      "distractor_checks": [
+        "The scenario is a playable simulation, not only a reward overlay.",
+        "The exercise has an explicit safety learning objective.",
+        "Correct choice.",
+        "Scoring alone does not define the primary learning medium."
+      ],
+      "source_review_status": "independently supported; course-defined terminology checked against original lecture",
+      "teaching_material_checked": true
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B W7 lecture, transcript and private booklet",
+      "module": "DTR",
+      "week": 7,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "reviewed_at": "2026-11-02",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B W7 lecture, transcript and private booklet",
+  {
+    "id": "d4b-198",
     "module": "DTR",
     "week": 7,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "reviewed_at": "2026-11-02",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-199",
-  "module": "DTR",
-  "week": 7,
-  "topic": "Gee and low-stakes experimentation",
-  "stem": "A customer-service simulation lets staff try difficult conversations and learn from mistakes without exposing real customers to harm. Which learning principle is most relevant?",
-  "choices": [
-    "Psychosocial moratorium: lower real-world consequences of experimentation",
-    "Regime of competence: always make the task impossibly hard",
-    "Situated meaning: remove all interaction and context",
-    "Extrinsic motivation: reward only flawless first attempts"
-  ],
-  "correct": 0,
-  "explanation": "Gee's low-stakes risk-taking principle supports exploration and learning from failure in a protected simulation; it does not demand impossible tasks or punish mistakes.",
-  "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Creative learning spiral",
+    "stem": "Learners imagine a training scenario, build a prototype, experiment with it, share results, reflect and revise their design. Which learning model is most directly illustrated?",
+    "choices": [
+      "One-way transmission followed by a final test",
+      "Structural gamification by leaderboards alone",
+      "External reward conditioning",
+      "Resnick's creative learning spiral"
+    ],
+    "correct": 3,
+    "explanation": "Imagine, create, play, share and reflect form a recurring creative learning process; revision leads to further imagining rather than ending at a single assessment.",
     "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-02",
-    "url": "https://doi.org/10.2304/elea.2005.2.1.5",
-    "locator": "Gee (2005), Learning by Design, 'Sandboxes' and discussion of a moratorium on punishing failure, pp. 12–13",
-    "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
-    "teaching_locator": "W7 lecture slides 'Psychosocial Moratorium' and discussion of failure",
-    "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
-    "key_checked": 0,
-    "distractor_indices_checked": [
-      1,
-      2,
-      3
-    ],
-    "distractor_checks": [
-      "Correct choice.",
-      "Regime of competence seeks hard but doable challenges, not impossible ones.",
-      "Situated meaning depends on action and context, not their removal.",
-      "Punishing errors conflicts with safe experimentation."
-    ],
-    "source_review_status": "independently supported; course-defined terminology checked against original lecture",
-    "teaching_material_checked": true
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-02",
+      "url": "https://www.media.mit.edu/publications/lifelong-kindergarten-cultivating-creativity-through-projects-passion-peers-and-play/",
+      "locator": "Resnick (2017), MIT Media Lab, Lifelong Kindergarten: imagining, creating, playing, sharing and reflecting",
+      "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
+      "teaching_locator": "W7 lecture slides 'From edutainment to playful learning' and creative learning spiral",
+      "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
+      "key_checked": 3,
+      "distractor_indices_checked": [
+        0,
+        1,
+        2
+      ],
+      "distractor_checks": [
+        "The learners construct and revise, not merely receive instruction.",
+        "Leaderboards are absent and do not explain the cycle.",
+        "The activity is not driven by prizes.",
+        "Correct choice."
+      ],
+      "source_review_status": "independently supported; course-defined terminology checked against original lecture",
+      "teaching_material_checked": true
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B W7 lecture, transcript and private booklet",
+      "module": "DTR",
+      "week": 7,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "reviewed_at": "2026-11-02",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B W7 lecture, transcript and private booklet",
+  {
+    "id": "d4b-199",
     "module": "DTR",
     "week": 7,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "reviewed_at": "2026-11-02",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-200",
-  "module": "DTR",
-  "week": 7,
-  "topic": "Gee's regime of competence",
-  "stem": "A learning game adapts its difficulty so that tasks remain challenging but achievable, with feedback showing progress after setbacks. Which Gee principle is exemplified?",
-  "choices": [
-    "The absence of any learning objective",
-    "A permanent ban on failure",
-    "Regime of competence or pleasantly frustrating challenge",
-    "Rewards as the only source of engagement"
-  ],
-  "correct": 2,
-  "explanation": "Gee describes good learning challenges at the outer edge of a learner's current competence: demanding, feasible and supported by feedback.",
-  "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Gee and low-stakes experimentation",
+    "stem": "A customer-service simulation lets staff try difficult conversations and learn from mistakes without exposing real customers to harm. Which learning principle is most relevant?",
+    "choices": [
+      "Psychosocial moratorium: lower real-world consequences of experimentation",
+      "Regime of competence: always make the task impossibly hard",
+      "Situated meaning: remove all interaction and context",
+      "Extrinsic motivation: reward only flawless first attempts"
+    ],
+    "correct": 0,
+    "explanation": "Gee's low-stakes risk-taking principle supports exploration and learning from failure in a protected simulation; it does not demand impossible tasks or punish mistakes.",
     "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-02",
-    "url": "https://doi.org/10.2304/elea.2005.2.1.5",
-    "locator": "Gee (2005), Learning by Design, 'Pleasantly Frustrating', pp. 10–11",
-    "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
-    "teaching_locator": "W7 lecture slides 'Regime of Competence'",
-    "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ],
-    "distractor_checks": [
-      "A learning objective is implicit in the adaptive tasks.",
-      "Setbacks are informative rather than forbidden.",
-      "Correct choice.",
-      "Feedback and achievable challenge are not equivalent to prizes."
-    ],
-    "source_review_status": "independently supported; course-defined terminology checked against original lecture",
-    "teaching_material_checked": true
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-02",
+      "url": "https://doi.org/10.2304/elea.2005.2.1.5",
+      "locator": "Gee (2005), Learning by Design, 'Sandboxes' and discussion of a moratorium on punishing failure, pp. 12–13",
+      "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
+      "teaching_locator": "W7 lecture slides 'Psychosocial Moratorium' and discussion of failure",
+      "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
+      "key_checked": 0,
+      "distractor_indices_checked": [
+        1,
+        2,
+        3
+      ],
+      "distractor_checks": [
+        "Correct choice.",
+        "Regime of competence seeks hard but doable challenges, not impossible ones.",
+        "Situated meaning depends on action and context, not their removal.",
+        "Punishing errors conflicts with safe experimentation."
+      ],
+      "source_review_status": "independently supported; course-defined terminology checked against original lecture",
+      "teaching_material_checked": true
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B W7 lecture, transcript and private booklet",
+      "module": "DTR",
+      "week": 7,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "reviewed_at": "2026-11-02",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B W7 lecture, transcript and private booklet",
+  {
+    "id": "d4b-200",
     "module": "DTR",
     "week": 7,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "reviewed_at": "2026-11-02",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-201",
-  "module": "DTR",
-  "week": 7,
-  "topic": "Situated meaning in games",
-  "stem": "Instead of memorising a list of unfamiliar terms, learners discover what those terms mean while using them to solve problems inside a simulation. Which principle best explains the benefit?",
-  "choices": [
-    "Memorisation without context",
-    "Structural gamification by ranking",
-    "Purely extrinsic reward motivation",
-    "Situated meaning linked to actions, images and dialogue"
-  ],
-  "correct": 3,
-  "explanation": "Situated meaning connects symbols and words to the contexts in which learners act and solve problems, rather than presenting isolated definitions.",
-  "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Gee's regime of competence",
+    "stem": "A learning game adapts its difficulty so that tasks remain challenging but achievable, with feedback showing progress after setbacks. Which Gee principle is exemplified?",
+    "choices": [
+      "The absence of any learning objective",
+      "A permanent ban on failure",
+      "Regime of competence or pleasantly frustrating challenge",
+      "Rewards as the only source of engagement"
+    ],
+    "correct": 2,
+    "explanation": "Gee describes good learning challenges at the outer edge of a learner's current competence: demanding, feasible and supported by feedback.",
     "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-02",
-    "url": "https://doi.org/10.18261/ISSN1891-943X-2006-03-02",
-    "locator": "Gee (2006), Are Video Games Good for Learning?, situated meaning and language in interactive contexts",
-    "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
-    "teaching_locator": "W7 lecture slides 'Situated Meaning' under Gee's principles",
-    "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
-    "key_checked": 3,
-    "distractor_indices_checked": [
-      0,
-      1,
-      2
-    ],
-    "distractor_checks": [
-      "The question contrasts with isolated memorisation.",
-      "No ranks or points are needed to explain understanding.",
-      "The mechanism is contextual practice, not an external prize.",
-      "Correct choice."
-    ],
-    "source_review_status": "independently supported; course-defined terminology checked against original lecture",
-    "teaching_material_checked": true
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-02",
+      "url": "https://doi.org/10.2304/elea.2005.2.1.5",
+      "locator": "Gee (2005), Learning by Design, 'Pleasantly Frustrating', pp. 10–11",
+      "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
+      "teaching_locator": "W7 lecture slides 'Regime of Competence'",
+      "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ],
+      "distractor_checks": [
+        "A learning objective is implicit in the adaptive tasks.",
+        "Setbacks are informative rather than forbidden.",
+        "Correct choice.",
+        "Feedback and achievable challenge are not equivalent to prizes."
+      ],
+      "source_review_status": "independently supported; course-defined terminology checked against original lecture",
+      "teaching_material_checked": true
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B W7 lecture, transcript and private booklet",
+      "module": "DTR",
+      "week": 7,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "reviewed_at": "2026-11-02",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B W7 lecture, transcript and private booklet",
+  {
+    "id": "d4b-201",
     "module": "DTR",
     "week": 7,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "reviewed_at": "2026-11-02",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-202",
-  "module": "DTR",
-  "week": 7,
-  "topic": "Q.U.A.K.E. and consequential agency",
-  "stem": "A videogame allows rapid combat controls, but every apparent moral decision leads to exactly the same narrative outcome. Under the course's Q.U.A.K.E. grid, which criticism best targets agency?",
-  "choices": [
-    "Fast button responses prove meaningful narrative choice",
-    "Player decisions appear to have little consequential influence on the story",
-    "The game must have inaccessible subtitles",
-    "High visual polish guarantees ethical agency"
-  ],
-  "correct": 1,
-  "explanation": "The course's agency dimension asks whether player choices genuinely affect paths or outcomes. Responsive controls concern moment-to-moment mechanics, not necessarily consequential moral or narrative agency.",
-  "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Situated meaning in games",
+    "stem": "Instead of memorising a list of unfamiliar terms, learners discover what those terms mean while using them to solve problems inside a simulation. Which principle best explains the benefit?",
+    "choices": [
+      "Memorisation without context",
+      "Structural gamification by ranking",
+      "Purely extrinsic reward motivation",
+      "Situated meaning linked to actions, images and dialogue"
+    ],
+    "correct": 3,
+    "explanation": "Situated meaning connects symbols and words to the contexts in which learners act and solve problems, rather than presenting isolated definitions.",
     "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-02",
-    "url": "https://doi.org/10.2304/elea.2005.2.1.5",
-    "locator": "Gee (2005), Learning by Design, 'Co-design': actions and decisions should matter; course-specific operational meaning checked against Q.U.A.K.E. handout, 'Agency'",
-    "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
-    "teaching_locator": "W7 Q.U.A.K.E. operational handout, dimension 5 'Agency'; lecture 'Queer Media Education and Q.U.A.K.E.'",
-    "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
-    "key_checked": 1,
-    "distractor_indices_checked": [
-      0,
-      2,
-      3
-    ],
-    "distractor_checks": [
-      "Control responsiveness does not establish consequential narrative agency.",
-      "Correct choice.",
-      "Subtitle access is an accessibility question, not an inference from fixed outcomes.",
-      "Audiovisual polish does not prove meaningful choice."
-    ],
-    "source_review_status": "independently supported; course-defined terminology checked against original lecture",
-    "teaching_material_checked": true
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-02",
+      "url": "https://doi.org/10.18261/ISSN1891-943X-2006-03-02",
+      "locator": "Gee (2006), Are Video Games Good for Learning?, situated meaning and language in interactive contexts",
+      "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
+      "teaching_locator": "W7 lecture slides 'Situated Meaning' under Gee's principles",
+      "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
+      "key_checked": 3,
+      "distractor_indices_checked": [
+        0,
+        1,
+        2
+      ],
+      "distractor_checks": [
+        "The question contrasts with isolated memorisation.",
+        "No ranks or points are needed to explain understanding.",
+        "The mechanism is contextual practice, not an external prize.",
+        "Correct choice."
+      ],
+      "source_review_status": "independently supported; course-defined terminology checked against original lecture",
+      "teaching_material_checked": true
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B W7 lecture, transcript and private booklet",
+      "module": "DTR",
+      "week": 7,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "reviewed_at": "2026-11-02",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B W7 lecture, transcript and private booklet",
+  {
+    "id": "d4b-202",
     "module": "DTR",
     "week": 7,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "reviewed_at": "2026-11-02",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
-{
-  "id": "d4b-203",
-  "module": "DTR",
-  "week": 7,
-  "topic": "Q.U.A.K.E. and inclusive accessibility",
-  "stem": "A facilitator is assessing whether a videogame is accessible to a diverse group of trainees. Which evidence best addresses the course's Q.U.A.K.E. accessibility dimension?",
-  "choices": [
-    "The game's advertising budget and sales ranking",
-    "Whether the graphics are technically impressive",
-    "Tested subtitle, control-remapping and sensory options with the intended learners",
-    "Whether the protagonist is always successful in combat"
-  ],
-  "correct": 2,
-  "explanation": "Accessibility concerns whether people with differing sensory, physical and cognitive needs can participate. Adjustable controls, captions and sensory options, ideally tested with intended users, are more relevant than sales, visual polish or character success.",
-  "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-  "origin": "booklet-derived",
-  "verification": "verified",
-  "evidence": {
+    "topic": "Q.U.A.K.E. and consequential agency",
+    "stem": "A videogame allows rapid combat controls, but every apparent moral decision leads to exactly the same narrative outcome. Under the course's Q.U.A.K.E. grid, which criticism best targets agency?",
+    "choices": [
+      "Fast button responses prove meaningful narrative choice",
+      "Player decisions appear to have little consequential influence on the story",
+      "The game must have inaccessible subtitles",
+      "High visual polish guarantees ethical agency"
+    ],
+    "correct": 1,
+    "explanation": "The course's agency dimension asks whether player choices genuinely affect paths or outcomes. Responsive controls concern moment-to-moment mechanics, not necessarily consequential moral or narrative agency.",
     "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-02",
-    "url": "https://www.cast.org/resources/about-universal-design-for-learning/",
-    "locator": "CAST (2024), Universal Design for Learning Guidelines 3.0: multiple means of engagement, representation and action/expression; course-specific handout 'Accessibility & Design justice'",
-    "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
-    "teaching_locator": "W7 Q.U.A.K.E. operational handout, dimension 3 'Accessibility & Design justice'",
-    "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
-    "key_checked": 2,
-    "distractor_indices_checked": [
-      0,
-      1,
-      3
-    ],
-    "distractor_checks": [
-      "Sales and marketing do not measure access.",
-      "Visual polish alone does not establish accessible participation.",
-      "Correct choice.",
-      "Fictional combat success does not measure learner accessibility."
-    ],
-    "source_review_status": "independently supported; course-defined terminology checked against original lecture",
-    "teaching_material_checked": true
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-02",
+      "url": "https://doi.org/10.2304/elea.2005.2.1.5",
+      "locator": "Gee (2005), Learning by Design, 'Co-design': actions and decisions should matter; course-specific operational meaning checked against Q.U.A.K.E. handout, 'Agency'",
+      "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
+      "teaching_locator": "W7 Q.U.A.K.E. operational handout, dimension 5 'Agency'; lecture 'Queer Media Education and Q.U.A.K.E.'",
+      "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
+      "key_checked": 1,
+      "distractor_indices_checked": [
+        0,
+        2,
+        3
+      ],
+      "distractor_checks": [
+        "Control responsiveness does not establish consequential narrative agency.",
+        "Correct choice.",
+        "Subtitle access is an accessibility question, not an inference from fixed outcomes.",
+        "Audiovisual polish does not prove meaningful choice."
+      ],
+      "source_review_status": "independently supported; course-defined terminology checked against original lecture",
+      "teaching_material_checked": true
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B W7 lecture, transcript and private booklet",
+      "module": "DTR",
+      "week": 7,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "reviewed_at": "2026-11-02",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "original D4B W7 lecture, transcript and private booklet",
+  {
+    "id": "d4b-203",
     "module": "DTR",
     "week": 7,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
-    "reviewed_at": "2026-11-02",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": true
-  }
-},
+    "topic": "Q.U.A.K.E. and inclusive accessibility",
+    "stem": "A facilitator is assessing whether a videogame is accessible to a diverse group of trainees. Which evidence best addresses the course's Q.U.A.K.E. accessibility dimension?",
+    "choices": [
+      "The game's advertising budget and sales ranking",
+      "Whether the graphics are technically impressive",
+      "Tested subtitle, control-remapping and sensory options with the intended learners",
+      "Whether the protagonist is always successful in combat"
+    ],
+    "correct": 2,
+    "explanation": "Accessibility concerns whether people with differing sensory, physical and cognitive needs can participate. Adjustable controls, captions and sensory options, ideally tested with intended users, are more relevant than sales, visual polish or character success.",
+    "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+    "origin": "booklet-derived",
+    "verification": "verified",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-02",
+      "url": "https://www.cast.org/resources/about-universal-design-for-learning/",
+      "locator": "CAST (2024), Universal Design for Learning Guidelines 3.0: multiple means of engagement, representation and action/expression; course-specific handout 'Accessibility & Design justice'",
+      "scope": "DTR W7 · Videogame literacy, learning design and Q.U.A.K.E.",
+      "teaching_locator": "W7 Q.U.A.K.E. operational handout, dimension 3 'Accessibility & Design justice'",
+      "method": "Original four-choice item checked directly against authorised D4B Week 07 lecture PDF, transcript, revised private booklet and (where applicable) Q.U.A.K.E. handout. Correct option and all three distractors individually checked against the named independent academic or competent-authority source. Q.U.A.K.E. is a course-specific critical analysis framework, not claimed as independently validated or as a Moodle answer key.",
+      "key_checked": 2,
+      "distractor_indices_checked": [
+        0,
+        1,
+        3
+      ],
+      "distractor_checks": [
+        "Sales and marketing do not measure access.",
+        "Visual polish alone does not establish accessible participation.",
+        "Correct choice.",
+        "Fictional combat success does not measure learner accessibility."
+      ],
+      "source_review_status": "independently supported; course-defined terminology checked against original lecture",
+      "teaching_material_checked": true
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "original D4B W7 lecture, transcript and private booklet",
+      "module": "DTR",
+      "week": 7,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 07 'Videogame Literacy, Learning Design and Q.U.A.K.E.' (updated 1 November 2026); Soriani (2026), 'Video Game Literacy' lecture slides, 31 October 2026 session; 'Digital Transformation - Sept26 (2).docx' live-session transcript; D4B Q.U.A.K.E. operational handout",
+      "reviewed_at": "2026-11-02",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": true
+    }
+  },
   {
     "id": "d4b-204",
     "module": "GEN",
@@ -9118,3139 +9115,3168 @@ window.D4B_QUESTIONS=Object.freeze([
       "original_lecture_slides_directly_checked": true
     }
   },
-{
-  "id": "d4b-216",
-  "module": "INN",
-  "week": 8,
-  "topic": "Hybrid intelligence",
-  "stem": "An AI assistant drafts a climate report while analysts check evidence and stakeholder impacts. What is the collaboration model?",
-  "choices": [
-    "Complete automation",
-    "Hybrid intelligence",
-    "Purely manual analysis",
-    "Unsupervised delegation"
-  ],
-  "correct": 1,
-  "explanation": "The arrangement combines machine assistance with human judgement and verification.",
-  "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-216",
     "module": "INN",
     "week": 8,
-    "booklet_locator": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": false
-  }
-},
-{
-  "id": "d4b-217",
-  "module": "INN",
-  "week": 8,
-  "topic": "Evidence-based communication",
-  "stem": "A polished AI-generated message describes regulatory changes. Which action best reduces misleading claims?",
-  "choices": [
-    "Check primary evidence and framing",
-    "Choose the most persuasive adjectives",
-    "Count the generated sentences",
-    "Publish because the prose is confident"
-  ],
-  "correct": 0,
-  "explanation": "Accuracy requires checking the source facts, context and interpretation before communicating.",
-  "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Hybrid intelligence",
+    "stem": "An AI assistant drafts a climate report while analysts check evidence and stakeholder impacts. What is the collaboration model?",
+    "choices": [
+      "Complete automation",
+      "Hybrid intelligence",
+      "Purely manual analysis",
+      "Unsupervised delegation"
+    ],
+    "correct": 1,
+    "explanation": "The arrangement combines machine assistance with human judgement and verification.",
     "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 8,
+      "booklet_locator": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-217",
     "module": "INN",
     "week": 8,
-    "booklet_locator": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": false
-  }
-},
-{
-  "id": "d4b-218",
-  "module": "INN",
-  "week": 8,
-  "topic": "Communication outcomes",
-  "stem": "Which indicator most directly assesses whether a sustainability message worked?",
-  "choices": [
-    "Number of slides produced",
-    "Number of images generated",
-    "Audience understanding and informed action",
-    "Novelty of colour palette"
-  ],
-  "correct": 2,
-  "explanation": "Understanding and appropriate responses are stronger outcome measures than output volume.",
-  "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Evidence-based communication",
+    "stem": "A polished AI-generated message describes regulatory changes. Which action best reduces misleading claims?",
+    "choices": [
+      "Check primary evidence and framing",
+      "Choose the most persuasive adjectives",
+      "Count the generated sentences",
+      "Publish because the prose is confident"
+    ],
+    "correct": 0,
+    "explanation": "Accuracy requires checking the source facts, context and interpretation before communicating.",
     "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 8,
+      "booklet_locator": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-218",
     "module": "INN",
     "week": 8,
-    "booklet_locator": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": false
-  }
-},
-{
-  "id": "d4b-219",
-  "module": "INN",
-  "week": 8,
-  "topic": "Transmedia",
-  "stem": "A climate venture uses linked videos, diagrams and interactive stories to explain complementary parts of one project. Which approach is this?",
-  "choices": [
-    "Single-channel publication",
-    "Transmedia storytelling",
-    "Linear forecasting",
-    "Pure numerical modelling"
-  ],
-  "correct": 1,
-  "explanation": "Transmedia storytelling coordinates different narrative contributions across channels.",
-  "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Communication outcomes",
+    "stem": "Which indicator most directly assesses whether a sustainability message worked?",
+    "choices": [
+      "Number of slides produced",
+      "Number of images generated",
+      "Audience understanding and informed action",
+      "Novelty of colour palette"
+    ],
+    "correct": 2,
+    "explanation": "Understanding and appropriate responses are stronger outcome measures than output volume.",
     "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 8,
+      "booklet_locator": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-219",
     "module": "INN",
     "week": 8,
-    "booklet_locator": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": false
-  }
-},
-{
-  "id": "d4b-220",
-  "module": "INN",
-  "week": 8,
-  "topic": "Metacognition",
-  "stem": "A manager reviews the validity of her own assumptions when an AI assistant offers a fluent recommendation. What capability is she applying?",
-  "choices": [
-    "Automatic obedience",
-    "Statistical sampling",
-    "Delegation without scrutiny",
-    "Metacognition"
-  ],
-  "correct": 3,
-  "explanation": "Metacognition means reflecting on and monitoring one's own reasoning and judgement.",
-  "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Transmedia",
+    "stem": "A climate venture uses linked videos, diagrams and interactive stories to explain complementary parts of one project. Which approach is this?",
+    "choices": [
+      "Single-channel publication",
+      "Transmedia storytelling",
+      "Linear forecasting",
+      "Pure numerical modelling"
+    ],
+    "correct": 1,
+    "explanation": "Transmedia storytelling coordinates different narrative contributions across channels.",
     "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 8,
+      "booklet_locator": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-220",
     "module": "INN",
     "week": 8,
-    "booklet_locator": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": false
-  }
-},
-{
-  "id": "d4b-221",
-  "module": "INN",
-  "week": 9,
-  "topic": "Trust and verification",
-  "stem": "An analyst trusts an AI system and gradually stops checking the primary documents. What risk has increased?",
-  "choices": [
-    "Reduced critical scrutiny",
-    "Guaranteed factual accuracy",
-    "Stronger unaided expertise",
-    "Better source quality"
-  ],
-  "correct": 0,
-  "explanation": "Greater trust can be associated with less critical checking even when source validation remains necessary.",
-  "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "topic": "Metacognition",
+    "stem": "A manager reviews the validity of her own assumptions when an AI assistant offers a fluent recommendation. What capability is she applying?",
+    "choices": [
+      "Automatic obedience",
+      "Statistical sampling",
+      "Delegation without scrutiny",
+      "Metacognition"
+    ],
+    "correct": 3,
+    "explanation": "Metacognition means reflecting on and monitoring one's own reasoning and judgement.",
+    "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 8,
+      "booklet_locator": "03_Innovation_Booklet, Week 08: Hybrid Intelligence and Entrepreneurial Communication (5 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-221",
     "module": "INN",
     "week": 9,
-    "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-222",
-  "module": "INN",
-  "week": 9,
-  "topic": "Skills commons",
-  "stem": "Each team trims apprentice practice to save money, eventually leaving too few experts across the firm. Which dilemma is illustrated?",
-  "choices": [
-    "Over-specialisation of AI models",
-    "Depletion of a shared skills resource",
-    "Excessive software redundancy",
-    "Unnecessary record keeping"
-  ],
-  "correct": 1,
-  "explanation": "Individually rational training cuts can cumulatively undermine organisational expertise.",
-  "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Trust and verification",
+    "stem": "An analyst trusts an AI system and gradually stops checking the primary documents. What risk has increased?",
+    "choices": [
+      "Reduced critical scrutiny",
+      "Guaranteed factual accuracy",
+      "Stronger unaided expertise",
+      "Better source quality"
+    ],
+    "correct": 0,
+    "explanation": "Greater trust can be associated with less critical checking even when source validation remains necessary.",
     "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 9,
+      "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-222",
     "module": "INN",
     "week": 9,
-    "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-223",
-  "module": "INN",
-  "week": 9,
-  "topic": "Independent competence",
-  "stem": "Staff write good reports with AI but cannot solve similar problems alone. What must be assessed separately?",
-  "choices": [
-    "Server uptime",
-    "Hardware expenditure",
-    "Independent competence",
-    "Total number of documents"
-  ],
-  "correct": 2,
-  "explanation": "Assisted performance and durable human learning are distinct outcomes.",
-  "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Skills commons",
+    "stem": "Each team trims apprentice practice to save money, eventually leaving too few experts across the firm. Which dilemma is illustrated?",
+    "choices": [
+      "Over-specialisation of AI models",
+      "Depletion of a shared skills resource",
+      "Excessive software redundancy",
+      "Unnecessary record keeping"
+    ],
+    "correct": 1,
+    "explanation": "Individually rational training cuts can cumulatively undermine organisational expertise.",
     "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 9,
+      "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-223",
     "module": "INN",
     "week": 9,
-    "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-224",
-  "module": "INN",
-  "week": 9,
-  "topic": "Human oversight",
-  "stem": "A manager must approve every AI recommendation but lacks time and subject expertise. What safeguard is missing?",
-  "choices": [
-    "A formal job title",
-    "A larger model",
-    "A shorter approval form",
-    "Substantive human oversight"
-  ],
-  "correct": 3,
-  "explanation": "Effective oversight requires competence, time, evidence and authority to challenge.",
-  "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Independent competence",
+    "stem": "Staff write good reports with AI but cannot solve similar problems alone. What must be assessed separately?",
+    "choices": [
+      "Server uptime",
+      "Hardware expenditure",
+      "Independent competence",
+      "Total number of documents"
+    ],
+    "correct": 2,
+    "explanation": "Assisted performance and durable human learning are distinct outcomes.",
     "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 9,
+      "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-224",
     "module": "INN",
     "week": 9,
-    "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-225",
-  "module": "INN",
-  "week": 9,
-  "topic": "Unnoticed learning loss",
-  "stem": "A student completes assisted tasks smoothly but scores poorly in an unaided assessment. What may have been concealed?",
-  "choices": [
-    "A learning deficit",
-    "A guaranteed improvement",
-    "Excessive subject knowledge",
-    "A low software subscription fee"
-  ],
-  "correct": 0,
-  "explanation": "Smooth assisted output can mask gaps in independent skill formation.",
-  "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Human oversight",
+    "stem": "A manager must approve every AI recommendation but lacks time and subject expertise. What safeguard is missing?",
+    "choices": [
+      "A formal job title",
+      "A larger model",
+      "A shorter approval form",
+      "Substantive human oversight"
+    ],
+    "correct": 3,
+    "explanation": "Effective oversight requires competence, time, evidence and authority to challenge.",
     "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 9,
+      "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-225",
     "module": "INN",
     "week": 9,
-    "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-226",
-  "module": "INN",
-  "week": 9,
-  "topic": "Jagged frontier",
-  "stem": "A model handles routine summaries well but fails an unfamiliar analytical task. Which concept captures this unevenness?",
-  "choices": [
-    "Linear improvement",
-    "The jagged technological frontier",
-    "Complete model generality",
-    "Hardware obsolescence"
-  ],
-  "correct": 1,
-  "explanation": "AI capabilities vary across tasks, and the capability boundary can be hard to identify.",
-  "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Unnoticed learning loss",
+    "stem": "A student completes assisted tasks smoothly but scores poorly in an unaided assessment. What may have been concealed?",
+    "choices": [
+      "A learning deficit",
+      "A guaranteed improvement",
+      "Excessive subject knowledge",
+      "A low software subscription fee"
+    ],
+    "correct": 0,
+    "explanation": "Smooth assisted output can mask gaps in independent skill formation.",
     "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 9,
+      "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-226",
     "module": "INN",
     "week": 9,
-    "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-227",
-  "module": "INN",
-  "week": 9,
-  "topic": "Intergenerational sustainability",
-  "stem": "A firm protects training opportunities for future employees even when automating today's workflows. Which sustainability principle is applied by analogy?",
-  "choices": [
-    "Maximise only current throughput",
-    "Eliminate all human error",
-    "Preserve future generations' capability",
-    "Prohibit new technology"
-  ],
-  "correct": 2,
-  "explanation": "The intergenerational analogy asks whether today's choices undermine tomorrow's ability to learn.",
-  "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Jagged frontier",
+    "stem": "A model handles routine summaries well but fails an unfamiliar analytical task. Which concept captures this unevenness?",
+    "choices": [
+      "Linear improvement",
+      "The jagged technological frontier",
+      "Complete model generality",
+      "Hardware obsolescence"
+    ],
+    "correct": 1,
+    "explanation": "AI capabilities vary across tasks, and the capability boundary can be hard to identify.",
     "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 9,
+      "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-227",
     "module": "INN",
     "week": 9,
-    "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-228",
-  "module": "INN",
-  "week": 9,
-  "topic": "Uneven AI benefits",
-  "stem": "AI advice improves results for one set of workers but not for another. What conclusion is most warranted?",
-  "choices": [
-    "Everyone benefits uniformly",
-    "Outcomes depend on task and user judgement",
-    "Novices always benefit most",
-    "Experts always benefit most"
-  ],
-  "correct": 1,
-  "explanation": "Effects vary with task demands, experience, conditions and use patterns.",
-  "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Intergenerational sustainability",
+    "stem": "A firm protects training opportunities for future employees even when automating today's workflows. Which sustainability principle is applied by analogy?",
+    "choices": [
+      "Maximise only current throughput",
+      "Eliminate all human error",
+      "Preserve future generations' capability",
+      "Prohibit new technology"
+    ],
+    "correct": 2,
+    "explanation": "The intergenerational analogy asks whether today's choices undermine tomorrow's ability to learn.",
     "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 9,
+      "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-228",
     "module": "INN",
     "week": 9,
-    "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-229",
-  "module": "INN",
-  "week": 9,
-  "topic": "Expertise loop",
-  "stem": "A firm automates tasks used to train new analysts, then lacks people able to challenge AI errors. What is the causal risk?",
-  "choices": [
-    "Lack of marketing",
-    "Too many mentors",
-    "Too much independent testing",
-    "Removing practice erodes checking expertise"
-  ],
-  "correct": 3,
-  "explanation": "The ability to verify AI depends on expertise that develops partly through practical experience.",
-  "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Uneven AI benefits",
+    "stem": "AI advice improves results for one set of workers but not for another. What conclusion is most warranted?",
+    "choices": [
+      "Everyone benefits uniformly",
+      "Outcomes depend on task and user judgement",
+      "Novices always benefit most",
+      "Experts always benefit most"
+    ],
+    "correct": 1,
+    "explanation": "Effects vary with task demands, experience, conditions and use patterns.",
     "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 9,
+      "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-229",
     "module": "INN",
     "week": 9,
-    "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-230",
-  "module": "INN",
-  "week": 9,
-  "topic": "Productive struggle",
-  "stem": "A tutoring assistant provides prompts and feedback while learners solve problems themselves. What is it preserving?",
-  "choices": [
-    "Productive struggle",
-    "Pointless delays",
-    "Permanent tool dependence",
-    "Unaided isolation"
-  ],
-  "correct": 0,
-  "explanation": "Scaffolded effort can build understanding without withholding supportive guidance.",
-  "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Expertise loop",
+    "stem": "A firm automates tasks used to train new analysts, then lacks people able to challenge AI errors. What is the causal risk?",
+    "choices": [
+      "Lack of marketing",
+      "Too many mentors",
+      "Too much independent testing",
+      "Removing practice erodes checking expertise"
+    ],
+    "correct": 3,
+    "explanation": "The ability to verify AI depends on expertise that develops partly through practical experience.",
     "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 9,
+      "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-230",
     "module": "INN",
     "week": 9,
-    "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-231",
-  "module": "INN",
-  "week": 10,
-  "topic": "Clarifying roles",
-  "stem": "A project lead makes clear which team member owns each deliverable. Which action is shown?",
-  "choices": [
-    "Public advocacy",
-    "Role clarification",
-    "External negotiation",
-    "Conflict avoidance"
-  ],
-  "correct": 1,
-  "explanation": "Defining task ownership and responsibilities is task-centred role clarification.",
-  "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "topic": "Productive struggle",
+    "stem": "A tutoring assistant provides prompts and feedback while learners solve problems themselves. What is it preserving?",
+    "choices": [
+      "Productive struggle",
+      "Pointless delays",
+      "Permanent tool dependence",
+      "Unaided isolation"
+    ],
+    "correct": 0,
+    "explanation": "Scaffolded effort can build understanding without withholding supportive guidance.",
+    "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 9,
+      "booklet_locator": "03_Innovation_Booklet, Week 09: AI and Corporate Training (12 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-231",
     "module": "INN",
     "week": 10,
-    "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-232",
-  "module": "INN",
-  "week": 10,
-  "topic": "Followers' actions",
-  "stem": "A leader makes promises but the team does not act differently. What better measures leadership influence?",
-  "choices": [
-    "Job seniority",
-    "Private intentions",
-    "Followers' behaviour",
-    "Number of speeches"
-  ],
-  "correct": 2,
-  "explanation": "Leadership effectiveness is expressed in the actions and collaboration of followers.",
-  "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Clarifying roles",
+    "stem": "A project lead makes clear which team member owns each deliverable. Which action is shown?",
+    "choices": [
+      "Public advocacy",
+      "Role clarification",
+      "External negotiation",
+      "Conflict avoidance"
+    ],
+    "correct": 1,
+    "explanation": "Defining task ownership and responsibilities is task-centred role clarification.",
     "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 10,
+      "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-232",
     "module": "INN",
     "week": 10,
-    "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-233",
-  "module": "INN",
-  "week": 10,
-  "topic": "Support",
-  "stem": "A supervisor notices an employee struggling and offers personal support. Which leadership domain is primary?",
-  "choices": [
-    "Task-centred",
-    "Boundary-oriented",
-    "Change-oriented",
-    "Relation-centred"
-  ],
-  "correct": 3,
-  "explanation": "Personal support and development belong to relation-centred behaviours.",
-  "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Followers' actions",
+    "stem": "A leader makes promises but the team does not act differently. What better measures leadership influence?",
+    "choices": [
+      "Job seniority",
+      "Private intentions",
+      "Followers' behaviour",
+      "Number of speeches"
+    ],
+    "correct": 2,
+    "explanation": "Leadership effectiveness is expressed in the actions and collaboration of followers.",
     "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 10,
+      "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-233",
     "module": "INN",
     "week": 10,
-    "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-234",
-  "module": "INN",
-  "week": 10,
-  "topic": "Individual differences",
-  "stem": "A manager gives different employees appropriate guidance rather than treating everyone identically. Which 'good enough' quality is shown?",
-  "choices": [
-    "Recognising individual differences",
-    "Avoiding all accountability",
-    "Maintaining personal control",
-    "Making every choice alone"
-  ],
-  "correct": 0,
-  "explanation": "Good-enough leadership acknowledges distinctive needs and capabilities.",
-  "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Support",
+    "stem": "A supervisor notices an employee struggling and offers personal support. Which leadership domain is primary?",
+    "choices": [
+      "Task-centred",
+      "Boundary-oriented",
+      "Change-oriented",
+      "Relation-centred"
+    ],
+    "correct": 3,
+    "explanation": "Personal support and development belong to relation-centred behaviours.",
     "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 10,
+      "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-234",
     "module": "INN",
     "week": 10,
-    "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-235",
-  "module": "INN",
-  "week": 10,
-  "topic": "Empowerment",
-  "stem": "A specialist takes ownership of a result and can choose how best to achieve it. Which practice is represented?",
-  "choices": [
-    "Increased supervision",
-    "Empowerment",
-    "Centralised control",
-    "Restricted participation"
-  ],
-  "correct": 1,
-  "explanation": "Empowerment combines meaningful responsibility with autonomy.",
-  "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Individual differences",
+    "stem": "A manager gives different employees appropriate guidance rather than treating everyone identically. Which 'good enough' quality is shown?",
+    "choices": [
+      "Recognising individual differences",
+      "Avoiding all accountability",
+      "Maintaining personal control",
+      "Making every choice alone"
+    ],
+    "correct": 0,
+    "explanation": "Good-enough leadership acknowledges distinctive needs and capabilities.",
     "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 10,
+      "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-235",
     "module": "INN",
     "week": 10,
-    "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-236",
-  "module": "INN",
-  "week": 10,
-  "topic": "Consistency",
-  "stem": "A leader sometimes errs but remains dependable and accountable. Which quality matters more than perfection?",
-  "choices": [
-    "Absolute control",
-    "Unquestioned authority",
-    "Stability and consistency",
-    "Infallible decisions"
-  ],
-  "correct": 2,
-  "explanation": "Good-enough leadership values reliable, sufficient guidance rather than perfectionism.",
-  "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Empowerment",
+    "stem": "A specialist takes ownership of a result and can choose how best to achieve it. Which practice is represented?",
+    "choices": [
+      "Increased supervision",
+      "Empowerment",
+      "Centralised control",
+      "Restricted participation"
+    ],
+    "correct": 1,
+    "explanation": "Empowerment combines meaningful responsibility with autonomy.",
     "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 10,
+      "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-236",
     "module": "INN",
     "week": 10,
-    "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-237",
-  "module": "INN",
-  "week": 10,
-  "topic": "Influence",
-  "stem": "What distinguishes leadership from simply possessing formal authority?",
-  "choices": [
-    "Holding a managerial title",
-    "Having specialised knowledge",
-    "Owning the organisation",
-    "Influencing people toward shared goals"
-  ],
-  "correct": 3,
-  "explanation": "Leadership concerns relational influence over collective action, not status alone.",
-  "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Consistency",
+    "stem": "A leader sometimes errs but remains dependable and accountable. Which quality matters more than perfection?",
+    "choices": [
+      "Absolute control",
+      "Unquestioned authority",
+      "Stability and consistency",
+      "Infallible decisions"
+    ],
+    "correct": 2,
+    "explanation": "Good-enough leadership values reliable, sufficient guidance rather than perfectionism.",
     "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 10,
+      "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-237",
     "module": "INN",
     "week": 10,
-    "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-238",
-  "module": "INN",
-  "week": 10,
-  "topic": "Monitoring work",
-  "stem": "A project manager checks progress and work quality against defined objectives. Which domain is primary?",
-  "choices": [
-    "Task-centred",
-    "Relation-centred",
-    "Boundary-oriented",
-    "Change-oriented"
-  ],
-  "correct": 0,
-  "explanation": "Monitoring execution and standards is task-centred behaviour.",
-  "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Influence",
+    "stem": "What distinguishes leadership from simply possessing formal authority?",
+    "choices": [
+      "Holding a managerial title",
+      "Having specialised knowledge",
+      "Owning the organisation",
+      "Influencing people toward shared goals"
+    ],
+    "correct": 3,
+    "explanation": "Leadership concerns relational influence over collective action, not status alone.",
     "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 10,
+      "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-238",
     "module": "INN",
     "week": 10,
-    "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-239",
-  "module": "INN",
-  "week": 10,
-  "topic": "Relational leadership",
-  "stem": "Colleagues without managerial titles influence how a team addresses a challenge. Why is this leadership?",
-  "choices": [
-    "Rank is the sole defining feature",
-    "Influence occurs through relationships",
-    "It depends only on technical competence",
-    "It is exclusively an individual trait"
-  ],
-  "correct": 1,
-  "explanation": "Leadership is a relational process and can occur without formal line authority.",
-  "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Monitoring work",
+    "stem": "A project manager checks progress and work quality against defined objectives. Which domain is primary?",
+    "choices": [
+      "Task-centred",
+      "Relation-centred",
+      "Boundary-oriented",
+      "Change-oriented"
+    ],
+    "correct": 0,
+    "explanation": "Monitoring execution and standards is task-centred behaviour.",
     "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 10,
+      "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-239",
     "module": "INN",
     "week": 10,
-    "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-240",
-  "module": "INN",
-  "week": 10,
-  "topic": "Enabling performance",
-  "stem": "A supervisor develops colleagues' skills and helps them contribute effectively. What modern leadership objective is illustrated?",
-  "choices": [
-    "More punitive control",
-    "Reduced delegation",
-    "Helping people give their best",
-    "Greater status distance"
-  ],
-  "correct": 2,
-  "explanation": "Contemporary leadership seeks to enable others' contribution and development.",
-  "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Relational leadership",
+    "stem": "Colleagues without managerial titles influence how a team addresses a challenge. Why is this leadership?",
+    "choices": [
+      "Rank is the sole defining feature",
+      "Influence occurs through relationships",
+      "It depends only on technical competence",
+      "It is exclusively an individual trait"
+    ],
+    "correct": 1,
+    "explanation": "Leadership is a relational process and can occur without formal line authority.",
     "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-21",
-    "scope": "Original public study question based on course material; not official Moodle wording"
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 10,
+      "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-240",
     "module": "INN",
     "week": 10,
-    "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
-    "reviewed_at": "2026-11-21",
-    "original_moodle_key_checked": true
-  }
-},
-{
-  "id": "d4b-241",
-  "module": "DTR",
-  "week": 8,
-  "topic": "Decent work and social dialogue",
-  "stem": "A platform employer consults workers about a new algorithm and allows representatives to influence its implementation. Which International Labour Organization decent-work pillar is most directly supported?",
-  "choices": [
-    "Employment creation",
-    "Social dialogue",
-    "Social protection",
-    "Digital skills provision"
-  ],
-  "correct": 1,
-  "explanation": "Social dialogue concerns worker voice and influence over decisions. The other decent-work pillars concern employment, rights and protection.",
-  "source": "04_Digital_Transformation_Booklet, Week 08, SDG 8 and decent-work pillars",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Enabling performance",
+    "stem": "A supervisor develops colleagues' skills and helps them contribute effectively. What modern leadership objective is illustrated?",
+    "choices": [
+      "More punitive control",
+      "Reduced delegation",
+      "Helping people give their best",
+      "Greater status distance"
+    ],
+    "correct": 2,
+    "explanation": "Contemporary leadership seeks to enable others' contribution and development.",
+    "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-21",
+      "scope": "Original public study question based on course material; not official Moodle wording"
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "INN",
+      "week": 10,
+      "booklet_locator": "03_Innovation_Booklet, Week 10: Strategy and Leadership (19 November 2026)",
+      "reviewed_at": "2026-11-21",
+      "original_moodle_key_checked": true
+    }
+  },
+  {
+    "id": "d4b-241",
+    "module": "DTR",
+    "week": 8,
+    "topic": "Decent work and social dialogue",
+    "stem": "A platform employer consults workers about a new algorithm and allows representatives to influence its implementation. Which International Labour Organization decent-work pillar is most directly supported?",
+    "choices": [
+      "Employment creation",
+      "Social dialogue",
+      "Social protection",
+      "Digital skills provision"
+    ],
+    "correct": 1,
+    "explanation": "Social dialogue concerns worker voice and influence over decisions. The other decent-work pillars concern employment, rights and protection.",
     "source": "04_Digital_Transformation_Booklet, Week 08, SDG 8 and decent-work pillars",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 08, SDG 8 and decent-work pillars",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 8,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, SDG 8 and decent-work pillars",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-242",
     "module": "DTR",
     "week": 8,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, SDG 8 and decent-work pillars",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-242",
-  "module": "DTR",
-  "week": 8,
-  "topic": "SDG 8 beyond job counts",
-  "stem": "A digital business creates 300 jobs, but workers report unsafe conditions, poor pay and no representation. Which assessment best reflects SDG 8?",
-  "choices": [
-    "Count jobs alone as sufficient evidence",
-    "Use productivity growth as the only measure",
-    "Assess fair pay, rights, protection and worker voice alongside job numbers",
-    "Treat workplace conditions as unrelated to sustainable development"
-  ],
-  "correct": 2,
-  "explanation": "Decent work includes employment quality, rights, protection and social dialogue, not simply job creation or GDP growth.",
-  "source": "04_Digital_Transformation_Booklet, Week 08, SDG 8 and work quality",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "SDG 8 beyond job counts",
+    "stem": "A digital business creates 300 jobs, but workers report unsafe conditions, poor pay and no representation. Which assessment best reflects SDG 8?",
+    "choices": [
+      "Count jobs alone as sufficient evidence",
+      "Use productivity growth as the only measure",
+      "Assess fair pay, rights, protection and worker voice alongside job numbers",
+      "Treat workplace conditions as unrelated to sustainable development"
+    ],
+    "correct": 2,
+    "explanation": "Decent work includes employment quality, rights, protection and social dialogue, not simply job creation or GDP growth.",
     "source": "04_Digital_Transformation_Booklet, Week 08, SDG 8 and work quality",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 08, SDG 8 and work quality",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 8,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, SDG 8 and work quality",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-243",
     "module": "DTR",
     "week": 8,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, SDG 8 and work quality",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-243",
-  "module": "DTR",
-  "week": 8,
-  "topic": "Industry 5.0 policy vision",
-  "stem": "A manager says Industry 5.0 means Industry 4.0 with a faster AI system. Which correction is most defensible?",
-  "choices": [
-    "Its defining characteristic is blockchain adoption",
-    "It abandons industrial technology entirely",
-    "Its sole objective is maximum automation",
-    "It emphasises human-centred, sustainable and resilient industrial change"
-  ],
-  "correct": 3,
-  "explanation": "The European Industry 5.0 vision complements efficiency with worker well-being, resilience and environmental sustainability.",
-  "source": "04_Digital_Transformation_Booklet, Week 08, Industry 5.0",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Industry 5.0 policy vision",
+    "stem": "A manager says Industry 5.0 means Industry 4.0 with a faster AI system. Which correction is most defensible?",
+    "choices": [
+      "Its defining characteristic is blockchain adoption",
+      "It abandons industrial technology entirely",
+      "Its sole objective is maximum automation",
+      "It emphasises human-centred, sustainable and resilient industrial change"
+    ],
+    "correct": 3,
+    "explanation": "The European Industry 5.0 vision complements efficiency with worker well-being, resilience and environmental sustainability.",
     "source": "04_Digital_Transformation_Booklet, Week 08, Industry 5.0",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 08, Industry 5.0",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 8,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, Industry 5.0",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-244",
     "module": "DTR",
     "week": 8,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, Industry 5.0",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-244",
-  "module": "DTR",
-  "week": 8,
-  "topic": "Platform work and precarity",
-  "stem": "An app allows couriers to choose working hours but offers unpredictable income and little protection. What follows?",
-  "choices": [
-    "Flexibility can coexist with insecurity and inadequate protection",
-    "Choice of hours guarantees decent work",
-    "Platform workers have no need for social dialogue",
-    "Uncertain wages prove that autonomy has improved"
-  ],
-  "correct": 0,
-  "explanation": "Gig-platform flexibility can coexist with precarious income, social-protection gaps and limited career development.",
-  "source": "04_Digital_Transformation_Booklet, Week 08, Platform work and precarity",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Platform work and precarity",
+    "stem": "An app allows couriers to choose working hours but offers unpredictable income and little protection. What follows?",
+    "choices": [
+      "Flexibility can coexist with insecurity and inadequate protection",
+      "Choice of hours guarantees decent work",
+      "Platform workers have no need for social dialogue",
+      "Uncertain wages prove that autonomy has improved"
+    ],
+    "correct": 0,
+    "explanation": "Gig-platform flexibility can coexist with precarious income, social-protection gaps and limited career development.",
     "source": "04_Digital_Transformation_Booklet, Week 08, Platform work and precarity",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 08, Platform work and precarity",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 8,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, Platform work and precarity",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-245",
     "module": "DTR",
     "week": 8,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, Platform work and precarity",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-245",
-  "module": "DTR",
-  "week": 8,
-  "topic": "Human-centred worker autonomy",
-  "stem": "An automated scheduling system fixes breaks without consulting staff or considering differing tasks. What is the best redesign?",
-  "choices": [
-    "Judge only the scheduling algorithm's speed",
-    "Involve workers, allow safety-aware discretion and explain exceptions",
-    "Remove appeal procedures for automated decisions",
-    "Require identical breaks regardless of task demands"
-  ],
-  "correct": 1,
-  "explanation": "Human-centred work design balances safety and efficiency with worker autonomy, participation and task-specific conditions.",
-  "source": "04_Digital_Transformation_Booklet, Week 08, Human-centred design",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Human-centred worker autonomy",
+    "stem": "An automated scheduling system fixes breaks without consulting staff or considering differing tasks. What is the best redesign?",
+    "choices": [
+      "Judge only the scheduling algorithm's speed",
+      "Involve workers, allow safety-aware discretion and explain exceptions",
+      "Remove appeal procedures for automated decisions",
+      "Require identical breaks regardless of task demands"
+    ],
+    "correct": 1,
+    "explanation": "Human-centred work design balances safety and efficiency with worker autonomy, participation and task-specific conditions.",
     "source": "04_Digital_Transformation_Booklet, Week 08, Human-centred design",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 08, Human-centred design",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 8,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, Human-centred design",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-246",
     "module": "DTR",
     "week": 8,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, Human-centred design",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-246",
-  "module": "DTR",
-  "week": 8,
-  "topic": "Macro-level sustainability action",
-  "stem": "Which measure operates principally at the macro level of a sustainable digital-work strategy?",
-  "choices": [
-    "An employee improves keyboard proficiency",
-    "A line manager changes meeting frequency",
-    "Government establishes labour safeguards and finances digital-skills infrastructure",
-    "Colleagues mentor one another on a platform"
-  ],
-  "correct": 2,
-  "explanation": "Macro-level action concerns public policy, labour rules and infrastructure; organisations, managers and individuals work at other levels.",
-  "source": "04_Digital_Transformation_Booklet, Week 08, Multi-level action",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Macro-level sustainability action",
+    "stem": "Which measure operates principally at the macro level of a sustainable digital-work strategy?",
+    "choices": [
+      "An employee improves keyboard proficiency",
+      "A line manager changes meeting frequency",
+      "Government establishes labour safeguards and finances digital-skills infrastructure",
+      "Colleagues mentor one another on a platform"
+    ],
+    "correct": 2,
+    "explanation": "Macro-level action concerns public policy, labour rules and infrastructure; organisations, managers and individuals work at other levels.",
     "source": "04_Digital_Transformation_Booklet, Week 08, Multi-level action",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 08, Multi-level action",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 8,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, Multi-level action",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-247",
     "module": "DTR",
     "week": 8,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, Multi-level action",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-247",
-  "module": "DTR",
-  "week": 8,
-  "topic": "Four-step SDG 8 cycle",
-  "stem": "Which sequence reflects the four-step organisational SDG 8 improvement cycle presented in Week 8?",
-  "choices": [
-    "Publish a positive report, then select issues and targets",
-    "Purchase an AI system, report success, then identify needs",
-    "Set publicity targets, deploy software, omit negative outcomes",
-    "Define material priorities, set baseline-linked targets, implement, report and revise"
-  ],
-  "correct": 3,
-  "explanation": "The cycle begins with material priorities and stakeholder input, then targets, accountable implementation and transparent review.",
-  "source": "04_Digital_Transformation_Booklet, Week 08, Four-step organisational SDG 8 cycle",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Four-step SDG 8 cycle",
+    "stem": "Which sequence reflects the four-step organisational SDG 8 improvement cycle presented in Week 8?",
+    "choices": [
+      "Publish a positive report, then select issues and targets",
+      "Purchase an AI system, report success, then identify needs",
+      "Set publicity targets, deploy software, omit negative outcomes",
+      "Define material priorities, set baseline-linked targets, implement, report and revise"
+    ],
+    "correct": 3,
+    "explanation": "The cycle begins with material priorities and stakeholder input, then targets, accountable implementation and transparent review.",
     "source": "04_Digital_Transformation_Booklet, Week 08, Four-step organisational SDG 8 cycle",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 08, Four-step organisational SDG 8 cycle",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 8,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, Four-step organisational SDG 8 cycle",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-248",
     "module": "DTR",
     "week": 8,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, Four-step organisational SDG 8 cycle",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-248",
-  "module": "DTR",
-  "week": 8,
-  "topic": "Training attendance versus outcomes",
-  "stem": "A firm reports that 95% of employees attended digital-skills training. Which conclusion is justified?",
-  "choices": [
-    "Attendance is an activity indicator; skills and job-quality outcomes still need assessment",
-    "The firm has proved improved worker well-being",
-    "All attendees can perform new tasks independently",
-    "Training has demonstrated reduced psychosocial risk"
-  ],
-  "correct": 0,
-  "explanation": "Participation metrics measure activity, not necessarily competency gains, equity, improved workloads or sustained benefits.",
-  "source": "04_Digital_Transformation_Booklet, Week 08, SDG 8 indicators and outcomes",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Training attendance versus outcomes",
+    "stem": "A firm reports that 95% of employees attended digital-skills training. Which conclusion is justified?",
+    "choices": [
+      "Attendance is an activity indicator; skills and job-quality outcomes still need assessment",
+      "The firm has proved improved worker well-being",
+      "All attendees can perform new tasks independently",
+      "Training has demonstrated reduced psychosocial risk"
+    ],
+    "correct": 0,
+    "explanation": "Participation metrics measure activity, not necessarily competency gains, equity, improved workloads or sustained benefits.",
     "source": "04_Digital_Transformation_Booklet, Week 08, SDG 8 indicators and outcomes",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 08, SDG 8 indicators and outcomes",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 8,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, SDG 8 indicators and outcomes",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-249",
     "module": "DTR",
-    "week": 8,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 08, SDG 8 indicators and outcomes",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-249",
-  "module": "DTR",
-  "week": 9,
-  "topic": "TAM perceived usefulness",
-  "stem": "In Davis's Technology Acceptance Model, an employee believes a new data system will improve the accuracy of a valued task. Which construct is illustrated?",
-  "choices": [
-    "Perceived ease of use",
-    "Perceived usefulness",
-    "Techno-invasion",
-    "Behavioural intention"
-  ],
-  "correct": 1,
-  "explanation": "Perceived usefulness concerns the belief that technology helps with task performance; it differs from how easy a tool feels to use.",
-  "source": "04_Digital_Transformation_Booklet, Week 09, Technology Acceptance Model: perceived usefulness",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "week": 9,
+    "topic": "TAM perceived usefulness",
+    "stem": "In Davis's Technology Acceptance Model, an employee believes a new data system will improve the accuracy of a valued task. Which construct is illustrated?",
+    "choices": [
+      "Perceived ease of use",
+      "Perceived usefulness",
+      "Techno-invasion",
+      "Behavioural intention"
+    ],
+    "correct": 1,
+    "explanation": "Perceived usefulness concerns the belief that technology helps with task performance; it differs from how easy a tool feels to use.",
     "source": "04_Digital_Transformation_Booklet, Week 09, Technology Acceptance Model: perceived usefulness",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 09, Technology Acceptance Model: perceived usefulness",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 9,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Technology Acceptance Model: perceived usefulness",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-250",
     "module": "DTR",
     "week": 9,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Technology Acceptance Model: perceived usefulness",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-250",
-  "module": "DTR",
-  "week": 9,
-  "topic": "TAM perceived ease of use",
-  "stem": "A useful analytics platform is unpopular because staff expect that operating it will require excessive effort. Which TAM construct is at issue?",
-  "choices": [
-    "Social dialogue",
-    "Job insecurity",
-    "Perceived ease of use",
-    "Techno-overload"
-  ],
-  "correct": 2,
-  "explanation": "Perceived ease of use measures expected effort and usability, rather than belief that the platform benefits task performance.",
-  "source": "04_Digital_Transformation_Booklet, Week 09, Technology Acceptance Model: perceived ease of use",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "TAM perceived ease of use",
+    "stem": "A useful analytics platform is unpopular because staff expect that operating it will require excessive effort. Which TAM construct is at issue?",
+    "choices": [
+      "Social dialogue",
+      "Job insecurity",
+      "Perceived ease of use",
+      "Techno-overload"
+    ],
+    "correct": 2,
+    "explanation": "Perceived ease of use measures expected effort and usability, rather than belief that the platform benefits task performance.",
     "source": "04_Digital_Transformation_Booklet, Week 09, Technology Acceptance Model: perceived ease of use",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 09, Technology Acceptance Model: perceived ease of use",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 9,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Technology Acceptance Model: perceived ease of use",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-251",
     "module": "DTR",
     "week": 9,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Technology Acceptance Model: perceived ease of use",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-251",
-  "module": "DTR",
-  "week": 9,
-  "topic": "Intention and actual adoption",
-  "stem": "A survey finds that workers intend to try a new AI assistant. What evidence is still needed before claiming sustainable adoption?",
-  "choices": [
-    "Only the supplier's marketing claims",
-    "Only the number of purchased licences",
-    "None: behavioural intention proves beneficial use",
-    "Observed usage, task outcomes and impacts on different worker groups"
-  ],
-  "correct": 3,
-  "explanation": "Intention is not actual usage; use alone also does not demonstrate meaningful, equitable or sustainable benefits.",
-  "source": "04_Digital_Transformation_Booklet, Week 09, TAM: behavioural intention versus actual use",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Intention and actual adoption",
+    "stem": "A survey finds that workers intend to try a new AI assistant. What evidence is still needed before claiming sustainable adoption?",
+    "choices": [
+      "Only the supplier's marketing claims",
+      "Only the number of purchased licences",
+      "None: behavioural intention proves beneficial use",
+      "Observed usage, task outcomes and impacts on different worker groups"
+    ],
+    "correct": 3,
+    "explanation": "Intention is not actual usage; use alone also does not demonstrate meaningful, equitable or sustainable benefits.",
     "source": "04_Digital_Transformation_Booklet, Week 09, TAM: behavioural intention versus actual use",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 09, TAM: behavioural intention versus actual use",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 9,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, TAM: behavioural intention versus actual use",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-252",
     "module": "DTR",
     "week": 9,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, TAM: behavioural intention versus actual use",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-252",
-  "module": "DTR",
-  "week": 9,
-  "topic": "Job-person fit and overload",
-  "stem": "Employees know how to operate a system, but digital requests exceed their available working time. Which response targets the underlying problem?",
-  "choices": [
-    "Adjust workload and capacity rather than rely only on additional training",
-    "Require more training outside working hours",
-    "Assume technology anxiety is the only cause",
-    "Treat high message counts as improved productivity"
-  ],
-  "correct": 0,
-  "explanation": "A demands–capacity mismatch requires realistic workloads and resources; digital literacy training alone cannot remove excess demand.",
-  "source": "04_Digital_Transformation_Booklet, Week 09, Job–person fit and demands–capacity mismatch",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Job-person fit and overload",
+    "stem": "Employees know how to operate a system, but digital requests exceed their available working time. Which response targets the underlying problem?",
+    "choices": [
+      "Adjust workload and capacity rather than rely only on additional training",
+      "Require more training outside working hours",
+      "Assume technology anxiety is the only cause",
+      "Treat high message counts as improved productivity"
+    ],
+    "correct": 0,
+    "explanation": "A demands–capacity mismatch requires realistic workloads and resources; digital literacy training alone cannot remove excess demand.",
     "source": "04_Digital_Transformation_Booklet, Week 09, Job–person fit and demands–capacity mismatch",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 09, Job–person fit and demands–capacity mismatch",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 9,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Job–person fit and demands–capacity mismatch",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-253",
     "module": "DTR",
     "week": 9,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Job–person fit and demands–capacity mismatch",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-253",
-  "module": "DTR",
-  "week": 9,
-  "topic": "Technostress: invasion",
-  "stem": "Employees are expected to answer a messaging platform during weekends and annual leave. Which technostress creator is clearest?",
-  "choices": [
-    "Techno-complexity",
-    "Techno-invasion",
-    "Techno-uncertainty",
-    "Techno-insecurity"
-  ],
-  "correct": 1,
-  "explanation": "Techno-invasion describes digital reachability extending work demands into private life and protected non-work time.",
-  "source": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-invasion",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Technostress: invasion",
+    "stem": "Employees are expected to answer a messaging platform during weekends and annual leave. Which technostress creator is clearest?",
+    "choices": [
+      "Techno-complexity",
+      "Techno-invasion",
+      "Techno-uncertainty",
+      "Techno-insecurity"
+    ],
+    "correct": 1,
+    "explanation": "Techno-invasion describes digital reachability extending work demands into private life and protected non-work time.",
     "source": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-invasion",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-invasion",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 9,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-invasion",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-254",
     "module": "DTR",
     "week": 9,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-invasion",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-254",
-  "module": "DTR",
-  "week": 9,
-  "topic": "Technostress: uncertainty",
-  "stem": "A company revises its software interface almost every week, forcing employees to continually adapt to updates. Which technostress creator is most direct?",
-  "choices": [
-    "Techno-insecurity",
-    "Techno-overload",
-    "Techno-uncertainty",
-    "Techno-invasion"
-  ],
-  "correct": 2,
-  "explanation": "Techno-uncertainty is the continuing change itself; techno-complexity instead emphasises the difficulty of learning a system.",
-  "source": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-uncertainty",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Technostress: uncertainty",
+    "stem": "A company revises its software interface almost every week, forcing employees to continually adapt to updates. Which technostress creator is most direct?",
+    "choices": [
+      "Techno-insecurity",
+      "Techno-overload",
+      "Techno-uncertainty",
+      "Techno-invasion"
+    ],
+    "correct": 2,
+    "explanation": "Techno-uncertainty is the continuing change itself; techno-complexity instead emphasises the difficulty of learning a system.",
     "source": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-uncertainty",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-uncertainty",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 9,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-uncertainty",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-255",
     "module": "DTR",
     "week": 9,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-uncertainty",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-255",
-  "module": "DTR",
-  "week": 9,
-  "topic": "Technostress: insecurity",
-  "stem": "A worker fears that more digitally skilled colleagues may replace them as a new AI tool is introduced, though no redundancy is announced. Which concept fits?",
-  "choices": [
-    "Techno-invasion",
-    "Confirmed unemployment",
-    "Workplace chemical exposure",
-    "Techno-insecurity"
-  ],
-  "correct": 3,
-  "explanation": "Techno-insecurity is a perceived employment or competence threat associated with technology; actual dismissal need not have occurred.",
-  "source": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-insecurity",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Technostress: insecurity",
+    "stem": "A worker fears that more digitally skilled colleagues may replace them as a new AI tool is introduced, though no redundancy is announced. Which concept fits?",
+    "choices": [
+      "Techno-invasion",
+      "Confirmed unemployment",
+      "Workplace chemical exposure",
+      "Techno-insecurity"
+    ],
+    "correct": 3,
+    "explanation": "Techno-insecurity is a perceived employment or competence threat associated with technology; actual dismissal need not have occurred.",
     "source": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-insecurity",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-insecurity",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 9,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-insecurity",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-256",
     "module": "DTR",
     "week": 9,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Technostress creator: techno-insecurity",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-256",
-  "module": "DTR",
-  "week": 9,
-  "topic": "Gender mainstreaming",
-  "stem": "A company adds AI-assisted hiring and flexible-work rules. Which action best applies gender mainstreaming?",
-  "choices": [
-    "Examine unequal impacts across hiring, development, promotion and flexibility",
-    "Use one recruitment percentage as proof of equality",
-    "Check only software throughput and availability",
-    "Remove human appeals because screening is automated"
-  ],
-  "correct": 0,
-  "explanation": "Gender mainstreaming integrates equality considerations into recruitment, progression, training and working conditions rather than treating them as a standalone headline.",
-  "source": "04_Digital_Transformation_Booklet, Week 09, Sustainable-work pillar: gender mainstreaming",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Gender mainstreaming",
+    "stem": "A company adds AI-assisted hiring and flexible-work rules. Which action best applies gender mainstreaming?",
+    "choices": [
+      "Examine unequal impacts across hiring, development, promotion and flexibility",
+      "Use one recruitment percentage as proof of equality",
+      "Check only software throughput and availability",
+      "Remove human appeals because screening is automated"
+    ],
+    "correct": 0,
+    "explanation": "Gender mainstreaming integrates equality considerations into recruitment, progression, training and working conditions rather than treating them as a standalone headline.",
     "source": "04_Digital_Transformation_Booklet, Week 09, Sustainable-work pillar: gender mainstreaming",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 09, Sustainable-work pillar: gender mainstreaming",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 9,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Sustainable-work pillar: gender mainstreaming",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-257",
     "module": "DTR",
-    "week": 9,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 09, Sustainable-work pillar: gender mainstreaming",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-257",
-  "module": "DTR",
-  "week": 10,
-  "topic": "DigCompEdu: Digital Resources",
-  "stem": "A trainer selects an accessible article, adapts it and checks whether its licence permits redistribution. Which DigCompEdu competence area most directly covers these decisions?",
-  "choices": [
-    "Professional Engagement",
-    "Digital Resources",
-    "Empowering Learners",
-    "Assessment"
-  ],
-  "correct": 1,
-  "explanation": "Area 2, Digital Resources, concerns choosing, creating, managing, adapting and responsibly sharing digital learning materials.",
-  "source": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): Digital Resources",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "week": 10,
+    "topic": "DigCompEdu: Digital Resources",
+    "stem": "A trainer selects an accessible article, adapts it and checks whether its licence permits redistribution. Which DigCompEdu competence area most directly covers these decisions?",
+    "choices": [
+      "Professional Engagement",
+      "Digital Resources",
+      "Empowering Learners",
+      "Assessment"
+    ],
+    "correct": 1,
+    "explanation": "Area 2, Digital Resources, concerns choosing, creating, managing, adapting and responsibly sharing digital learning materials.",
     "source": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): Digital Resources",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): Digital Resources",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 10,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): Digital Resources",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-258",
     "module": "DTR",
     "week": 10,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): Digital Resources",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-258",
-  "module": "DTR",
-  "week": 10,
-  "topic": "DigCompEdu: Empowering Learners",
-  "stem": "An educator adjusts activities and delivery so learners with different disabilities can participate. Which DigCompEdu area is most directly addressed?",
-  "choices": [
-    "Digital Resources",
-    "Professional Engagement",
-    "Empowering Learners",
-    "Assessment"
-  ],
-  "correct": 2,
-  "explanation": "Area 5, Empowering Learners, focuses on accessibility, inclusion, differentiation and active learner engagement.",
-  "source": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): Empowering Learners",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "DigCompEdu: Empowering Learners",
+    "stem": "An educator adjusts activities and delivery so learners with different disabilities can participate. Which DigCompEdu area is most directly addressed?",
+    "choices": [
+      "Digital Resources",
+      "Professional Engagement",
+      "Empowering Learners",
+      "Assessment"
+    ],
+    "correct": 2,
+    "explanation": "Area 5, Empowering Learners, focuses on accessibility, inclusion, differentiation and active learner engagement.",
     "source": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): Empowering Learners",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): Empowering Learners",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 10,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): Empowering Learners",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-259",
     "module": "DTR",
     "week": 10,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): Empowering Learners",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-259",
-  "module": "DTR",
-  "week": 10,
-  "topic": "DigCompEdu proficiency stages",
-  "stem": "Which title corresponds to proficiency level B2 in the European Framework for the Digital Competence of Educators?",
-  "choices": [
-    "Explorer",
-    "Integrator",
-    "Leader",
-    "Expert"
-  ],
-  "correct": 3,
-  "explanation": "The 2017 progression is A1 Newcomer, A2 Explorer, B1 Integrator, B2 Expert, C1 Leader and C2 Pioneer.",
-  "source": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): proficiency progression",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "DigCompEdu proficiency stages",
+    "stem": "Which title corresponds to proficiency level B2 in the European Framework for the Digital Competence of Educators?",
+    "choices": [
+      "Explorer",
+      "Integrator",
+      "Leader",
+      "Expert"
+    ],
+    "correct": 3,
+    "explanation": "The 2017 progression is A1 Newcomer, A2 Explorer, B1 Integrator, B2 Expert, C1 Leader and C2 Pioneer.",
     "source": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): proficiency progression",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): proficiency progression",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 10,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): proficiency progression",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-260",
     "module": "DTR",
     "week": 10,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Redecker (2017): proficiency progression",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-260",
-  "module": "DTR",
-  "week": 10,
-  "topic": "IRE versus deeper dialogue",
-  "stem": "A lecturer asks participants to recite definitions, then declares each response correct or incorrect. What is the main limitation of this Initiate–Response–Evaluate approach?",
-  "choices": [
-    "It can assess recall without necessarily fostering evidence-based reasoning or dialogue",
-    "It always encourages learners to critique authors as they read",
-    "It guarantees development of independent questioning skills",
-    "It is incapable of checking factual knowledge"
-  ],
-  "correct": 0,
-  "explanation": "IRE checks basic knowledge but does not by itself require the deeper explanations, questions and learner-led dialogue described in the TEAL reading.",
-  "source": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): Initiate–Response–Evaluate",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "IRE versus deeper dialogue",
+    "stem": "A lecturer asks participants to recite definitions, then declares each response correct or incorrect. What is the main limitation of this Initiate–Response–Evaluate approach?",
+    "choices": [
+      "It can assess recall without necessarily fostering evidence-based reasoning or dialogue",
+      "It always encourages learners to critique authors as they read",
+      "It guarantees development of independent questioning skills",
+      "It is incapable of checking factual knowledge"
+    ],
+    "correct": 0,
+    "explanation": "IRE checks basic knowledge but does not by itself require the deeper explanations, questions and learner-led dialogue described in the TEAL reading.",
     "source": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): Initiate–Response–Evaluate",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): Initiate–Response–Evaluate",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 10,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): Initiate–Response–Evaluate",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-261",
     "module": "DTR",
     "week": 10,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): Initiate–Response–Evaluate",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-261",
-  "module": "DTR",
-  "week": 10,
-  "topic": "K-W-L questioning strategy",
-  "stem": "Which sequence accurately represents the K-W-L learning strategy?",
-  "choices": [
-    "Key words, Written answers, Lecture notes",
-    "What learners Know, Want to know and have Learned",
-    "Knowledge assessment, Workplace tools, Learning platform",
-    "Keyword extraction, Web search, Link verification"
-  ],
-  "correct": 1,
-  "explanation": "K-W-L elicits prior knowledge, questions for inquiry and the learning achieved after engagement with the text.",
-  "source": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): K-W-L",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "K-W-L questioning strategy",
+    "stem": "Which sequence accurately represents the K-W-L learning strategy?",
+    "choices": [
+      "Key words, Written answers, Lecture notes",
+      "What learners Know, Want to know and have Learned",
+      "Knowledge assessment, Workplace tools, Learning platform",
+      "Keyword extraction, Web search, Link verification"
+    ],
+    "correct": 1,
+    "explanation": "K-W-L elicits prior knowledge, questions for inquiry and the learning achieved after engagement with the text.",
     "source": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): K-W-L",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): K-W-L",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 10,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): K-W-L",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-262",
     "module": "DTR",
     "week": 10,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): K-W-L",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-262",
-  "module": "DTR",
-  "week": 10,
-  "topic": "Question the Author",
-  "stem": "While reading, learners stop to ask what the writer means, why evidence was selected and which assumptions remain unstated. Which method is illustrated?",
-  "choices": [
-    "Initiate–Response–Evaluate drill",
-    "Lecture transcription",
-    "Question the Author",
-    "Summative grading"
-  ],
-  "correct": 2,
-  "explanation": "Question the Author asks readers to interrogate an author's reasoning and language during reading rather than passively receive the text.",
-  "source": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): Question the Author",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Question the Author",
+    "stem": "While reading, learners stop to ask what the writer means, why evidence was selected and which assumptions remain unstated. Which method is illustrated?",
+    "choices": [
+      "Initiate–Response–Evaluate drill",
+      "Lecture transcription",
+      "Question the Author",
+      "Summative grading"
+    ],
+    "correct": 2,
+    "explanation": "Question the Author asks readers to interrogate an author's reasoning and language during reading rather than passively receive the text.",
     "source": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): Question the Author",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): Question the Author",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 10,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): Question the Author",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-263",
     "module": "DTR",
     "week": 10,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Corley and Rauscher (2013): Question the Author",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-263",
-  "module": "DTR",
-  "week": 10,
-  "topic": "GenAI and inquiry-based lesson design",
-  "stem": "A trainer wants a GenAI tool to help design an inquiry-based lesson. Which sequence best aligns with the assigned research?",
-  "choices": [
-    "Pick the newest tool and accept its first plan",
-    "Replace all learner activities with generated summaries",
-    "Omit assessment because AI automatically proves success",
-    "Specify objectives and inquiry activities, then select and critically check GenAI assistance"
-  ],
-  "correct": 3,
-  "explanation": "The inquiry-based lesson plan should follow educational aims and methods; generating a plan does not validate its pedagogy or outcomes.",
-  "source": "04_Digital_Transformation_Booklet, Week 10, Moundridou et al. (2024): inquiry-based learning and GenAI",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "GenAI and inquiry-based lesson design",
+    "stem": "A trainer wants a GenAI tool to help design an inquiry-based lesson. Which sequence best aligns with the assigned research?",
+    "choices": [
+      "Pick the newest tool and accept its first plan",
+      "Replace all learner activities with generated summaries",
+      "Omit assessment because AI automatically proves success",
+      "Specify objectives and inquiry activities, then select and critically check GenAI assistance"
+    ],
+    "correct": 3,
+    "explanation": "The inquiry-based lesson plan should follow educational aims and methods; generating a plan does not validate its pedagogy or outcomes.",
     "source": "04_Digital_Transformation_Booklet, Week 10, Moundridou et al. (2024): inquiry-based learning and GenAI",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 10, Moundridou et al. (2024): inquiry-based learning and GenAI",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 10,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Moundridou et al. (2024): inquiry-based learning and GenAI",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-264",
     "module": "DTR",
     "week": 10,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Moundridou et al. (2024): inquiry-based learning and GenAI",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-264",
-  "module": "DTR",
-  "week": 10,
-  "topic": "Critical digital competence",
-  "stem": "Which observation best demonstrates digital competence beyond memorised software procedures?",
-  "choices": [
-    "A learner judges source credibility and limitations before selecting a suitable digital method",
-    "A learner memorises where a menu item appears",
-    "A learner always selects the most recently released platform",
-    "A learner completes more clicks regardless of task quality"
-  ],
-  "correct": 0,
-  "explanation": "Digital competence includes critical information appraisal, purposeful choice, communication and responsible participation, not only interface mechanics.",
-  "source": "04_Digital_Transformation_Booklet, Week 10, Ferrari (2026): procedural versus engaged digital competence",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Critical digital competence",
+    "stem": "Which observation best demonstrates digital competence beyond memorised software procedures?",
+    "choices": [
+      "A learner judges source credibility and limitations before selecting a suitable digital method",
+      "A learner memorises where a menu item appears",
+      "A learner always selects the most recently released platform",
+      "A learner completes more clicks regardless of task quality"
+    ],
+    "correct": 0,
+    "explanation": "Digital competence includes critical information appraisal, purposeful choice, communication and responsible participation, not only interface mechanics.",
     "source": "04_Digital_Transformation_Booklet, Week 10, Ferrari (2026): procedural versus engaged digital competence",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 10, Ferrari (2026): procedural versus engaged digital competence",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 10,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Ferrari (2026): procedural versus engaged digital competence",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-265",
     "module": "DTR",
-    "week": 10,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 10, Ferrari (2026): procedural versus engaged digital competence",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-265",
-  "module": "DTR",
-  "week": 11,
-  "topic": "Educational digital sustainability",
-  "stem": "In Luca Ferrari's lecture, what did digital sustainability primarily mean for an education or training organisation?",
-  "choices": [
-    "Reducing cloud-computing emissions alone",
-    "Maintaining educational processes, functions and diversity through organisational change",
-    "Buying new devices each year",
-    "Assuming every digital lesson is environmentally beneficial"
-  ],
-  "correct": 1,
-  "explanation": "Ferrari discussed the ability of educational systems to maintain and adapt their functions and practices over time, not only environmental impacts.",
-  "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): educational digital sustainability",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "week": 11,
+    "topic": "Educational digital sustainability",
+    "stem": "In Luca Ferrari's lecture, what did digital sustainability primarily mean for an education or training organisation?",
+    "choices": [
+      "Reducing cloud-computing emissions alone",
+      "Maintaining educational processes, functions and diversity through organisational change",
+      "Buying new devices each year",
+      "Assuming every digital lesson is environmentally beneficial"
+    ],
+    "correct": 1,
+    "explanation": "Ferrari discussed the ability of educational systems to maintain and adapt their functions and practices over time, not only environmental impacts.",
     "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): educational digital sustainability",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): educational digital sustainability",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 11,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): educational digital sustainability",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-266",
     "module": "DTR",
     "week": 11,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): educational digital sustainability",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-266",
-  "module": "DTR",
-  "week": 11,
-  "topic": "Pedagogy before technology",
-  "stem": "A new teaching platform permits only one learner to interact at a time, although the activity requires simultaneous team work. What should guide the decision?",
-  "choices": [
-    "The platform vendor's marketing claims",
-    "The number of optional features included",
-    "Learning objectives and group interactions, followed by appropriate technology selection",
-    "A requirement to replace all existing tools with newer ones"
-  ],
-  "correct": 2,
-  "explanation": "The instructional design and desired participation should determine which technological affordances are appropriate.",
-  "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): pedagogy first and affordances",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Pedagogy before technology",
+    "stem": "A new teaching platform permits only one learner to interact at a time, although the activity requires simultaneous team work. What should guide the decision?",
+    "choices": [
+      "The platform vendor's marketing claims",
+      "The number of optional features included",
+      "Learning objectives and group interactions, followed by appropriate technology selection",
+      "A requirement to replace all existing tools with newer ones"
+    ],
+    "correct": 2,
+    "explanation": "The instructional design and desired participation should determine which technological affordances are appropriate.",
     "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): pedagogy first and affordances",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): pedagogy first and affordances",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 11,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): pedagogy first and affordances",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-267",
     "module": "DTR",
     "week": 11,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): pedagogy first and affordances",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-267",
-  "module": "DTR",
-  "week": 11,
-  "topic": "Norman's mapping principle",
-  "stem": "An interface arranges each control beside the function it affects, so a learner can readily predict the result of pressing it. Which design principle is most directly illustrated?",
-  "choices": [
-    "Social dialogue",
-    "Technostress reduction",
-    "Gender mainstreaming",
-    "Mapping"
-  ],
-  "correct": 3,
-  "explanation": "Mapping refers to the understandable correspondence between a control, an action and its effect.",
-  "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): Norman's design principles",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Norman's mapping principle",
+    "stem": "An interface arranges each control beside the function it affects, so a learner can readily predict the result of pressing it. Which design principle is most directly illustrated?",
+    "choices": [
+      "Social dialogue",
+      "Technostress reduction",
+      "Gender mainstreaming",
+      "Mapping"
+    ],
+    "correct": 3,
+    "explanation": "Mapping refers to the understandable correspondence between a control, an action and its effect.",
     "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): Norman's design principles",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): Norman's design principles",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 11,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): Norman's design principles",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-268",
     "module": "DTR",
     "week": 11,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): Norman's design principles",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-268",
-  "module": "DTR",
-  "week": 11,
-  "topic": "Formative feedback",
-  "stem": "A learner submits a weak evaluation of a digital teaching tool. Which response is the strongest example of formative feedback?",
-  "choices": [
-    "Identify an unsupported claim and specify the evidence needed to improve it",
-    "Say the learner is brilliant without reference to their work",
-    "Provide only a numeric mark without guidance",
-    "Replace the response without explaining the changes"
-  ],
-  "correct": 0,
-  "explanation": "Useful formative feedback targets work quality, explains the gap and gives actionable guidance for improving a particular response.",
-  "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): formative feedback",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Formative feedback",
+    "stem": "A learner submits a weak evaluation of a digital teaching tool. Which response is the strongest example of formative feedback?",
+    "choices": [
+      "Identify an unsupported claim and specify the evidence needed to improve it",
+      "Say the learner is brilliant without reference to their work",
+      "Provide only a numeric mark without guidance",
+      "Replace the response without explaining the changes"
+    ],
+    "correct": 0,
+    "explanation": "Useful formative feedback targets work quality, explains the gap and gives actionable guidance for improving a particular response.",
     "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): formative feedback",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): formative feedback",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 11,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): formative feedback",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-269",
     "module": "DTR",
     "week": 11,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): formative feedback",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-269",
-  "module": "DTR",
-  "week": 11,
-  "topic": "Open access versus open licensing",
-  "stem": "A free online course allows learners to watch videos but states no permission for modification or redistribution. What can be concluded?",
-  "choices": [
-    "Anyone may adapt and republish its videos",
-    "Free access alone does not grant reuse or adaptation rights",
-    "Every video automatically has a Creative Commons Attribution licence",
-    "All MOOCs permit unrestricted copying"
-  ],
-  "correct": 1,
-  "explanation": "Viewing material for free is different from holding the legal permission to reuse, adapt or redistribute it; the licence matters.",
-  "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): OER and Creative Commons",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Open access versus open licensing",
+    "stem": "A free online course allows learners to watch videos but states no permission for modification or redistribution. What can be concluded?",
+    "choices": [
+      "Anyone may adapt and republish its videos",
+      "Free access alone does not grant reuse or adaptation rights",
+      "Every video automatically has a Creative Commons Attribution licence",
+      "All MOOCs permit unrestricted copying"
+    ],
+    "correct": 1,
+    "explanation": "Viewing material for free is different from holding the legal permission to reuse, adapt or redistribute it; the licence matters.",
     "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): OER and Creative Commons",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): OER and Creative Commons",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 11,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): OER and Creative Commons",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-270",
     "module": "DTR",
     "week": 11,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): OER and Creative Commons",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-270",
-  "module": "DTR",
-  "week": 11,
-  "topic": "MOOC instructional-design limitations",
-  "stem": "An online course consists only of repeated videos followed by fact-recall quizzes. Which concern aligns with Ferrari's critique?",
-  "choices": [
-    "It necessarily offers too much student collaboration",
-    "It guarantees transfer to unfamiliar practical problems",
-    "The delivery format may constrain dialogue, active inquiry and richer participation",
-    "It cannot technically be delivered through a web browser"
-  ],
-  "correct": 2,
-  "explanation": "A video-quiz sequence can reproduce a transmissive approach and may not exploit platforms for active, collaborative or higher-order learning.",
-  "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): MOOC design limitations",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "MOOC instructional-design limitations",
+    "stem": "An online course consists only of repeated videos followed by fact-recall quizzes. Which concern aligns with Ferrari's critique?",
+    "choices": [
+      "It necessarily offers too much student collaboration",
+      "It guarantees transfer to unfamiliar practical problems",
+      "The delivery format may constrain dialogue, active inquiry and richer participation",
+      "It cannot technically be delivered through a web browser"
+    ],
+    "correct": 2,
+    "explanation": "A video-quiz sequence can reproduce a transmissive approach and may not exploit platforms for active, collaborative or higher-order learning.",
     "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): MOOC design limitations",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): MOOC design limitations",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 11,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): MOOC design limitations",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-271",
     "module": "DTR",
     "week": 11,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): MOOC design limitations",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-271",
-  "module": "DTR",
-  "week": 11,
-  "topic": "GenAI lesson-plan quality",
-  "stem": "An AI tool generates a convincing workshop agenda. What should an instructional designer do before accepting it?",
-  "choices": [
-    "Trust the agenda because it contains precise timings",
-    "Recruit participants before defining assessment",
-    "Use the model's confidence as evidence of learning outcomes",
-    "Check objective alignment, realistic duration, accessibility, sources and observable assessment"
-  ],
-  "correct": 3,
-  "explanation": "An AI-generated plan is a draft; human review should test its pedagogy, feasibility, factual grounding and measurable learning outcomes.",
-  "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): GenAI and instructional planning",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "GenAI lesson-plan quality",
+    "stem": "An AI tool generates a convincing workshop agenda. What should an instructional designer do before accepting it?",
+    "choices": [
+      "Trust the agenda because it contains precise timings",
+      "Recruit participants before defining assessment",
+      "Use the model's confidence as evidence of learning outcomes",
+      "Check objective alignment, realistic duration, accessibility, sources and observable assessment"
+    ],
+    "correct": 3,
+    "explanation": "An AI-generated plan is a draft; human review should test its pedagogy, feasibility, factual grounding and measurable learning outcomes.",
     "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): GenAI and instructional planning",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): GenAI and instructional planning",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 11,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): GenAI and instructional planning",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
+  {
+    "id": "d4b-272",
     "module": "DTR",
     "week": 11,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): GenAI and instructional planning",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-272",
-  "module": "DTR",
-  "week": 11,
-  "topic": "Assessing critical digital competence",
-  "stem": "Learners use a digital resource directory in a training exercise. Which assessment best shows they can critically evaluate a candidate tool?",
-  "choices": [
-    "Check its provider evidence, task fit and limitations, and justify an evidence-based use or no-use decision",
-    "Record the number of directory links clicked during the exercise",
-    "Repeat the directory summary without examining the provider's claims",
-    "Assume a listed tool is independently validated by the directory"
-  ],
-  "correct": 0,
-  "explanation": "Meaningful digital competence includes evaluating source claims, practical suitability and uncertainty, not merely navigation or unquestioned acceptance.",
-  "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): critical digital competence and instructional design",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
+    "topic": "Assessing critical digital competence",
+    "stem": "Learners use a digital resource directory in a training exercise. Which assessment best shows they can critically evaluate a candidate tool?",
+    "choices": [
+      "Check its provider evidence, task fit and limitations, and justify an evidence-based use or no-use decision",
+      "Record the number of directory links clicked during the exercise",
+      "Repeat the directory summary without examining the provider's claims",
+      "Assume a listed tool is independently validated by the directory"
+    ],
+    "correct": 0,
+    "explanation": "Meaningful digital competence includes evaluating source claims, practical suitability and uncertainty, not merely navigation or unquestioned acceptance.",
     "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): critical digital competence and instructional design",
-    "originalMaterialChecked": false,
-    "reviewed_at": "2026-11-27",
-    "review_type": "canonical-booklet-review",
-    "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): critical digital competence and instructional design",
+      "originalMaterialChecked": false,
+      "reviewed_at": "2026-11-27",
+      "review_type": "canonical-booklet-review",
+      "note": "Original course-aligned practice. No official Moodle key or independent external verification is claimed."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised Digital4Business module booklet",
+      "module": "DTR",
+      "week": 11,
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): critical digital competence and instructional design",
+      "reviewed_at": "2026-11-27",
+      "original_moodle_key_checked": false,
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised Digital4Business module booklet",
-    "module": "DTR",
-    "week": 11,
-    "booklet_locator": "04_Digital_Transformation_Booklet, Week 11, Ferrari (2026): critical digital competence and instructional design",
-    "reviewed_at": "2026-11-27",
-    "original_moodle_key_checked": false,
-    "original_lecture_slides_directly_checked": false
-  }
-},
-{
-  "id": "d4b-27301",
-  "module": "INN",
-  "week": 11,
-  "topic": "Idealised influence",
-  "stem": "Transformational leadership includes idealised influence. Which action best illustrates it?",
-  "choices": [
-    "The leader changes rewards every week",
-    "The leader prioritises group interests and models the conduct expected of others",
-    "The leader avoids making commitments",
-    "The leader bases decisions solely on tenure"
-  ],
-  "correct": 1,
-  "explanation": "Idealised influence involves acting as a credible role model, including placing group commitments above personal advantage.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
-  },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27301",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27302",
-  "module": "INN",
-  "week": 11,
-  "topic": "Inspirational motivation",
-  "stem": "A leader articulates a meaningful but demanding future and demonstrates commitment to reaching it. Which 'I' is this?",
-  "choices": [
-    "Intellectual stimulation",
-    "Individualised consideration",
-    "Inspirational motivation",
-    "Idealised influence"
-  ],
-  "correct": 2,
-  "explanation": "Inspirational motivation involves communicating an engaging, challenging purpose and modelling commitment to it.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Idealised influence",
+    "stem": "Transformational leadership includes idealised influence. Which action best illustrates it?",
+    "choices": [
+      "The leader changes rewards every week",
+      "The leader prioritises group interests and models the conduct expected of others",
+      "The leader avoids making commitments",
+      "The leader bases decisions solely on tenure"
+    ],
+    "correct": 1,
+    "explanation": "Idealised influence involves acting as a credible role model, including placing group commitments above personal advantage.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27302",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27303",
-  "module": "INN",
-  "week": 11,
-  "topic": "Intellectual stimulation",
-  "stem": "An employee is invited to question established methods and propose a better approach. Which transformational component is most direct?",
-  "choices": [
-    "Intellectual stimulation",
-    "Contingent reward",
-    "Passive avoidance",
-    "Individualised consideration"
-  ],
-  "correct": 0,
-  "explanation": "Intellectual stimulation encourages questioning prevailing assumptions and developing new ways of working.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Inspirational motivation",
+    "stem": "A leader articulates a meaningful but demanding future and demonstrates commitment to reaching it. Which 'I' is this?",
+    "choices": [
+      "Intellectual stimulation",
+      "Individualised consideration",
+      "Inspirational motivation",
+      "Idealised influence"
+    ],
+    "correct": 2,
+    "explanation": "Inspirational motivation involves communicating an engaging, challenging purpose and modelling commitment to it.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27303",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27304",
-  "module": "INN",
-  "week": 11,
-  "topic": "Individualised consideration",
-  "stem": "A manager adjusts developmental opportunities to each team member's interests and needs. Which component is illustrated?",
-  "choices": [
-    "Centralised decision-making",
-    "Corrective supervision",
-    "Shared punishment",
-    "Individualised consideration"
-  ],
-  "correct": 3,
-  "explanation": "Individualised consideration tailors attention and development to each follower's distinct needs and motivation.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Intellectual stimulation",
+    "stem": "An employee is invited to question established methods and propose a better approach. Which transformational component is most direct?",
+    "choices": [
+      "Intellectual stimulation",
+      "Contingent reward",
+      "Passive avoidance",
+      "Individualised consideration"
+    ],
+    "correct": 0,
+    "explanation": "Intellectual stimulation encourages questioning prevailing assumptions and developing new ways of working.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27304",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27305",
-  "module": "INN",
-  "week": 11,
-  "topic": "Specific goals",
-  "stem": "Why did the lecturer consider 'do your best' a weak performance goal?",
-  "choices": [
-    "It is overly demanding for experienced staff",
-    "It provides insufficient clarity about the expected result",
-    "It always involves inappropriate rewards",
-    "It encourages too many intermediate milestones"
-  ],
-  "correct": 1,
-  "explanation": "Effective goals are clearly defined and specific, so followers can judge what achievement requires.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Individualised consideration",
+    "stem": "A manager adjusts developmental opportunities to each team member's interests and needs. Which component is illustrated?",
+    "choices": [
+      "Centralised decision-making",
+      "Corrective supervision",
+      "Shared punishment",
+      "Individualised consideration"
+    ],
+    "correct": 3,
+    "explanation": "Individualised consideration tailors attention and development to each follower's distinct needs and motivation.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27305",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27306",
-  "module": "INN",
-  "week": 11,
-  "topic": "Goal difficulty",
-  "stem": "Which target would best meet the lecturer's criteria for motivating goals?",
-  "choices": [
-    "A target set far beyond the group's capabilities",
-    "A trivial objective with no learning value",
-    "A challenging yet attainable target connected to people's interests",
-    "A goal imposed without discussion or feedback"
-  ],
-  "correct": 2,
-  "explanation": "The lecture emphasises challenging but achievable goals that matter to the people pursuing them.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Specific goals",
+    "stem": "Why did the lecturer consider 'do your best' a weak performance goal?",
+    "choices": [
+      "It is overly demanding for experienced staff",
+      "It provides insufficient clarity about the expected result",
+      "It always involves inappropriate rewards",
+      "It encourages too many intermediate milestones"
+    ],
+    "correct": 1,
+    "explanation": "Effective goals are clearly defined and specific, so followers can judge what achievement requires.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27306",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27307",
-  "module": "INN",
-  "week": 11,
-  "topic": "Attainable role models",
-  "stem": "What makes a role model useful when encouraging someone to pursue a difficult goal?",
-  "choices": [
-    "Their abilities and circumstances seem sufficiently similar for their success to feel attainable",
-    "They are a globally famous but unreachable genius",
-    "Their results are unrelated to the trainee's task",
-    "They can punish poor performers"
-  ],
-  "correct": 0,
-  "explanation": "Observing a reasonably comparable person succeed can make success feel possible and strengthen perceived capability.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Goal difficulty",
+    "stem": "Which target would best meet the lecturer's criteria for motivating goals?",
+    "choices": [
+      "A target set far beyond the group's capabilities",
+      "A trivial objective with no learning value",
+      "A challenging yet attainable target connected to people's interests",
+      "A goal imposed without discussion or feedback"
+    ],
+    "correct": 2,
+    "explanation": "The lecture emphasises challenging but achievable goals that matter to the people pursuing them.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27307",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27308",
-  "module": "INN",
-  "week": 11,
-  "topic": "Self-efficacy loop",
-  "stem": "How does the lecturer's goals-and-feedback cycle become self-reinforcing?",
-  "choices": [
-    "Improved results eliminate the need for later feedback",
-    "Goals should stay unchanged as competence grows",
-    "Feedback must focus on personality to increase confidence",
-    "Better performance increases perceived competence, prompting further learning and more challenging goals"
-  ],
-  "correct": 3,
-  "explanation": "The lecture connects goals and feedback to performance, self-efficacy, new learning and progressively more ambitious goals.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Attainable role models",
+    "stem": "What makes a role model useful when encouraging someone to pursue a difficult goal?",
+    "choices": [
+      "Their abilities and circumstances seem sufficiently similar for their success to feel attainable",
+      "They are a globally famous but unreachable genius",
+      "Their results are unrelated to the trainee's task",
+      "They can punish poor performers"
+    ],
+    "correct": 0,
+    "explanation": "Observing a reasonably comparable person succeed can make success feel possible and strengthen perceived capability.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27308",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27309",
-  "module": "INN",
-  "week": 11,
-  "topic": "Milestones and commitment",
-  "stem": "A leader divides a demanding task into intermediate milestones and discusses the plan with the team. What is the main benefit?",
-  "choices": [
-    "It removes all uncertainty about the future",
-    "It makes progress visible and strengthens commitment",
-    "It guarantees that deadlines will never slip",
-    "It replaces the need to specify objectives"
-  ],
-  "correct": 1,
-  "explanation": "Milestones help workers recognise progress, while discussing goals can improve understanding and commitment.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Self-efficacy loop",
+    "stem": "How does the lecturer's goals-and-feedback cycle become self-reinforcing?",
+    "choices": [
+      "Improved results eliminate the need for later feedback",
+      "Goals should stay unchanged as competence grows",
+      "Feedback must focus on personality to increase confidence",
+      "Better performance increases perceived competence, prompting further learning and more challenging goals"
+    ],
+    "correct": 3,
+    "explanation": "The lecture connects goals and feedback to performance, self-efficacy, new learning and progressively more ambitious goals.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27309",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27310",
-  "module": "INN",
-  "week": 11,
-  "topic": "Evidence-based feedback",
-  "stem": "Which statement best captures pragmatic and goal-oriented feedback?",
-  "choices": [
-    "Evaluate the person's character to establish authority",
-    "Base comments on unverified impressions",
-    "Describe observable work, results and specific improvements rather than judging identity",
-    "Withhold observations until the annual review"
-  ],
-  "correct": 2,
-  "explanation": "The lecturer recommends feedback grounded in observable behaviour and evidence, focused on improvement of results.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Milestones and commitment",
+    "stem": "A leader divides a demanding task into intermediate milestones and discusses the plan with the team. What is the main benefit?",
+    "choices": [
+      "It removes all uncertainty about the future",
+      "It makes progress visible and strengthens commitment",
+      "It guarantees that deadlines will never slip",
+      "It replaces the need to specify objectives"
+    ],
+    "correct": 1,
+    "explanation": "Milestones help workers recognise progress, while discussing goals can improve understanding and commitment.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27310",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27311",
-  "module": "INN",
-  "week": 11,
-  "topic": "Constructive feedback",
-  "stem": "A supervisor needs to discuss an employee's mistake. Which approach best matches the lecture?",
-  "choices": [
-    "Address the verified behaviour promptly and privately, with a focus on improvement",
-    "Repeat rumours publicly so the team learns a lesson",
-    "Wait several months so emotions cool down",
-    "Ask the employee to confess before hearing their account"
-  ],
-  "correct": 0,
-  "explanation": "Timely, private, fact-based, supportive feedback is preferred to delayed blame or public embarrassment.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Evidence-based feedback",
+    "stem": "Which statement best captures pragmatic and goal-oriented feedback?",
+    "choices": [
+      "Evaluate the person's character to establish authority",
+      "Base comments on unverified impressions",
+      "Describe observable work, results and specific improvements rather than judging identity",
+      "Withhold observations until the annual review"
+    ],
+    "correct": 2,
+    "explanation": "The lecturer recommends feedback grounded in observable behaviour and evidence, focused on improvement of results.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27311",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27312",
-  "module": "INN",
-  "week": 11,
-  "topic": "Feedback sandwich",
-  "stem": "What is the order of the lecturer's three-step feedback 'sandwich'?",
-  "choices": [
-    "Correction, sanction, dismissal",
-    "Trust, sanction, public appraisal",
-    "Only praise, then end the meeting",
-    "Recognise what worked, discuss improvements with concrete suggestions, express confidence in progress"
-  ],
-  "correct": 3,
-  "explanation": "The taught three-part sequence starts with strengths, addresses improvement and ends with expressed confidence in the recipient's ability to improve.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Constructive feedback",
+    "stem": "A supervisor needs to discuss an employee's mistake. Which approach best matches the lecture?",
+    "choices": [
+      "Address the verified behaviour promptly and privately, with a focus on improvement",
+      "Repeat rumours publicly so the team learns a lesson",
+      "Wait several months so emotions cool down",
+      "Ask the employee to confess before hearing their account"
+    ],
+    "correct": 0,
+    "explanation": "Timely, private, fact-based, supportive feedback is preferred to delayed blame or public embarrassment.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27312",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27313",
-  "module": "INN",
-  "week": 11,
-  "topic": "Feedback meeting",
-  "stem": "Which sequence best fits the lecture's five-step feedback meeting?",
-  "choices": [
-    "Introduce a reward; grade the person; dismiss objections; set sanctions; close",
-    "State the purpose; describe the issue; explore causes; agree actions; summarise and follow up",
-    "Give criticism; request a confession; impose punishment; publish the result; end",
-    "Observe silently; delegate all decisions; collect anonymous scores; send a memo; close"
-  ],
-  "correct": 1,
-  "explanation": "The five steps are opening/purpose, problem and impact, listening about causes, agreement on actions, and closing with follow-up.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Feedback sandwich",
+    "stem": "What is the order of the lecturer's three-step feedback 'sandwich'?",
+    "choices": [
+      "Correction, sanction, dismissal",
+      "Trust, sanction, public appraisal",
+      "Only praise, then end the meeting",
+      "Recognise what worked, discuss improvements with concrete suggestions, express confidence in progress"
+    ],
+    "correct": 3,
+    "explanation": "The taught three-part sequence starts with strengths, addresses improvement and ends with expressed confidence in the recipient's ability to improve.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27313",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
-  }
-},
-{
-  "id": "d4b-27314",
-  "module": "INN",
-  "week": 11,
-  "topic": "Feedback frequency",
-  "stem": "Why might a less experienced employee require more frequent and detailed feedback?",
-  "choices": [
-    "They cannot be trusted to learn",
-    "They should receive fewer challenging assignments",
-    "It helps them adjust their performance and develop effective self-regulation",
-    "Feedback is needed only when they make major mistakes"
-  ],
-  "correct": 2,
-  "explanation": "Mazzetti notes that workers with less experience may need more detailed, regular feedback to support self-regulation and development.",
-  "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-11-29",
-    "review_type": "original practice authored from reviewed lecture transcript",
-    "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    "topic": "Feedback meeting",
+    "stem": "Which sequence best fits the lecture's five-step feedback meeting?",
+    "choices": [
+      "Introduce a reward; grade the person; dismiss objections; set sanctions; close",
+      "State the purpose; describe the issue; explore causes; agree actions; summarise and follow up",
+      "Give criticism; request a confession; impose punishment; publish the result; end",
+      "Observe silently; delegate all decisions; collect anonymous scores; send a memo; close"
+    ],
+    "correct": 1,
+    "explanation": "The five steps are opening/purpose, problem and impact, listening about causes, agreement on actions, and closing with follow-up.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
   },
-  "course_alignment": {
-    "status": "supported",
-    "source_type": "authorised lecture transcript",
+  {
+    "id": "d4b-27314",
     "module": "INN",
     "week": 11,
-    "booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
-    "reviewed_at": "2026-11-29",
-    "original_moodle_key_checked": false,
-    "original_lecture_transcript_checked": true
+    "topic": "Feedback frequency",
+    "stem": "Why might a less experienced employee require more frequent and detailed feedback?",
+    "choices": [
+      "They cannot be trusted to learn",
+      "They should receive fewer challenging assignments",
+      "It helps them adjust their performance and develop effective self-regulation",
+      "Feedback is needed only when they make major mistakes"
+    ],
+    "correct": 2,
+    "explanation": "Mazzetti notes that workers with less experience may need more detailed, regular feedback to support self-regulation and development.",
+    "source": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Digital4Business Innovation, Mazzetti (2026), Week 11 Lecture 2 transcript",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-11-29",
+      "review_type": "original practice authored from reviewed lecture transcript",
+      "note": "Not an official Moodle question; correct answer independently written from the course source, not an official Moodle key."
+    },
+    "course_alignment": {
+      "status": "supported",
+      "source_type": "authorised lecture transcript",
+      "module": "INN",
+      "week": 11,
+      "booklet_locator": "Innovation Week 11, Mazzetti (26 November 2026), Leadership as an organisational process: Lesson 2 [lecture transcript]; 03_Innovation_Booklet, Week 11",
+      "reviewed_at": "2026-11-29",
+      "original_moodle_key_checked": false,
+      "original_lecture_transcript_checked": true,
+      "detailed_booklet_locator": "03_Innovation_Booklet, Week 11, LECTURE: goals, self-efficacy and feedback",
+      "original_lecture_slides_directly_checked": false
+    }
+  },
+  {
+    "id": "inn-recap-20261203-01",
+    "module": "INN",
+    "week": 12,
+    "topic": "Invention vs innovation",
+    "stem": "An invention is patented but never adopted. What is missing?",
+    "choices": [
+      "Implementation and realised value",
+      "Originality necessarily",
+      "A larger patent portfolio",
+      "Scientific discovery necessarily"
+    ],
+    "correct": 0,
+    "explanation": "The course formula stresses value through use or commercialisation.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-02",
+    "module": "INN",
+    "week": 12,
+    "topic": "Innovation typologies",
+    "stem": "A simpler, cheaper offer starts in an overlooked segment and later displaces established providers. Which type fits?",
+    "choices": [
+      "Incremental innovation",
+      "Routine process improvement",
+      "Radical innovation by definition",
+      "Disruptive innovation"
+    ],
+    "correct": 3,
+    "explanation": "Disruption concerns a market trajectory, not simply technological novelty.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-03",
+    "module": "INN",
+    "week": 12,
+    "topic": "STI vs DUI",
+    "stem": "An organisation combines laboratory R&D with learning from users and practical experience. Which modes?",
+    "choices": [
+      "Only STI",
+      "Only DUI",
+      "STI and DUI",
+      "Neither STI nor DUI"
+    ],
+    "correct": 2,
+    "explanation": "STI is codified science-based learning; DUI is experiential and interactive.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-04",
+    "module": "INN",
+    "week": 12,
+    "topic": "Prediction vs anticipation",
+    "stem": "A city explores several plausible climate futures rather than selecting one forecast. What is it doing?",
+    "choices": [
+      "Prediction of one outcome",
+      "Anticipation",
+      "Extrapolation only",
+      "Retrospective evaluation"
+    ],
+    "correct": 1,
+    "explanation": "Anticipation prepares for alternative futures.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-05",
+    "module": "INN",
+    "week": 12,
+    "topic": "VUCA vs BANI",
+    "stem": "Which expansion belongs to BANI?",
+    "choices": [
+      "Volatile, uncertain, complex, ambiguous",
+      "Brittle, anxious, nonlinear, incomprehensible",
+      "Balanced, adaptive, networked, intelligent",
+      "Brittle, ambiguous, normal, integrated"
+    ],
+    "correct": 1,
+    "explanation": "VUCA describes volatility, uncertainty, complexity and ambiguity; BANI adds the stated dimensions.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-06",
+    "module": "INN",
+    "week": 12,
+    "topic": "Complicated vs complex",
+    "stem": "Why is a multi-stakeholder AI rollout complex rather than merely complicated?",
+    "choices": [
+      "Actors adapt and interact, creating uncertain effects",
+      "It contains many steps but fixed predictable rules",
+      "It has a single measurable objective",
+      "It requires no feedback"
+    ],
+    "correct": 0,
+    "explanation": "Interdependencies and changing behaviour make outcomes uncertain.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-07",
+    "module": "INN",
+    "week": 12,
+    "topic": "Weak signals vs megatrends",
+    "stem": "Which contrast is correct?",
+    "choices": [
+      "Weak signals are long-term forces; megatrends are isolated anomalies",
+      "Both are necessarily predictions",
+      "Megatrends are always short-lived",
+      "Weak signals are early indications; megatrends are long-term structural forces"
+    ],
+    "correct": 3,
+    "explanation": "Horizon scanning identifies early signals alongside established patterns.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-08",
+    "module": "INN",
+    "week": 12,
+    "topic": "Divergent vs convergent",
+    "stem": "A team first generates 50 options and then selects three. Which sequence?",
+    "choices": [
+      "Convergence then divergence",
+      "Only vertical thinking",
+      "Divergence then convergence",
+      "Implementation then discovery"
+    ],
+    "correct": 2,
+    "explanation": "Divergence expands the solution space; convergence narrows it.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-09",
+    "module": "INN",
+    "week": 12,
+    "topic": "Lateral vs vertical",
+    "stem": "Which approach deliberately challenges an assumption to find an unconventional solution?",
+    "choices": [
+      "Vertical thinking",
+      "Routine execution",
+      "Lateral thinking",
+      "Linear extrapolation"
+    ],
+    "correct": 2,
+    "explanation": "Lateral thinking breaks established patterns; vertical thinking proceeds logically.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-10",
+    "module": "INN",
+    "week": 12,
+    "topic": "Acquisition vs application",
+    "stem": "A team first builds a mental model of a system, then intervenes and evaluates outcomes. Which sequence?",
+    "choices": [
+      "Application then acquisition",
+      "Knowledge acquisition then application",
+      "Only acquisition",
+      "Only application"
+    ],
+    "correct": 1,
+    "explanation": "The two phases continually inform each other.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-11",
+    "module": "INN",
+    "week": 12,
+    "topic": "Persuasive vs credible",
+    "stem": "A compelling corporate sustainability story has no independent evidence. What can be concluded?",
+    "choices": [
+      "It may persuade without being credible",
+      "Persuasion proves credibility",
+      "It is independently verified",
+      "Its promises are necessarily true"
+    ],
+    "correct": 0,
+    "explanation": "Credibility depends on evidence, not narrative effectiveness alone.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-12",
+    "module": "INN",
+    "week": 12,
+    "topic": "Transactional vs transformational",
+    "stem": "A leader develops followers through shared vision, intellectual stimulation and individual support. Which style?",
+    "choices": [
+      "Transactional",
+      "Autocratic",
+      "Laissez-faire",
+      "Transformational"
+    ],
+    "correct": 3,
+    "explanation": "Transformational leadership develops followers beyond negotiated rewards.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "p. 16, most tested distinctions",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-13",
+    "module": "INN",
+    "week": 12,
+    "topic": "Tarde and Rogers",
+    "stem": "Which author is associated with social imitation as a mechanism of innovation diffusion?",
+    "choices": [
+      "Kenneth Arrow",
+      "Keith Pavitt",
+      "Joseph Schumpeter",
+      "Gabriel Tarde"
+    ],
+    "correct": 3,
+    "explanation": "Tarde emphasises observing and imitating earlier adopters; Rogers formalises diffusion categories.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-14",
+    "module": "INN",
+    "week": 12,
+    "topic": "Entrepreneurial state",
+    "stem": "Which author emphasises public investment as a primary risk-taking driver of radical technologies?",
+    "choices": [
+      "Gabriel Tarde",
+      "Everett Rogers",
+      "Mariana Mazzucato",
+      "Edward de Bono"
+    ],
+    "correct": 2,
+    "explanation": "Mazzucato challenges the view that the state merely corrects market failures.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-15",
+    "module": "INN",
+    "week": 12,
+    "topic": "Pavitt taxonomy",
+    "stem": "Which set reproduces Pavitt’s four sector categories?",
+    "choices": [
+      "Innovators, adopters, majorities, laggards",
+      "Supplier-dominated, scale-intensive, specialised suppliers, science-based",
+      "Task, relation, change, boundary",
+      "Incremental, radical, disruptive, passive"
+    ],
+    "correct": 1,
+    "explanation": "Pavitt distinguishes sectoral sources and patterns of innovation.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-16",
+    "module": "INN",
+    "week": 12,
+    "topic": "Three lenses",
+    "stem": "Which three lenses does the recap attribute to Sundbo and Kochetkov?",
+    "choices": [
+      "Entrepreneurial, technological-economic, strategic",
+      "Cognitive, affective, social",
+      "Task, relation, boundary",
+      "Projected, plausible, preferable"
+    ],
+    "correct": 0,
+    "explanation": "The recap groups entrepreneurship, innovation systems and strategic innovation into three lenses.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-17",
+    "module": "INN",
+    "week": 12,
+    "topic": "Voros futures cone",
+    "stem": "Which category expresses a value judgement rather than likelihood?",
+    "choices": [
+      "Preferable",
+      "Probable",
+      "Projected",
+      "Plausible"
+    ],
+    "correct": 0,
+    "explanation": "Preferable asks which future is desirable and for whom.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-18",
+    "module": "INN",
+    "week": 12,
+    "topic": "Foresight moods",
+    "stem": "Which mood uses humour to make apparently impossible futures thinkable?",
+    "choices": [
+      "Optimism only",
+      "Pessimism only",
+      "Linear prediction",
+      "Irony and satire"
+    ],
+    "correct": 3,
+    "explanation": "The recap identifies optimism, pessimism and irony/satire as three moods.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-19",
+    "module": "INN",
+    "week": 12,
+    "topic": "EIC funding",
+    "stem": "Which trio represents European Innovation Council funding instruments?",
+    "choices": [
+      "Discover, Define, Develop",
+      "Frame, Scan, Imagine",
+      "Pathfinder, Transition, Accelerator",
+      "H1, H2, H3"
+    ],
+    "correct": 2,
+    "explanation": "These instruments cover different stages from research toward market.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-20",
+    "module": "INN",
+    "week": 12,
+    "topic": "Nilsson creative design",
+    "stem": "Which sequence moves from lower to higher novelty in the recap’s creative design taxonomy?",
+    "choices": [
+      "Original creation, imitation, transformation, variation, combination",
+      "Imitation, variation, combination, transformation, original creation",
+      "Fluency, flexibility, originality, elaboration",
+      "Discover, define, develop, deliver"
+    ],
+    "correct": 1,
+    "explanation": "Nilsson’s taxonomy distinguishes five levels of creative novelty.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-21",
+    "module": "INN",
+    "week": 12,
+    "topic": "Evidence ladder",
+    "stem": "Which order goes from weakest to strongest credibility evidence?",
+    "choices": [
+      "Independent verification, statements, costly actions, structure",
+      "Statements, structure, costly actions, independent verification",
+      "Structure, independent verification, statements, costly actions",
+      "Statements, independent verification, structure, costly actions"
+    ],
+    "correct": 1,
+    "explanation": "Independent verification is harder to fabricate than a pledge.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-22",
+    "module": "INN",
+    "week": 12,
+    "topic": "Dörner logic of failure",
+    "stem": "A manager takes a decision and never checks whether it works. Which failure is this?",
+    "choices": [
+      "Ballistic decision-making",
+      "Knowledge acquisition",
+      "Metacognitive monitoring",
+      "Reversible experimentation"
+    ],
+    "correct": 0,
+    "explanation": "Ballistic decisions neglect feedback and follow-up.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-23",
+    "module": "INN",
+    "week": 12,
+    "topic": "Sustainable skills",
+    "stem": "Which practice protects long-term capability while adopting AI?",
+    "choices": [
+      "Automate every task and measure output alone",
+      "Remove human judgement",
+      "Assume speed proves expertise",
+      "Use hints and preserve meaningful opportunities for practice and review"
+    ],
+    "correct": 3,
+    "explanation": "The recap distinguishes performance from capability and stresses learning-oriented design.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-24",
+    "module": "INN",
+    "week": 12,
+    "topic": "Good enough leader",
+    "stem": "The recap links the good-enough-leader analogy to which author?",
+    "choices": [
+      "Everett Rogers",
+      "Joseph Schumpeter",
+      "Bruno Bettelheim",
+      "Edward de Bono"
+    ],
+    "correct": 2,
+    "explanation": "The analogy stresses consistency, responsibility and realistic expectations rather than perfection.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-25",
+    "module": "INN",
+    "week": 12,
+    "topic": "Cross-topic recombination",
+    "stem": "Which pair illustrates the same cross-topic principle of recombination?",
+    "choices": [
+      "VUCA and transactional rewards",
+      "Evidence ladder and BANI",
+      "Schumpeter’s new combinations and the adjacent possible",
+      "Laissez-faire and horizon scanning"
+    ],
+    "correct": 2,
+    "explanation": "Both view innovation as building new possibilities from existing elements.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-26",
+    "module": "INN",
+    "week": 12,
+    "topic": "Cross-topic human judgement",
+    "stem": "Which sequence links human judgement across Topics 3–5?",
+    "choices": [
+      "Pavitt taxonomy, VUCA, autocratic leadership",
+      "Centaur model, metacognition, sustainable skills",
+      "Creative destruction, futures cone, nudge",
+      "EIC funding, storytelling, feedback sandwich"
+    ],
+    "correct": 1,
+    "explanation": "The recap explicitly connects complementary human–AI work, oversight and sustaining expertise.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-27",
+    "module": "INN",
+    "week": 12,
+    "topic": "Cross-topic reframing",
+    "stem": "Which pair links question reframing and the problem-space stage of design?",
+    "choices": [
+      "Futures thinking and Double Diamond",
+      "Creative destruction and discounting",
+      "Transactional leadership and diffusion",
+      "Evidence ladder and Pavitt taxonomy"
+    ],
+    "correct": 0,
+    "explanation": "Both stress defining the right problem before developing solutions.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
+  },
+  {
+    "id": "inn-recap-20261203-28",
+    "module": "INN",
+    "week": 12,
+    "topic": "Cross-topic complexity",
+    "stem": "Which combination shows complexity across Topics 2, 4 and 6?",
+    "choices": [
+      "Patents, tokens, feedback sandwich",
+      "Commercialisation, nudging, diffusion",
+      "Pavitt, Nilsson, Arrow",
+      "Complex systems, complex problem solving, situational leadership"
+    ],
+    "correct": 3,
+    "explanation": "The same uncertainty and interdependence require adaptive problem solving and contextual leadership.",
+    "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
+    "origin": "booklet-derived",
+    "verification": "pending",
+    "evidence": {
+      "source": "Innovation recap (3 December 2026)",
+      "originalMaterialChecked": true,
+      "reviewed_at": "2026-12-03",
+      "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
+      "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
+    }
   }
-},
-{
-  "id": "inn-recap-20261203-01",
-  "module": "INN",
-  "week": 12,
-  "topic": "Invention vs innovation",
-  "stem": "An invention is patented but never adopted. What is missing?",
-  "choices": [
-    "Implementation and realised value",
-    "Originality necessarily",
-    "A larger patent portfolio",
-    "Scientific discovery necessarily"
-  ],
-  "correct": 0,
-  "explanation": "The course formula stresses value through use or commercialisation.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-02",
-  "module": "INN",
-  "week": 12,
-  "topic": "Innovation typologies",
-  "stem": "A simpler, cheaper offer starts in an overlooked segment and later displaces established providers. Which type fits?",
-  "choices": [
-    "Incremental innovation",
-    "Routine process improvement",
-    "Radical innovation by definition",
-    "Disruptive innovation"
-  ],
-  "correct": 3,
-  "explanation": "Disruption concerns a market trajectory, not simply technological novelty.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-03",
-  "module": "INN",
-  "week": 12,
-  "topic": "STI vs DUI",
-  "stem": "An organisation combines laboratory R&D with learning from users and practical experience. Which modes?",
-  "choices": [
-    "Only STI",
-    "Only DUI",
-    "STI and DUI",
-    "Neither STI nor DUI"
-  ],
-  "correct": 2,
-  "explanation": "STI is codified science-based learning; DUI is experiential and interactive.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-04",
-  "module": "INN",
-  "week": 12,
-  "topic": "Prediction vs anticipation",
-  "stem": "A city explores several plausible climate futures rather than selecting one forecast. What is it doing?",
-  "choices": [
-    "Prediction of one outcome",
-    "Anticipation",
-    "Extrapolation only",
-    "Retrospective evaluation"
-  ],
-  "correct": 1,
-  "explanation": "Anticipation prepares for alternative futures.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-05",
-  "module": "INN",
-  "week": 12,
-  "topic": "VUCA vs BANI",
-  "stem": "Which expansion belongs to BANI?",
-  "choices": [
-    "Volatile, uncertain, complex, ambiguous",
-    "Brittle, anxious, nonlinear, incomprehensible",
-    "Balanced, adaptive, networked, intelligent",
-    "Brittle, ambiguous, normal, integrated"
-  ],
-  "correct": 1,
-  "explanation": "VUCA describes volatility, uncertainty, complexity and ambiguity; BANI adds the stated dimensions.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-06",
-  "module": "INN",
-  "week": 12,
-  "topic": "Complicated vs complex",
-  "stem": "Why is a multi-stakeholder AI rollout complex rather than merely complicated?",
-  "choices": [
-    "Actors adapt and interact, creating uncertain effects",
-    "It contains many steps but fixed predictable rules",
-    "It has a single measurable objective",
-    "It requires no feedback"
-  ],
-  "correct": 0,
-  "explanation": "Interdependencies and changing behaviour make outcomes uncertain.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-07",
-  "module": "INN",
-  "week": 12,
-  "topic": "Weak signals vs megatrends",
-  "stem": "Which contrast is correct?",
-  "choices": [
-    "Weak signals are long-term forces; megatrends are isolated anomalies",
-    "Both are necessarily predictions",
-    "Megatrends are always short-lived",
-    "Weak signals are early indications; megatrends are long-term structural forces"
-  ],
-  "correct": 3,
-  "explanation": "Horizon scanning identifies early signals alongside established patterns.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-08",
-  "module": "INN",
-  "week": 12,
-  "topic": "Divergent vs convergent",
-  "stem": "A team first generates 50 options and then selects three. Which sequence?",
-  "choices": [
-    "Convergence then divergence",
-    "Only vertical thinking",
-    "Divergence then convergence",
-    "Implementation then discovery"
-  ],
-  "correct": 2,
-  "explanation": "Divergence expands the solution space; convergence narrows it.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-09",
-  "module": "INN",
-  "week": 12,
-  "topic": "Lateral vs vertical",
-  "stem": "Which approach deliberately challenges an assumption to find an unconventional solution?",
-  "choices": [
-    "Vertical thinking",
-    "Routine execution",
-    "Lateral thinking",
-    "Linear extrapolation"
-  ],
-  "correct": 2,
-  "explanation": "Lateral thinking breaks established patterns; vertical thinking proceeds logically.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-10",
-  "module": "INN",
-  "week": 12,
-  "topic": "Acquisition vs application",
-  "stem": "A team first builds a mental model of a system, then intervenes and evaluates outcomes. Which sequence?",
-  "choices": [
-    "Application then acquisition",
-    "Knowledge acquisition then application",
-    "Only acquisition",
-    "Only application"
-  ],
-  "correct": 1,
-  "explanation": "The two phases continually inform each other.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-11",
-  "module": "INN",
-  "week": 12,
-  "topic": "Persuasive vs credible",
-  "stem": "A compelling corporate sustainability story has no independent evidence. What can be concluded?",
-  "choices": [
-    "It may persuade without being credible",
-    "Persuasion proves credibility",
-    "It is independently verified",
-    "Its promises are necessarily true"
-  ],
-  "correct": 0,
-  "explanation": "Credibility depends on evidence, not narrative effectiveness alone.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-12",
-  "module": "INN",
-  "week": 12,
-  "topic": "Transactional vs transformational",
-  "stem": "A leader develops followers through shared vision, intellectual stimulation and individual support. Which style?",
-  "choices": [
-    "Transactional",
-    "Autocratic",
-    "Laissez-faire",
-    "Transformational"
-  ],
-  "correct": 3,
-  "explanation": "Transformational leadership develops followers beyond negotiated rewards.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "p. 16, most tested distinctions",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-13",
-  "module": "INN",
-  "week": 12,
-  "topic": "Tarde and Rogers",
-  "stem": "Which author is associated with social imitation as a mechanism of innovation diffusion?",
-  "choices": [
-    "Kenneth Arrow",
-    "Keith Pavitt",
-    "Joseph Schumpeter",
-    "Gabriel Tarde"
-  ],
-  "correct": 3,
-  "explanation": "Tarde emphasises observing and imitating earlier adopters; Rogers formalises diffusion categories.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-14",
-  "module": "INN",
-  "week": 12,
-  "topic": "Entrepreneurial state",
-  "stem": "Which author emphasises public investment as a primary risk-taking driver of radical technologies?",
-  "choices": [
-    "Gabriel Tarde",
-    "Everett Rogers",
-    "Mariana Mazzucato",
-    "Edward de Bono"
-  ],
-  "correct": 2,
-  "explanation": "Mazzucato challenges the view that the state merely corrects market failures.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-15",
-  "module": "INN",
-  "week": 12,
-  "topic": "Pavitt taxonomy",
-  "stem": "Which set reproduces Pavitt’s four sector categories?",
-  "choices": [
-    "Innovators, adopters, majorities, laggards",
-    "Supplier-dominated, scale-intensive, specialised suppliers, science-based",
-    "Task, relation, change, boundary",
-    "Incremental, radical, disruptive, passive"
-  ],
-  "correct": 1,
-  "explanation": "Pavitt distinguishes sectoral sources and patterns of innovation.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-16",
-  "module": "INN",
-  "week": 12,
-  "topic": "Three lenses",
-  "stem": "Which three lenses does the recap attribute to Sundbo and Kochetkov?",
-  "choices": [
-    "Entrepreneurial, technological-economic, strategic",
-    "Cognitive, affective, social",
-    "Task, relation, boundary",
-    "Projected, plausible, preferable"
-  ],
-  "correct": 0,
-  "explanation": "The recap groups entrepreneurship, innovation systems and strategic innovation into three lenses.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-17",
-  "module": "INN",
-  "week": 12,
-  "topic": "Voros futures cone",
-  "stem": "Which category expresses a value judgement rather than likelihood?",
-  "choices": [
-    "Preferable",
-    "Probable",
-    "Projected",
-    "Plausible"
-  ],
-  "correct": 0,
-  "explanation": "Preferable asks which future is desirable and for whom.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-18",
-  "module": "INN",
-  "week": 12,
-  "topic": "Foresight moods",
-  "stem": "Which mood uses humour to make apparently impossible futures thinkable?",
-  "choices": [
-    "Optimism only",
-    "Pessimism only",
-    "Linear prediction",
-    "Irony and satire"
-  ],
-  "correct": 3,
-  "explanation": "The recap identifies optimism, pessimism and irony/satire as three moods.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-19",
-  "module": "INN",
-  "week": 12,
-  "topic": "EIC funding",
-  "stem": "Which trio represents European Innovation Council funding instruments?",
-  "choices": [
-    "Discover, Define, Develop",
-    "Frame, Scan, Imagine",
-    "Pathfinder, Transition, Accelerator",
-    "H1, H2, H3"
-  ],
-  "correct": 2,
-  "explanation": "These instruments cover different stages from research toward market.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-20",
-  "module": "INN",
-  "week": 12,
-  "topic": "Nilsson creative design",
-  "stem": "Which sequence moves from lower to higher novelty in the recap’s creative design taxonomy?",
-  "choices": [
-    "Original creation, imitation, transformation, variation, combination",
-    "Imitation, variation, combination, transformation, original creation",
-    "Fluency, flexibility, originality, elaboration",
-    "Discover, define, develop, deliver"
-  ],
-  "correct": 1,
-  "explanation": "Nilsson’s taxonomy distinguishes five levels of creative novelty.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-21",
-  "module": "INN",
-  "week": 12,
-  "topic": "Evidence ladder",
-  "stem": "Which order goes from weakest to strongest credibility evidence?",
-  "choices": [
-    "Independent verification, statements, costly actions, structure",
-    "Statements, structure, costly actions, independent verification",
-    "Structure, independent verification, statements, costly actions",
-    "Statements, independent verification, structure, costly actions"
-  ],
-  "correct": 1,
-  "explanation": "Independent verification is harder to fabricate than a pledge.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-22",
-  "module": "INN",
-  "week": 12,
-  "topic": "Dörner logic of failure",
-  "stem": "A manager takes a decision and never checks whether it works. Which failure is this?",
-  "choices": [
-    "Ballistic decision-making",
-    "Knowledge acquisition",
-    "Metacognitive monitoring",
-    "Reversible experimentation"
-  ],
-  "correct": 0,
-  "explanation": "Ballistic decisions neglect feedback and follow-up.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-23",
-  "module": "INN",
-  "week": 12,
-  "topic": "Sustainable skills",
-  "stem": "Which practice protects long-term capability while adopting AI?",
-  "choices": [
-    "Automate every task and measure output alone",
-    "Remove human judgement",
-    "Assume speed proves expertise",
-    "Use hints and preserve meaningful opportunities for practice and review"
-  ],
-  "correct": 3,
-  "explanation": "The recap distinguishes performance from capability and stresses learning-oriented design.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-24",
-  "module": "INN",
-  "week": 12,
-  "topic": "Good enough leader",
-  "stem": "The recap links the good-enough-leader analogy to which author?",
-  "choices": [
-    "Everett Rogers",
-    "Joseph Schumpeter",
-    "Bruno Bettelheim",
-    "Edward de Bono"
-  ],
-  "correct": 2,
-  "explanation": "The analogy stresses consistency, responsibility and realistic expectations rather than perfection.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-25",
-  "module": "INN",
-  "week": 12,
-  "topic": "Cross-topic recombination",
-  "stem": "Which pair illustrates the same cross-topic principle of recombination?",
-  "choices": [
-    "VUCA and transactional rewards",
-    "Evidence ladder and BANI",
-    "Schumpeter’s new combinations and the adjacent possible",
-    "Laissez-faire and horizon scanning"
-  ],
-  "correct": 2,
-  "explanation": "Both view innovation as building new possibilities from existing elements.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-26",
-  "module": "INN",
-  "week": 12,
-  "topic": "Cross-topic human judgement",
-  "stem": "Which sequence links human judgement across Topics 3–5?",
-  "choices": [
-    "Pavitt taxonomy, VUCA, autocratic leadership",
-    "Centaur model, metacognition, sustainable skills",
-    "Creative destruction, futures cone, nudge",
-    "EIC funding, storytelling, feedback sandwich"
-  ],
-  "correct": 1,
-  "explanation": "The recap explicitly connects complementary human–AI work, oversight and sustaining expertise.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-27",
-  "module": "INN",
-  "week": 12,
-  "topic": "Cross-topic reframing",
-  "stem": "Which pair links question reframing and the problem-space stage of design?",
-  "choices": [
-    "Futures thinking and Double Diamond",
-    "Creative destruction and discounting",
-    "Transactional leadership and diffusion",
-    "Evidence ladder and Pavitt taxonomy"
-  ],
-  "correct": 0,
-  "explanation": "Both stress defining the right problem before developing solutions.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-},
-{
-  "id": "inn-recap-20261203-28",
-  "module": "INN",
-  "week": 12,
-  "topic": "Cross-topic complexity",
-  "stem": "Which combination shows complexity across Topics 2, 4 and 6?",
-  "choices": [
-    "Patents, tokens, feedback sandwich",
-    "Commercialisation, nudging, diffusion",
-    "Pavitt, Nilsson, Arrow",
-    "Complex systems, complex problem solving, situational leadership"
-  ],
-  "correct": 3,
-  "explanation": "The same uncertainty and interdependence require adaptive problem solving and contextual leadership.",
-  "source": "Mascitti (2026, December 3), Innovation recap: Key concepts and theories for the final exam, pp. 4–16",
-  "origin": "booklet-derived",
-  "verification": "pending",
-  "evidence": {
-    "source": "Innovation recap (3 December 2026)",
-    "originalMaterialChecked": true,
-    "reviewed_at": "2026-12-03",
-    "locator": "pp. 4–16, six-topic checklist and cross-topic connections",
-    "note": "Original practice based on lecturer recap, not official Moodle or predicted exam questions."
-  }
-}
+]
 ]);
