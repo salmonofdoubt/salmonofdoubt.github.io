@@ -108,6 +108,7 @@ function syncModuleFocus(){
   all:{eyebrow:'DIGITAL4BUSINESS · ALL MODULES',title:'All four modules',desc:'Practise across all four Digital4Business modules, with similar questions reduced and no time limit unless you choose one.'}
  };
  const selected=$('module').value;
+ document.querySelectorAll('[data-revision-module]').forEach(panel=>{panel.hidden=selected!=='all'&&panel.dataset.revisionModule!==selected;});
  const focus=context[selected]||context.all;
  $('moduleFocusEyebrow').textContent=focus.eyebrow;
  $('examFocusTitle').textContent=focus.title;
