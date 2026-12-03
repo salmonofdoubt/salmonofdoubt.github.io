@@ -1,4 +1,4 @@
-const CACHE_NAME = 'salmon-d4b-evidence-quiz-inno-w12-flashcards-20261203-20';
+const CACHE_NAME = 'salmon-d4b-evidence-quiz-module-revision-20261203-21';
 const APP_SHELL = [
   './',
   './index.html',
