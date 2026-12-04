@@ -45,7 +45,8 @@ window.D4B_CURRICULUM=Object.freeze({
     "Sustainable Development, AI in Education, and Inclusive Design",
     "Sustainable Digital Work, Technostress and Digital Well-being",
     "Digital Competences: DigCompEdu, Critical Digital Literacy and Questioning",
-    "Digital Competences: Educational Sustainability, OER and GenAI Lesson Design"
+    "Digital Competences: Educational Sustainability, OER and GenAI Lesson Design",
+    "Digital Competence Lesson II: AI Pedagogical Planning, UNESCO Competencies and Formative Questioning"
   ]
 });
 window.D4B_QUESTIONS=Object.freeze([

@@ -1,5 +1,5 @@
 (()=>{'use strict';
-const builtInQuestions=[...(window.D4B_QUESTIONS||[]),...(window.D4B_MOODLE_QUESTIONS||[]),...(window.D4B_MOODLE_INNO_QUESTIONS||[]),...(window.D4B_MOODLE_INNO_W11_QUESTIONS||[]),...(window.D4B_MOODLE_DTR_T1_T4_QUESTIONS||[]),...(window.D4B_MOODLE_DTR_QUESTIONS||[]),...(window.D4B_MOCK_QUESTIONS||[])];
+const builtInQuestions=[...(window.D4B_QUESTIONS||[]),...(window.D4B_MOODLE_QUESTIONS||[]),...(window.D4B_MOODLE_INNO_QUESTIONS||[]),...(window.D4B_MOODLE_INNO_W11_QUESTIONS||[]),...(window.D4B_MOODLE_DTR_T1_T4_QUESTIONS||[]),...(window.D4B_MOODLE_DTR_QUESTIONS||[]),...(window.D4B_MOODLE_DTR_T6_QUESTIONS||[]),...(window.D4B_DTR_W12_QUESTIONS||[]),...(window.D4B_MOCK_QUESTIONS||[])];
 const conceptGroups=window.D4B_CONCEPT_GROUPS||{};
 const stemKey=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function uniqueByConcept(items){
@@ -99,7 +99,7 @@ function sourceMatches(q){
 }
 function sourcePriority(q){if(q.verification==='official-key-confirmed')return 0;if(isOfficial(q))return 1;if(isMock(q))return 4;return q.verification==='verified'?2:3}
 function evidenceStatus(q){return isMock(q)?'Supplied mock answer key; unofficial and not independently verified':q.verification==='verified'?'Independently checked':q.verification==='official-key-confirmed'?'Official Moodle key confirmed':isOfficial(q)?'Original Moodle key pending':'Independent verification pending'}
-const revisionResources=[{module:'INN',value:'revision-INN',label:'Lecturer flashcards & self-check (opens new page)',url:'./innovation-flashcards.html'}];
+const revisionResources=[{module:'INN',value:'revision-INN',label:'Lecturer flashcards & self-check (opens new page)',url:'./innovation-flashcards.html'},{module:'DTR',value:'revision-DTR',label:'DTR W1–12 cram & flashcards (opens new page)',url:'./dtr-revision.html'}];
 let previousQuizSource='moodle';
 function syncRevisionOptions(module){
  const select=$('source');
@@ -116,7 +116,7 @@ function syncModuleFocus(){
   GEN:{eyebrow:'GENERATIVE AI EXAM · 30 NOVEMBER 2026',title:'Generative AI · original Moodle questions by week',desc:'61 verified Moodle questions from Weeks 1, 2, 3 and 5, with the original wording, options and confirmed correct answers. Weeks 4 and 6 have no retrieved quiz entries in this archive. The exam covers Weeks 1–9.'},
   AIB:{eyebrow:'AI FOR BUSINESS · MODULE PRACTICE',title:'AI for Business',desc:'Practise machine learning, neural networks, automated planning and responsible AI using this module’s question bank. All eligible questions are available, untimed by default.'},
   INN:{eyebrow:'INNOVATION EXAM · 17 DECEMBER 2026 · 40 QUESTIONS IN 30 MINUTES',title:'Innovation · lecturer exam hints and original Moodle quizzes',desc:'LECTURER HINTS (3 December recap, p. 16): invention vs innovation; incremental vs radical vs disruptive; STI vs DUI; predict vs anticipate; VUCA vs BANI; complicated vs complex; weak signal vs megatrend; divergent vs convergent; lateral vs vertical; acquisition vs application; persuasive vs credible; transactional vs transformational. Cross-topic: complexity, reframing, recombination and human judgement over AI. All six topics AND mandatory readings/videos are examinable. Questions test definitions, authors/models and scenario application. 40 MCQs / 30 minutes (45 seconds each); closed book, Teams proctored; quizzes 40%, exam 60%, both mandatory. Check Moodle for your sitting time. Select Week 12 and Additional practice for recap-based revision; 110 original Moodle questions remain available in W1–11. Source: Marika Mascitti, Innovation recap (3 Dec 2026), p. 16. Transcript hints not yet incorporated.'},
-  DTR:{eyebrow:'DIGITAL TRANSFORMATION EXAM · 19 DECEMBER 2026 · 09:00–11:00 DUBLIN',title:'Digital Transformation · all five original Moodle quizzes',desc:'All 25 verified original Moodle questions are included: Topic 1 under W1, Topic 2 under W3, Topic 3 under W5, Topic 4 under W7 and Topic 5 under W9. Each has five questions. Moodle accepted both B and D for Topic 3 Q4, although standard BAT means Baidu, Alibaba and Tencent (B). Digital Competences (W10–11) has no official Moodle quiz listed; 32 new original, booklet-derived practice questions cover W8–11.'},
+  DTR:{eyebrow:'DIGITAL TRANSFORMATION EXAM · 19 DECEMBER 2026 · 09:00–11:00 DUBLIN',title:'Digital Transformation · six original Moodle topic quizzes',desc:'31 verified original Moodle questions are available: Topics 1–5 under W1, W3, W5, W7 and W9 (five each), plus Topic 6 under local W12 (six items, five distinct stems), covering the combined Moodle W10–11 Digital Competences teaching block. The Week 12 course lecture, 14 original practice questions, and a separate dark-mode flashcard recap are also available. Moodle accepted both B and D for Topic 3 Q4; conventional BAT expands to Baidu, Alibaba and Tencent.'},
   all:{eyebrow:'DIGITAL4BUSINESS · ALL MODULES',title:'All four modules',desc:'Practise across all four Digital4Business modules, with similar questions reduced and no time limit unless you choose one.'}
  };
  const selected=$('module').value;
@@ -139,7 +139,7 @@ function syncModuleFocus(){
  if($('mockWritten'))$('mockWritten').hidden=!(genaiOnly&&$('source').value==='mock-C');
 }
 const innoTopicByWeek={1:'Topic 1 · Quiz 1',2:'Topic 1 · Quiz 2',3:'Topic 2 · Quiz 1',4:'Topic 2 · Quiz 2',5:'Topic 3 · Quiz 1',6:'Topic 3 · Quiz 2',7:'Topic 4 · Quiz 1',8:'Topic 4 · Quiz 2',9:'Topic 5 · Quiz 1',10:'Topic 6 · Quiz 1',11:'Topic 6 · Quiz 2',12:'Final recap · Lecturer hints'};
-const dtrTopicByWeek={1:'Topic 1 · Quiz Topic 1',2:'Topic 2 · W2–3',3:'Topic 2 · Quiz Topic 2',4:'Topic 3 · W4–5',5:'Topic 3 · Quiz Topic 3',6:'Topic 4 · W6–7',7:'Topic 4 · Quiz Topic 4',8:'Topic 5 · W8–9',9:'Topic 5 · QUIZ TOPIC 5',10:'Digital Competences · W10–11',11:'Digital Competences · W10–11'};
+const dtrTopicByWeek={1:'Topic 1 · Quiz Topic 1',2:'Topic 2 · W2–3',3:'Topic 2 · Quiz Topic 2',4:'Topic 3 · W4–5',5:'Topic 3 · Quiz Topic 3',6:'Topic 4 · W6–7',7:'Topic 4 · Quiz Topic 4',8:'Topic 5 · W8–9',9:'Topic 5 · QUIZ TOPIC 5',10:'Digital Competences · W10–11',11:'Digital Competences · W10–11',12:'Topic 6 · graded quiz / 28 Nov session'};
 function weeks(){
  syncModuleFocus();
  const m=$('module').value,chosen=$('week').value;
@@ -169,7 +169,7 @@ function updateAvailability(){
  let status=n+' question'+(n===1?'':'s')+' available'+(isCram?' after reducing repeated concepts':'')+' · '+($('timing').value==='recommended'?'timed':'untimed');
  if(isMoodle&&!n){
   const w=Number($('week').value),isDtr=$('module').value==='DTR';
-  status=$('mode').value==='mistakes'?'No Moodle questions currently due for review in this selection.':isDtr&&[2,4,6,8].includes(w)?'This is the first week of a two-week DTR topic. Its full Moodle quiz is mapped to the following teaching week.':isDtr&&[10,11].includes(w)?'No official Moodle quiz is listed for Digital Competences (Weeks 10–11) in the supplied course outline.':'No verified Moodle questions available for this selection. Try another week or Additional practice.';
+  status=$('mode').value==='mistakes'?'No Moodle questions currently due for review in this selection.':isDtr&&[2,4,6,8].includes(w)?'This is the first week of a two-week DTR topic. Its full Moodle quiz is mapped to the following teaching week.':isDtr&&[10,11].includes(w)?'The Digital Competences Topic 6 quiz is mapped to local Week 12 (the 28 November second lecture). Select W12 to practise its six verified questions.':'No verified Moodle questions available for this selection. Try another week or Additional practice.';
  }
  if(n>0&&requested>n)status+=' · showing '+n;
  $('availability').textContent=status;
@@ -282,6 +282,7 @@ if(mockWritten&&$('mockWrittenPrompt')&&$('mockWrittenAnswer')){
  $('mockWrittenAnswer').textContent=mockWritten.answer;
 }
 $('module').addEventListener('change',weeks);$('source').addEventListener('change',()=>{const resource=revisionResources.find(item=>item.value===$('source').value);if(resource){$('source').value=previousQuizSource; if(!$('source').value)$('source').value='moodle';window.open(resource.url,'_blank','noopener');return;}previousQuizSource=$('source').value;if($('source').value==='moodle'&&$('week').value!=='all')$('count').value='all';if(/^mock-[ABC]$/.test($('source').value)){$('module').value='GEN';$('mode').value='exam';$('count').value='all';$('week').value='all';}weeks();});$('week').addEventListener('change',()=>{if($('source').value==='moodle'&&$('week').value!=='all')$('count').value='all';updateAvailability()});$('mode').addEventListener('change',updateAvailability);$('timing').addEventListener('change',updateAvailability);$('count').addEventListener('change',updateAvailability);$('start').addEventListener('click',start);$('reviewDue').addEventListener('click',startDueReview);$('next').addEventListener('click',next);$('stop').addEventListener('click',finish);
+$('saveSession').addEventListener('click',()=>{saveActiveSession();$('saveStatus').textContent='Session saved on this browser. You can reopen this app to resume it.'});
 $('reset').addEventListener('click',()=>{if(confirm('Delete all quiz history stored in this browser?')){history={};save()}});
 $('export').addEventListener('click',()=>{const blob=new Blob([JSON.stringify({format:'d4b-evidence-quiz-v1',exported:new Date().toISOString(),history},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download='d4b-quiz-progress.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
 $('officialImport').addEventListener('change',async function(){

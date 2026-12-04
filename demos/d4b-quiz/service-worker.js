@@ -1,15 +1,18 @@
-const CACHE_NAME = 'salmon-d4b-evidence-quiz-bank-3ba0d8beba';
+const CACHE_NAME = 'salmon-d4b-evidence-quiz-20261204-w12';
 const APP_SHELL = [
   './',
   './index.html',
   './innovation-flashcards.html',
+  './dtr-revision.html',
+  './dtr-w12-20261204.js?v=1',
+  './moodle-dtr-t6-20261204.js?v=1',
   './styles.css?v=20261009-1',
   './app.js?v=20261008-5',
   './site-config.js?v=20261008-5',
   './manifest.webmanifest',
   './icon.svg',
   './quiz.css?v=notice-20261121-14',
-  './questions.js?v=bank-3ba0d8beba',
+  './questions.js?v=dtr-week12-20261204',
   './moodle-genai-w1-w6-20261121.js?v=1',
   './moodle-inno-w1-w10-20261121.js?v=2',
   './moodle-inno-w11-t6-quiz2-20261128.js?v=1',
@@ -17,7 +20,7 @@ const APP_SHELL = [
   './moodle-dtr-t5-20261121.js?v=1',
   './mock-genai-20261119.js?v=20261119-1',
   './concept-groups-20261119.js?v=1',
-  './quiz.js?v=revision-dropdown-20261203-22',
+  './quiz.js?v=dtr-w12-20261204-1',
   './refresh.js?v=ledger-20261010-v1'
 ];
 
