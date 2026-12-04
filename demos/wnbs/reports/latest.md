@@ -1,6 +1,6 @@
-# Water NbS Story Radar · 2026-12-03
+# Water NbS Story Radar · 2026-12-04
 
-Generated: 2026-12-03T05:18:23.945198+00:00
+Generated: 2026-12-04T06:07:44.965689+00:00
 Candidates: 160 from 12 sources
 NDRT local case-study candidates imported: 6
 
@@ -8,7 +8,56 @@ Editorial lens: practical measures that improve surface water quality, aquatic e
 
 ## Editorial picks to consider
 
-### 1. Global Wetland Watch to Launch New Wetland Monitoring Platform
+### 1. Community Water Development Fund 2027 now open for applications
+
+Score: 100 · excellent · Source: Catchments.ie
+
+URL: https://www.catchments.ie/community-water-development-fund-2027-open-for-applications/
+
+Angle: WFD, monitoring and evidence
+
+Freshness: Fresh item; suitable for current commentary if the source is credible.
+
+Water signal: Strong water-quality/ecology signal detected. Evidence terms: catchment, water framework directive, wfd, ecological status.
+
+Practical signal: Practical delivery signal detected. Evidence terms: measures, monitoring, funding, community.
+
+Brand fit: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
+
+Summary: Community groups across Ireland can now apply for funding through the Community Water Development Fund (CWDF) 2027, which supports projects […] The post Community Water Development Fund 2027 now open for applications appeared first on Catchments.ie .
+
+LinkedIn draft:
+
+A practical Water NbS signal for Ireland.
+
+Community Water Development Fund 2027 now open for applications
+
+This caught my attention because it connects land management with what ultimately matters in a catchment: cleaner surface water, healthier aquatic ecology, and better conditions for water-related biodiversity.
+
+For me, the useful question is not simply whether a project is green or nature-based. The useful question is whether it changes a pressure pathway.
+
+What I would look for:
+• pressure reduced: nutrients, sediment, runoff, hydromorphological alteration, or habitat fragmentation
+• catchment position: source area, pathway, riparian zone, floodplain, wetland, drain, stream, or receiving water
+• practical intervention: buffer, wetland, pond, SuDS feature, peatland rewetting, river restoration, fencing, planting, or flow attenuation
+• monitoring evidence: chemistry, sediment, flow, macroinvertebrates, fish, habitat condition, or ecological status
+• repeatability: whether this can be maintained and applied elsewhere in Ireland
+
+My take: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
+
+This is where Nature-based Solutions become serious: not as decorative greening, but as practical catchment infrastructure that supports water quality, ecology, and biodiversity.
+
+Source:
+Catchments.ie. (2026-12-03). Community Water Development Fund 2027 now open for applications.
+https://www.catchments.ie/community-water-development-fund-2027-open-for-applications/
+
+#NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
+
+Decision: [ ] pick  [ ] watch  [ ] reject
+
+---
+
+### 2. Global Wetland Watch to Launch New Wetland Monitoring Platform
 
 Score: 100 · excellent · Source: Catchments.ie
 
@@ -57,7 +106,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 2. Ripple Effect – Issue 4 – Winter 2026
+### 3. Ripple Effect – Issue 4 – Winter 2026
 
 Score: 100 · excellent · Source: Local Authority Waters Programme
 
@@ -106,7 +155,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 3. Minister O’Sullivan launches new campaign celebrating West Cork’s Blue Dot waters
+### 4. Minister O’Sullivan launches new campaign celebrating West Cork’s Blue Dot waters
 
 Score: 100 · excellent · Source: Local Authority Waters Programme
 
@@ -155,7 +204,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 4. Research 522: HydroDARE: Detection and Attribution of Change in Hydrological Series
+### 5. Research 522: HydroDARE: Detection and Attribution of Change in Hydrological Series
 
 Score: 100 · excellent · Source: Catchments.ie
 
@@ -163,7 +212,7 @@ URL: https://www.catchments.ie/hydrodare-climate-change-hydrology-ireland/
 
 Angle: WFD, monitoring and evidence
 
-Freshness: Fresh item; suitable for current commentary if the source is credible.
+Freshness: Current enough for LinkedIn if the practical water hook is strong.
 
 Water signal: Strong water-quality/ecology signal detected. Evidence terms: catchment, water framework directive, wfd, ecological status.
 
@@ -204,7 +253,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 5. Catchments Newsletter Series – Stranooden Group Water Scheme, Protecting Water at Source
+### 6. Catchments Newsletter Series – Stranooden Group Water Scheme, Protecting Water at Source
 
 Score: 100 · excellent · Source: Catchments.ie
 
@@ -212,7 +261,7 @@ URL: https://www.catchments.ie/stranooden-group-water-scheme-source-protection/
 
 Angle: WFD, monitoring and evidence
 
-Freshness: Fresh item; suitable for current commentary if the source is credible.
+Freshness: Current enough for LinkedIn if the practical water hook is strong.
 
 Water signal: Strong water-quality/ecology signal detected. Evidence terms: surface water, lake, catchment, water framework directive, wfd, ecological status.
 
@@ -253,7 +302,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 6. Community Water Development Fund 2027 opens for applications
+### 7. Community Water Development Fund 2027 opens for applications
 
 Score: 100 · excellent · Source: Local Authority Waters Programme
 
@@ -302,7 +351,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 7. Public meeting on water quality in Donegal
+### 8. Public meeting on water quality in Donegal
 
 Score: 100 · excellent · Source: Local Authority Waters Programme
 
@@ -351,7 +400,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 8. A Guide for Community Groups Working with Water, Biodiversity and Climate Change
+### 9. A Guide for Community Groups Working with Water, Biodiversity and Climate Change
 
 Score: 100 · excellent · Source: Catchments.ie
 
@@ -400,7 +449,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 9. Public Meetings Announced on Water Quality in Kilkenny
+### 10. Public Meetings Announced on Water Quality in Kilkenny
 
 Score: 100 · excellent · Source: Local Authority Waters Programme
 
@@ -449,7 +498,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 10. Farmers take action on Giant Hogweed and water quality at Cappawhite training event
+### 11. Farmers take action on Giant Hogweed and water quality at Cappawhite training event
 
 Score: 100 · excellent · Source: Catchments.ie
 
@@ -498,7 +547,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 11. Minister Christopher O’Sullivan launches practical guide helping communities protect water quality, biodiversity and tackle climate change
+### 12. Minister Christopher O’Sullivan launches practical guide helping communities protect water quality, biodiversity and tackle climate change
 
 Score: 100 · excellent · Source: Local Authority Waters Programme
 
@@ -540,55 +589,6 @@ This is where Nature-based Solutions become serious: not as decorative greening,
 Source:
 Local Authority Waters Programme. (2026-11-10). Minister Christopher O’Sullivan launches practical guide helping communities protect water quality, biodiversity and tackle climate change.
 https://riverbasin.ie/minister-christopher-osullivan-launches-practical-guide-helping-communities-protect-water-quality-biodiversity-and-tackle-climate-change/
-
-#NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
-
-Decision: [ ] pick  [ ] watch  [ ] reject
-
----
-
-### 12. Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment
-
-Score: 100 · excellent · Source: EPA Ireland News Releases
-
-URL: https://www.epa.ie/news-releases/news-releases-2026/poor-management-of-wastewater-treatment-plants-by-uisce-eireann-continues-to-harm-our-environment.php
-
-Angle: WFD, monitoring and evidence
-
-Freshness: Current enough for LinkedIn if the practical water hook is strong.
-
-Water signal: Strong water-quality/ecology signal detected. Evidence terms: water quality, catchment, wfd, bathing water.
-
-Practical signal: Practical delivery signal detected. Evidence terms: monitoring, evidence, maintenance, operation, delivery.
-
-Brand fit: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
-
-Summary: he EPA published its Urban Wastewater Treatment in 2025 report today, which highlights the need to accelerate the delivery of wastewater infrastructure and improve the operation and maintenance of existing treatment plants.
-
-LinkedIn draft:
-
-A practical Water NbS signal for Ireland.
-
-Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment
-
-This caught my attention because it connects land management with what ultimately matters in a catchment: cleaner surface water, healthier aquatic ecology, and better conditions for water-related biodiversity.
-
-For me, the useful question is not simply whether a project is green or nature-based. The useful question is whether it changes a pressure pathway.
-
-What I would look for:
-• pressure reduced: nutrients, sediment, runoff, hydromorphological alteration, or habitat fragmentation
-• catchment position: source area, pathway, riparian zone, floodplain, wetland, drain, stream, or receiving water
-• practical intervention: buffer, wetland, pond, SuDS feature, peatland rewetting, river restoration, fencing, planting, or flow attenuation
-• monitoring evidence: chemistry, sediment, flow, macroinvertebrates, fish, habitat condition, or ecological status
-• repeatability: whether this can be maintained and applied elsewhere in Ireland
-
-My take: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
-
-This is where Nature-based Solutions become serious: not as decorative greening, but as practical catchment infrastructure that supports water quality, ecology, and biodiversity.
-
-Source:
-EPA Ireland News Releases. (2026-11-04). Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment.
-https://www.epa.ie/news-releases/news-releases-2026/poor-management-of-wastewater-treatment-plants-by-uisce-eireann-continues-to-harm-our-environment.php
 
 #NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
 
