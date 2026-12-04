@@ -1,7 +1,7 @@
-/* Original DTR Week 12 application/revision items. Not official Moodle questions or exam predictions; keys are course-aligned study aids with independent validation pending. */
+/* DTR Week 12 original practice, course-aligned but NOT official Moodle questions or exam predictions. Also used by standalone dark-mode DTR recap. */
 window.D4B_DTR_W12_QUESTIONS=Object.freeze([
   {
-    "id": "dtr-w12-pr-01",
+    "id": "d4b-27501",
     "module": "DTR",
     "week": 12,
     "topic": "Pedagogical planner",
@@ -29,14 +29,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-02",
+    "id": "d4b-27502",
     "module": "DTR",
     "week": 12,
     "topic": "Structured planning vs generation",
@@ -64,14 +64,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-03",
+    "id": "d4b-27503",
     "module": "DTR",
     "week": 12,
     "topic": "AI-supported teaching",
@@ -99,14 +99,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-04",
+    "id": "d4b-27504",
     "module": "DTR",
     "week": 12,
     "topic": "Prompting for educational design",
@@ -134,14 +134,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-05",
+    "id": "d4b-27505",
     "module": "DTR",
     "week": 12,
     "topic": "UNESCO AI competencies",
@@ -169,14 +169,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-06",
+    "id": "d4b-27506",
     "module": "DTR",
     "week": 12,
     "topic": "Three competence frameworks",
@@ -204,14 +204,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-07",
+    "id": "d4b-27507",
     "module": "DTR",
     "week": 12,
     "topic": "Formative assessment",
@@ -239,14 +239,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-08",
+    "id": "d4b-27508",
     "module": "DTR",
     "week": 12,
     "topic": "Higher-order questioning",
@@ -274,14 +274,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-09",
+    "id": "d4b-27509",
     "module": "DTR",
     "week": 12,
     "topic": "Poll participation versus understanding",
@@ -309,14 +309,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-10",
+    "id": "d4b-27510",
     "module": "DTR",
     "week": 12,
     "topic": "Accessibility",
@@ -344,14 +344,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-11",
+    "id": "d4b-27511",
     "module": "DTR",
     "week": 12,
     "topic": "Algorithmic pedagogy",
@@ -379,14 +379,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-12",
+    "id": "d4b-27512",
     "module": "DTR",
     "week": 12,
     "topic": "Digital citizenship",
@@ -414,14 +414,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-13",
+    "id": "d4b-27513",
     "module": "DTR",
     "week": 12,
     "topic": "EU education policy",
@@ -449,14 +449,14 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
     }
   },
   {
-    "id": "dtr-w12-pr-14",
+    "id": "d4b-27514",
     "module": "DTR",
     "week": 12,
     "topic": "EnvAI training transfer",
@@ -484,7 +484,7 @@ window.D4B_DTR_W12_QUESTIONS=Object.freeze([
       "source_type": "authorised Digital4Business main booklet",
       "module": "DTR",
       "week": 12,
-      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12, pedagogical planners, frameworks, questioning, accessible training",
+      "booklet_locator": "04_Digital_Transformation_Booklet, Week 12 (28 November 2026 Ferrari lecture, slides, transcript and references)",
       "reviewed_at": "2026-12-04",
       "original_moodle_key_checked": false,
       "original_lecture_slides_directly_checked": false
