@@ -1,6 +1,6 @@
-# Water NbS Story Radar · 2026-12-04
+# Water NbS Story Radar · 2026-12-05
 
-Generated: 2026-12-04T06:07:44.965689+00:00
+Generated: 2026-12-05T14:32:25.735460+00:00
 Candidates: 160 from 12 sources
 NDRT local case-study candidates imported: 6
 
@@ -163,7 +163,7 @@ URL: https://riverbasin.ie/minister-osullivan-launches-new-campaign-celebrating-
 
 Angle: Local planning and river-corridor governance
 
-Freshness: Fresh item; suitable for current commentary if the source is credible.
+Freshness: Current enough for LinkedIn if the practical water hook is strong.
 
 Water signal: Strong water-quality/ecology signal detected. Evidence terms: surface water, catchment, high status, blue dot.
 
