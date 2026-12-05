@@ -2,6 +2,12 @@
 
 This is a GitHub Pages PWA derived from `/demos/demo-template/`. It keeps a *public, original* question bank separate from imported private Moodle questions. The existing learner-progress localStorage key and stable question identifiers are retained.
 
+## Digital Transformation lecturer flashcards (5 December 2026)
+
+The DTR Week 12 Moodle `Interactive exercise` (resource ID 6249) displays **72 lecturer flashcards** and a self-check. Moodle requires login, and only its opening card was supplied as a screenshot; therefore the site must **not invent or mislabel the unseen lecturer content**. A separate local-first page, `dtr-lecturer-flashcards.html`, imports the saved HTML exercise in the browser, parses its `CARDS` and `QUIZ` JSON literal arrays **without executing imported scripts**, and retains flashcards, self-check answers and progress locally for offline use. The private HTML remains on the visitor's device and is not committed to this repository. Users must save the actual embedded HTML exercise, not the Moodle wrapper page.
+
+The main quiz module-specific `DTR` source dropdown offers both the lecturer-import page and the existing `dtr-revision.html` with **34 separately authored study cards and 14 original W12 MCQs**. The official resource remains available via the original [Moodle link](https://lms.digital4business.eu/mod/resource/view.php?id=6249&forceview=1). INNO remains untouched. Re-importing the HTML refreshes lecturer material and resets this local deck's progress; it does not affect the main quiz's progress keys.
+
 ## Four sources and actual access
 
 | Source | Current capability | Ingestion |
