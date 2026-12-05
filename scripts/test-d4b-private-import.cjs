@@ -20,6 +20,8 @@ assert.equal(JSON.parse(store.get('d4b-evidence-quiz-progress-v1')).historic.att
 assert.equal(get('officialImport').handlers.change,undefined);
 get('module').value='DTR';get('module').handlers.change();
 assert.ok(get('source').options.some(o=>o.value==='revision-DTR-LECTURER'));
+assert.equal(get('source').options.filter(o=>o.value.startsWith('revision-DTR')).length,1,'Only one DTR revision option allowed');
+assert.ok(!get('source').options.some(o=>o.value==='revision-DTR'),'Independent cram should not compete in dropdown');
 get('source').value='revision-DTR-LECTURER';get('source').handlers.change();
 assert.equal(opened[0][0],'./dtr-lecturer-flashcards.html');
 get('module').value='INN';get('module').handlers.change();
