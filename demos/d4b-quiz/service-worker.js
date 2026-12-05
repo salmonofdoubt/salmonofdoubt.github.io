@@ -1,4 +1,4 @@
-const CACHE_NAME = 'salmon-d4b-evidence-quiz-dtr-lecturer-20261205';
+const CACHE_NAME = 'salmon-d4b-evidence-quiz-dtr-full-20261205';
 const APP_SHELL = [
   './',
   './index.html',
@@ -21,7 +21,7 @@ const APP_SHELL = [
   './moodle-dtr-t5-20261121.js?v=1',
   './mock-genai-20261119.js?v=20261119-1',
   './concept-groups-20261119.js?v=1',
-  './quiz.js?v=dtr-lecturer-20261205-1',
+  './quiz.js?v=dtr-lecturer-full-20261205-1',
   './refresh.js?v=ledger-20261010-v1'
 ];
 
