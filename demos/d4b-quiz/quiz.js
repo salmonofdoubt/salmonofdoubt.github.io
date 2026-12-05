@@ -99,7 +99,7 @@ function sourceMatches(q){
 }
 function sourcePriority(q){if(q.verification==='official-key-confirmed')return 0;if(isOfficial(q))return 1;if(isMock(q))return 4;return q.verification==='verified'?2:3}
 function evidenceStatus(q){return isMock(q)?'Supplied mock answer key; unofficial and not independently verified':q.verification==='verified'?'Independently checked':q.verification==='official-key-confirmed'?'Official Moodle key confirmed':isOfficial(q)?'Original Moodle key pending':'Independent verification pending'}
-const revisionResources=[{module:'INN',value:'revision-INN',label:'Lecturer flashcards & self-check (opens new page)',url:'./innovation-flashcards.html'},{module:'DTR',value:'revision-DTR-LECTURER',label:'Lecturer flashcards · 72 cards & 34 self-checks (opens new page)',url:'./dtr-lecturer-flashcards.html'},{module:'DTR',value:'revision-DTR',label:'DTR W1–12 independent cram (opens new page)',url:'./dtr-revision.html'}];
+const revisionResources=[{module:'INN',value:'revision-INN',label:'Lecturer flashcards & self-check (opens new page)',url:'./innovation-flashcards.html'},{module:'DTR',value:'revision-DTR-LECTURER',label:'Lecturer flashcards & self-check (opens new page)',url:'./dtr-lecturer-flashcards.html'}];
 let previousQuizSource='moodle';
 function syncRevisionOptions(module){
  const select=$('source');
