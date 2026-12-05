@@ -1,4 +1,4 @@
-const CACHE_NAME = 'salmon-d4b-evidence-quiz-dtr-full-20261205';
+const CACHE_NAME = 'salmon-d4b-evidence-quiz-bank-79ee6fffa0';
 const APP_SHELL = [
   './',
   './index.html',
