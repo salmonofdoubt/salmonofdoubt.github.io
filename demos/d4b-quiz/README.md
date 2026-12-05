@@ -1,6 +1,6 @@
 # D4B Evidence Quiz — ingestion and audit
 
-This is a GitHub Pages PWA derived from `/demos/demo-template/`. It keeps a *public, original* question bank separate from imported private Moodle questions. The existing learner-progress localStorage key and stable question identifiers are retained.
+This is a GitHub Pages PWA derived from `/demos/demo-template/`. It has a public original-question bank. User-facing import controls were removed on 5 December 2026; older browser-local questions and saved history are read-only and preserved. The existing learner-progress localStorage key and stable question identifiers are retained.
 
 ## Digital Transformation lecturer flashcards (5 December 2026)
 
@@ -56,13 +56,13 @@ Verification takes academic judgement. The automation checks evidence metadata e
 
 ## Browser-local Moodle questions
 
-The **Official Moodle quizzes · private import** control accepts a JSON file. This is stored in browser localStorage and is not synced, uploaded, or included in public GitHub Pages deployments. It preserves original wording and official-key state where available. Export your local history before clearing browser storage.
+**No public upload or import controls:** The old local JSON question importer has been retired and is no longer offered on the website. Questions are maintained through the repository review workflow instead. Previously saved local question records remain available for study, and personal quiz history is preserved. The DTR 72-card lecturer exercise and INNO revision are built-in, not uploaded by visitors.
 
 ## Operational testing
 
 Before merging code changes: ensure the PR's D4B Evidence Refresh check passes, including idempotency. Approved quiz changes merged to `master` trigger an automatic refresh; check the resulting `ingestion-report.json`, `audit-report.json`, `consolidation.json` and Pages deployment. Manual workflow dispatch is a fallback, not a required release step.
 
-Test desktop and mobile for selection highlighting, ability to switch answer until submitted, explanation/source links, responsive filters, timed exam mode, install control, DOI floater, private import, history persistence, no horizontal overflow and installed-PWA freshness.
+Test desktop and mobile for selection highlighting, ability to switch answer until submitted, explanation/source links, responsive filters, timed exam mode, install control, DOI floater, no user upload controls, history persistence, no horizontal overflow and installed-PWA freshness.
 
 ## Important remaining connectors
 
@@ -139,7 +139,7 @@ When auditing a question, preserve the distinction between original Moodle gradi
 
 An authorised, user-supplied 20-page PDF was transcribed into `mock-genai-20261119.js` as **99 multiple-choice questions** with the PDF's own 33/33/33 answer keys, plus **one written-response prompt and supplied model answer**. Mock A/B/C are selectable separately, including the suggested 35/40/45-minute MCQ timers. Question order and letter options are preserved. These are `origin: independent-mock`, `verification: mock-key-supplied`, and **not official Moodle questions, independently verified keys, or guaranteed exam predictions**. The written answer is shown separately for self-assessment, not automatically graded.
 
-The mock bank is separate from `questions.js`, Moodle private import, and the booklet-derived audit pipeline. Exact normalized-stem overlaps against the public existing 215-question bank were zero at import. Existing question IDs and browser progress are unchanged. The on-page total becomes **314 public questions** (215 existing + 99 mock MCQs). The exam scope remains Generative AI Weeks 1–9; do not mistake illustrative business scenarios for examinable industry statistics.
+The mock bank is separate from `questions.js`, previously stored local Moodle questions, and the booklet-derived audit pipeline. Exact normalized-stem overlaps against the public existing 215-question bank were zero at import. Existing question IDs and browser progress are unchanged. The on-page total becomes **314 public questions** (215 existing + 99 mock MCQs). The exam scope remains Generative AI Weeks 1–9; do not mistake illustrative business scenarios for examinable industry statistics.
 
 
 ## Default untimed practice and semantic repeat management (19 November 2026)

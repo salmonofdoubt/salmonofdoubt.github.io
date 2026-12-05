@@ -83,7 +83,7 @@ function stats(){
  $('reviewDue').setAttribute('aria-label',due?('Retry '+due+' question'+(due===1?'':'s')+' due for review'):'No questions currently due for review');
  $('dueAction').textContent=due?'Tap to retry':'All caught up';
  $('bank').textContent=questions.length;
- $('bankScope').textContent=builtInQuestions.length+' built into the website (all devices) · '+privateQuestions().length+' optional Moodle originals stored only in this browser.';
+ $('bankScope').textContent=builtInQuestions.length+' built into the website (all devices)'+(privateQuestions().length?' · '+privateQuestions().length+' previously saved private questions on this device':'')+'. No upload required.';
  updateAvailability();
 }
 function isOfficial(q){return q.origin==='official-moodle'}
@@ -285,64 +285,9 @@ $('module').addEventListener('change',weeks);$('source').addEventListener('chang
 $('saveSession').addEventListener('click',()=>{saveActiveSession();$('saveStatus').textContent='Session saved on this browser. You can reopen this app to resume it.'});
 $('reset').addEventListener('click',()=>{if(confirm('Delete all quiz history stored in this browser?')){history={};save()}});
 $('export').addEventListener('click',()=>{const blob=new Blob([JSON.stringify({format:'d4b-evidence-quiz-v1',exported:new Date().toISOString(),history},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download='d4b-quiz-progress.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
-$('officialImport').addEventListener('change',async function(){
- const file=this.files&&this.files[0];
- if(!file)return;
- const filename=file.name;
- const status=$('importStatus');
- status.textContent='Reading '+filename+'…';
- try{
-  if(/\.zip$/i.test(filename)||file.type==='application/zip')throw Error('This is the ZIP archive. Unzip it and choose moodle_exact_import.json, not the inventory file.');
-  if(!/\.json$/i.test(filename))throw Error('Please select the Moodle questions .json file, not a ZIP or another file type.');
-  if(file.size>500000)throw Error('Maximum JSON import size is 500 KB.');
-  let payload;
-  try{payload=JSON.parse(await file.text())}catch{throw Error('This is not valid JSON. Choose moodle_exact_import.json from the recovery ZIP.')}
-  if(payload&&typeof payload==='object'&&!Array.isArray(payload)&&Array.isArray(payload.records)){
-   throw Error('This is the quiz recovery inventory, not the questions. Choose moodle_exact_import.json instead.');
-  }
-  const items=Array.isArray(payload)?payload:payload&&Array.isArray(payload.questions)?payload.questions:payload&&Array.isArray(payload.items)?payload.items:null;
-  if(!items)throw Error('Expected an array of Moodle questions, or an object with a questions/items array.');
-  if(items.length===0||items.length>300)throw Error('The file must contain between 1 and 300 questions.');
-  for(let i=0;i<items.length;i++){
-   const issue=officialValidationError(items[i],i);
-   if(issue)throw Error(issue);
-  }
-  const ids=items.map(q=>q.id);
-  if(new Set(ids).size!==ids.length)throw Error('The import file repeats a question ID.');
-  const previous=privateQuestions();
-  const known=new Map([...builtInQuestions,...previous].map(q=>[q.id,q]));
-  const additions=[];let unchanged=0;
-  for(const q of items){
-   const existing=known.get(q.id);
-   if(existing){
-    if(JSON.stringify(existing)!==JSON.stringify(q)){
-     throw Error('Question '+q.id+' already exists with different content. No changes were made.');
-    }
-    unchanged++;
-   }else{
-    additions.push(q);
-   }
-  }
-  if(additions.length){
-   try{localStorage.setItem(privateKey,JSON.stringify([...previous,...additions]));}
-   catch{throw Error('The browser could not save the imported questions. Check storage permissions or free some space.')}
-  }
-  refreshQuestions();
-  status.textContent=filename+': '+additions.length+' question(s) imported, '+unchanged+' already present. '+privateQuestions().length+' private question(s) on this device. No upload occurred.';
- }catch(e){
-  status.textContent=filename+': import rejected. '+e.message+' No existing private questions were changed.';
- }finally{
-  this.value='';
- }
-});
-$('clearOfficial').addEventListener('click',()=>{if(confirm('Delete locally imported official questions?')){localStorage.removeItem(privateKey);$('importStatus').textContent='Local official quiz import cleared.';refreshQuestions()}});
-$('exportOfficialTemplate').addEventListener('click',()=>{
- const sample=[{id:'official-gen-w1-example-001',module:'GEN',week:1,topic:'Replace with topic',stem:'Replace this with the complete original question wording.',choices:['Answer A','Answer B','Answer C','Answer D'],correct:0,explanation:'Explain with evidence from a course source.',source:'Moodle / Generative AI / W1 / quiz title',origin:'official-moodle',verification:'key-pending'}];
- const url=URL.createObjectURL(new Blob([JSON.stringify(sample,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='d4b-official-quiz-import-template.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
-});
 refreshQuestions();
 restoreActiveSession();
 window.addEventListener('pagehide',saveActiveSession);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')saveActiveSession()});
-$('importStatus').textContent=privateQuestions().length+' Moodle question(s) stored privately on this device. Choose a JSON file to add more.';
+
 })();

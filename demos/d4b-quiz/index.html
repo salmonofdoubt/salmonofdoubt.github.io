@@ -30,7 +30,7 @@
   <script defer src="./moodle-dtr-t6-20261204.js?v=1"></script>
   <script defer src="./mock-genai-20261119.js?v=20261119-1"></script>
   <script defer src="./concept-groups-20261119.js?v=1"></script>
-  <script defer src="./quiz.js?v=dtr-lecturer-full-20261205-1"></script>
+  <script defer src="./quiz.js?v=no-upload-20261205-1"></script>
   <script defer src="./refresh.js?v=ledger-20261010-v1"></script>
   <!-- Cloudflare Web Analytics -->
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba3bb7ae04424113b5e7cebe70bd86d4"}'></script>
@@ -40,7 +40,7 @@
   <header class="site-header">
     <a class="brand" href="./" aria-label="D4B Evidence Quiz home">
       <span class="brand-mark" aria-hidden="true">◇</span>
-      <span>D4B Evidence Quiz</span><span id="buildNumber" title="Published application build" style="font-size:.7rem;opacity:.75;white-space:nowrap;margin-left:.5rem">Build 2026.12.05.2</span>
+      <span>D4B Evidence Quiz</span><span id="buildNumber" title="Published application build" style="font-size:.7rem;opacity:.75;white-space:nowrap;margin-left:.5rem">Build 2026.12.05.3</span>
     </a>
     <button class="install-button" type="button" id="installApp" aria-haspopup="dialog">
       <span aria-hidden="true">↓</span><span>Install</span>
@@ -69,10 +69,8 @@
     <p id="moduleFocusDescription">The exam covers Weeks 1–9. Verified original Moodle quizzes are available for Weeks 1, 2, 3 and 5. Select the week above. Other study questions and three mock exams remain available.</p>
   </section>
   <details class="quiz-panel" id="technicalDetails">
-    <summary>Technical details and private Moodle imports (optional)</summary>
-  <details class="quiz-panel"><summary>Optional: private original Moodle wording</summary>
-  <section class="quiz-panel" aria-labelledby="official-title"><h2 id="official-title">Private original questions</h2><p class="fine">Verified original GenAI and Innovation quiz questions from the authorised student review archives are now built into this public repository. This optional feature adds other Moodle questions only to this browser. Local additions do not sync across devices.</p><div class="actions"><label class="import-label" for="officialImport">Import JSON file<input id="officialImport" type="file" accept=".json,application/json"></label><button class="quiet-button" type="button" id="exportOfficialTemplate">Download format template</button><button class="quiet-button" type="button" id="clearOfficial">Clear private imports</button></div><p id="importStatus" class="fine" role="status" aria-live="polite">Checking locally stored questions…</p></section>
-  </details>
+    <summary>Technical details and source evidence</summary>
+
 
   <section class="quiz-panel" aria-labelledby="refreshTitle">
    <div class="refresh-head"><div><p class="eyebrow">SOURCE CONSOLIDATION</p><h2 id="refreshTitle">Refresh evidence</h2></div><div class="actions"><button class="primary-button" id="refreshWorkflow" type="button">View workflow history</button><button class="quiet-button" id="refreshPoll" type="button">Check status</button></div></div>
@@ -101,7 +99,7 @@
     <div class="actions session-actions"><button class="primary-button" id="next" disabled>Choose an answer</button><button class="quiet-button" id="saveSession" type="button">Save session</button><button class="quiet-button" id="stop" type="button">End</button></div><p id="saveStatus" class="fine" role="status" aria-live="polite">Active sessions also save automatically on this device.</p>
   </section>
   <section class="quiz-panel hidden" id="summary" aria-live="polite"></section>
-  <section class="quiz-panel help-panel"><h2>What is included?</h2><p>Every question has a module, week, topic and named study source. Questions emphasise conceptual distinctions and practical application. In Learn mode you see the correct response immediately after tapping an option; Exam mode waits until the end.</p><p class="fine">The question bank includes archived original Moodle questions for Generative AI and Innovation, plus separately labelled practice. All 110 original Innovation Moodle questions are included: ten per week in W1–W10, plus Topic 6 Quiz 2 in W11. Digital Transformation has 31 verified original Moodle questions across six Topic quizzes: 25 in W1, W3, W5, W7 and W9, plus six Topic 6 questions under local W12 (five distinct knowledge targets). One Topic 3 question has two Moodle-accepted answers; the conventional BAT expansion is Baidu, Alibaba and Tencent. DTR W12 practice and a separate dark-mode recap are available in the module dropdown. Optional private Moodle originals and your personal progress remain in this browser. Never use this resource during a closed-book exam.</p></section>
+  <section class="quiz-panel help-panel"><h2>What is included?</h2><p>Every question has a module, week, topic and named study source. Questions emphasise conceptual distinctions and practical application. In Learn mode you see the correct response immediately after tapping an option; Exam mode waits until the end.</p><p class="fine">The question bank includes archived original Moodle questions for Generative AI and Innovation, plus separately labelled practice. All 110 original Innovation Moodle questions are included: ten per week in W1–W10, plus Topic 6 Quiz 2 in W11. Digital Transformation has 31 verified original Moodle questions across six Topic quizzes: 25 in W1, W3, W5, W7 and W9, plus six Topic 6 questions under local W12 (five distinct knowledge targets). One Topic 3 question has two Moodle-accepted answers; the conventional BAT expansion is Baidu, Alibaba and Tencent. DTR W12 practice and a separate dark-mode recap are available in the module dropdown. Previously saved personal quiz questions and progress remain in this browser. No user uploads or file imports are offered. Never use this resource during a closed-book exam.</p></section>
  </main>
   <footer class="student-credits" aria-label="Course material and contact">Course questions remain attributable to their respective rights holders. <a href="https://github.com/salmonofdoubt/salmonofdoubt.github.io/issues/new" target="_blank" rel="noopener noreferrer">Request content review or removal</a>.</footer>
 
