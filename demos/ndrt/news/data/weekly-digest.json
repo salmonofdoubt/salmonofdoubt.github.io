@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-06T14:27:15.199370+00:00",
-  "latest_generated_at": "2026-12-06T14:27:04.636397+00:00",
+  "generated_at": "2026-12-07T17:02:58.435699+00:00",
+  "latest_generated_at": "2026-12-07T17:02:40.847291+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "Top practical signals ranked for Nanny-Delvin Rivers Trust action, monitoring, engagement, funding, and evidence use.",
   "lane_counts": {
-    "grants-opportunities": 20,
-    "ireland-catchment-practice": 16,
+    "grants-opportunities": 19,
     "research-papers": 36,
-    "waterbody-evidence-alerts": 23
+    "waterbody-evidence-alerts": 25,
+    "ireland-catchment-practice": 15
   },
   "top_pressure_categories": [
     {
-      "pressure": "NbS / restoration",
-      "count": 34
+      "pressure": "policy / governance",
+      "count": 35
     },
     {
       "pressure": "habitat / biodiversity",
-      "count": 33
-    },
-    {
-      "pressure": "citizen science / monitoring",
       "count": 31
     },
     {
-      "pressure": "policy / governance",
+      "pressure": "NbS / restoration",
       "count": 30
     },
     {
       "pressure": "water quality",
-      "count": 25
+      "count": 26
+    },
+    {
+      "pressure": "citizen science / monitoring",
+      "count": 26
     },
     {
       "pressure": "funding / grant",
-      "count": 24
+      "count": 25
     },
     {
       "pressure": "agricultural runoff",
-      "count": 24
+      "count": 23
     },
     {
       "pressure": "nutrients",
@@ -44,19 +44,19 @@
     },
     {
       "pressure": "incident / alert",
-      "count": 8
-    },
-    {
-      "pressure": "sediment / hydromorphology",
-      "count": 5
-    },
-    {
-      "pressure": "general catchment signal",
-      "count": 4
+      "count": 7
     },
     {
       "pressure": "septic / domestic wastewater",
-      "count": 4
+      "count": 7
+    },
+    {
+      "pressure": "general catchment signal",
+      "count": 5
+    },
+    {
+      "pressure": "sediment / hydromorphology",
+      "count": 3
     }
   ],
   "items": [
@@ -69,7 +69,7 @@
       "published": "2026-11-24",
       "score": 100,
       "practical_score": 146.0,
-      "freshness_label": "12 days old",
+      "freshness_label": "13 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
@@ -90,6 +90,28 @@
       },
       "research_use_type": null,
       "action_relevance": "Funding signal for the Trust: check whether this can support habitat / biodiversity, funding / grant, policy / governance, citizen science, engagement, or small catchment actions."
+    },
+    {
+      "id": "3e5b259ec20db37b",
+      "title": "Examination of nutrient and sediment loss mitigation for farm roadway runoff on an Irish dairy farm",
+      "url": "https://doi.org/10.1016/j.agwat.2025.110007",
+      "section": "research-papers",
+      "source_name": "Agricultural Water Management",
+      "published": "2025-11-27",
+      "score": 100,
+      "practical_score": 146.0,
+      "freshness_label": "2025 · 1 citations · open access",
+      "pressure_categories": [
+        "water quality",
+        "agricultural runoff",
+        "sediment / hydromorphology",
+        "NbS / restoration",
+        "citizen science / monitoring"
+      ],
+      "local_relevance": null,
+      "opportunity_fit": null,
+      "research_use_type": "Review / evidence synthesis",
+      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff, sediment / hydromorphology."
     },
     {
       "id": "4f44253263213588",
@@ -291,34 +313,6 @@
       "id": "5439804a3bae6e06",
       "title": "Policy & Advocacy",
       "url": "https://theriverstrust.org/about-us/news?c=98799",
-      "section": "waterbody-evidence-alerts",
-      "source_name": "The Rivers Trust News",
-      "published": null,
-      "score": 100,
-      "practical_score": 143.0,
-      "freshness_label": "Date unknown",
-      "pressure_categories": [
-        "nutrients",
-        "habitat / biodiversity",
-        "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "opportunity_fit": null,
-      "research_use_type": "Monitoring method",
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols."
-    },
-    {
-      "id": "d2a22c14a8b8f34e",
-      "title": "Raw sewage in our rivers",
-      "url": "https://theriverstrust.org/about-us/news?c=46810",
       "section": "waterbody-evidence-alerts",
       "source_name": "The Rivers Trust News",
       "published": null,
