@@ -1,31 +1,32 @@
 {
-  "generated_at": "2026-12-06T14:26:18+00:00",
+  "generated_at": "2026-12-07T17:01:20+00:00",
   "engine": "hub-discovery-2.0",
   "discovery_degraded": false,
   "coverage_warning": null,
   "seed_count": 26,
   "seed_pages_attempted": 26,
-  "seed_pages_failed": 7,
-  "links_seen": 4516,
-  "funding_like_links": 444,
+  "seed_pages_failed": 6,
+  "links_seen": 4635,
+  "funding_like_links": 492,
   "candidate_fetches": 300,
-  "pending_review_count": 116,
+  "pending_review_count": 121,
   "status_counts": {
-    "pending_review": 116,
-    "suppressed_non_actionable": 35,
+    "pending_review": 121,
+    "suppressed_non_actionable": 47,
     "rejected": 3,
     "promoted": 3,
-    "suppressed_existing": 11,
+    "suppressed_existing": 10,
     "suppressed_stale": 5,
-    "suppressed_generic_page": 4,
-    "suppressed_fetch_error": 25
+    "suppressed_generic_page": 5,
+    "suppressed_fetch_error": 53
   },
   "candidate_type_counts": {
-    "recurring_programme": 63,
-    "funding_call": 88,
+    "recurring_programme": 60,
+    "funding_call": 93,
     "scholarship": 21,
-    "generic_funding_hub": 5,
-    "unknown": 25
+    "generic_funding_hub": 6,
+    "tender": 14,
+    "unknown": 53
   },
   "seeds": [
     {
@@ -112,11 +113,11 @@
       "id": "life_calls_watch",
       "name": "EU LIFE calls watch",
       "url": "https://cinea.ec.europa.eu/programmes/life/life-calls-proposals_en",
-      "status": "fetch_error",
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://cinea.ec.europa.eu/programmes/life/life-calls-proposals-2023_en",
-      "links_seen": 0,
-      "funding_like_links": 0,
-      "candidates_fetched": 0
+      "status": "ok",
+      "fetch_error": null,
+      "links_seen": 119,
+      "funding_like_links": 48,
+      "candidates_fetched": 48
     },
     {
       "id": "horizon_cluster6_watch",
@@ -196,7 +197,7 @@
       "fetch_error": null,
       "links_seen": 642,
       "funding_like_links": 60,
-      "candidates_fetched": 60
+      "candidates_fetched": 53
     },
     {
       "id": "geo_dfg_reinhart_koselleck_watch",
@@ -206,7 +207,7 @@
       "fetch_error": null,
       "links_seen": 644,
       "funding_like_links": 60,
-      "candidates_fetched": 41
+      "candidates_fetched": 0
     },
     {
       "id": "geo_dfg_heisenberg_watch",
