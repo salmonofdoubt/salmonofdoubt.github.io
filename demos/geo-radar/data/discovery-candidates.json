@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T17:15:05+00:00",
+    "generated_at": "2026-12-08T16:53:41+00:00",
     "generator": "geo-radar-discovery 0.2",
     "candidate_count": 135,
     "high_confidence_count": 21,
@@ -64,7 +64,7 @@
       "title": "Vacancies - Clean Hydrogen Partnership - European Union",
       "snippet": "Vacancies - Clean Hydrogen Partnership - European Union Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility Public Consu",
       "first_seen": "2026-04-24T07:16:40+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "Clean Hydrogen Partnership Call 2026",
       "source_id_hint": "clean_hydrogen_partnership",
@@ -95,7 +95,7 @@
         "child_page"
       ],
       "deadline_hint": "deadline for both positions is 15 July 2024.",
-      "page_hash": "sha256:b449bc90927529ae05576bc4c39d328187253321809d35ef2b0998a2fb3c7da9",
+      "page_hash": "sha256:40bd5140fce8a0cf91c4574d91b06ec4762f48da9d9c66cba5276d75060c50e3",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -106,7 +106,7 @@
       "title": "Horizon Europe: €23.5 million for projects supporting sustainable, secure and competitive energy supply - European Climate, Infrastructure and Environment Executive Agency",
       "snippet": "Horizon Europe: €23.5 million for projects supporting sustainable, secure and competitive energy supply - European Climate, Infrastructure and Environment Executive Agency Skip to main content en Select your language Close bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv latviešu lt lietuvių hu magyar mt Malti nl Nederlands pl pol",
       "first_seen": "2026-09-16T10:03:56+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "Horizon Europe Sustainable, Secure and Competitive Energy Supply",
       "source_id_hint": "horizon_energy_supply",
@@ -136,7 +136,48 @@
         "child_page"
       ],
       "deadline_hint": "Deadline model",
-      "page_hash": "sha256:1c1b315133f1b712f203ae0d045a6b26ed03dc736befd52018fb1bee5c864792",
+      "page_hash": "sha256:c3fea040199b5c2402774e4873ebbd9c1068c4df55208a4690586b90e1e0b4fa",
+      "notes": "",
+      "seen_in_latest_run": true
+    },
+    {
+      "id": "cand_horizon_energy_supply_https_cinea_ec_europa_eu_funding_opportunities_calls_proposals_horizon_europe_eur235_million_projects_supporting_sustainable_secure_and_competitive_energy_supply_bg",
+      "url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/horizon-europe-eur235-million-projects-supporting-sustainable-secure-and-competitive-energy-supply_bg",
+      "domain": "cinea.ec.europa.eu",
+      "title": "Horizon Europe: €23.5 million for projects supporting sustainable, secure and competitive energy supply - European Climate, Infrastructure and Environment Executive Agency",
+      "snippet": "Horizon Europe: €23.5 million for projects supporting sustainable, secure and competitive energy supply - European Climate, Infrastructure and Environment Executive Agency Skip to main content en Select your language Close bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv latviešu lt lietuvių hu magyar mt Malti nl Nederlands pl pol",
+      "first_seen": "2026-09-20T09:53:53+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
+      "discovered_via": "child_link",
+      "source_hint": "Horizon Europe Sustainable, Secure and Competitive Energy Supply",
+      "source_id_hint": "horizon_energy_supply",
+      "candidate_type": "call_page",
+      "confidence": 0.81,
+      "status": "pending_review",
+      "suggested_purposes": [
+        "hydrogen",
+        "geothermal",
+        "subsurface storage",
+        "environmental research",
+        "energy systems"
+      ],
+      "suggested_applicant_types": [
+        "research consortia",
+        "universities",
+        "institutes",
+        "industry partners"
+      ],
+      "suggested_access_route": "consortium",
+      "suggested_scale": "major",
+      "reason_flags": [
+        "trusted_domain",
+        "opportunity_phrase",
+        "deadline_detected",
+        "watch_term_overlap",
+        "child_page"
+      ],
+      "deadline_hint": "Deadline model",
+      "page_hash": "sha256:117687cd87817c8f9aff1b73d20a21d45f88dc1cd2734bfc7e22e1838d39b904",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -179,7 +220,7 @@
       "deadline_hint": "Deadline model",
       "page_hash": "sha256:f304f8fc38e816124c49d175eff40141921bf68923932130d9657a97958b7943",
       "notes": "",
-      "seen_in_latest_run": true
+      "seen_in_latest_run": false
     },
     {
       "id": "cand_horizon_energy_supply_https_cinea_ec_europa_eu_funding_opportunities_calls_proposals_horizon_europe_eur235_million_projects_supporting_sustainable_secure_and_competitive_energy_supply_de",
@@ -219,47 +260,6 @@
       ],
       "deadline_hint": "Deadline model",
       "page_hash": "sha256:d07f1b52f7c9d3d54137aa145d04380564b33e2108bb5500b6cb0455d9cb5725",
-      "notes": "",
-      "seen_in_latest_run": true
-    },
-    {
-      "id": "cand_horizon_energy_supply_https_cinea_ec_europa_eu_funding_opportunities_calls_proposals_horizon_europe_eur235_million_projects_supporting_sustainable_secure_and_competitive_energy_supply_bg",
-      "url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/horizon-europe-eur235-million-projects-supporting-sustainable-secure-and-competitive-energy-supply_bg",
-      "domain": "cinea.ec.europa.eu",
-      "title": "Horizon Europe: €23.5 million for projects supporting sustainable, secure and competitive energy supply - European Climate, Infrastructure and Environment Executive Agency",
-      "snippet": "Horizon Europe: €23.5 million for projects supporting sustainable, secure and competitive energy supply - European Climate, Infrastructure and Environment Executive Agency Skip to main content en Select your language Close bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv latviešu lt lietuvių hu magyar mt Malti nl Nederlands pl pol",
-      "first_seen": "2026-09-20T09:53:53+00:00",
-      "last_seen": "2026-12-06T14:31:14+00:00",
-      "discovered_via": "child_link",
-      "source_hint": "Horizon Europe Sustainable, Secure and Competitive Energy Supply",
-      "source_id_hint": "horizon_energy_supply",
-      "candidate_type": "call_page",
-      "confidence": 0.81,
-      "status": "pending_review",
-      "suggested_purposes": [
-        "hydrogen",
-        "geothermal",
-        "subsurface storage",
-        "environmental research",
-        "energy systems"
-      ],
-      "suggested_applicant_types": [
-        "research consortia",
-        "universities",
-        "institutes",
-        "industry partners"
-      ],
-      "suggested_access_route": "consortium",
-      "suggested_scale": "major",
-      "reason_flags": [
-        "trusted_domain",
-        "opportunity_phrase",
-        "deadline_detected",
-        "watch_term_overlap",
-        "child_page"
-      ],
-      "deadline_hint": "Deadline model",
-      "page_hash": "sha256:6d28379e84855e99d96a4bfdb5f8df8e430f292ff068970eacbb1b2f31646338",
       "notes": "",
       "seen_in_latest_run": false
     },
@@ -844,7 +844,7 @@
       "title": "Call for proposals 2026 – CLOSED - Clean Hydrogen Partnership",
       "snippet": "Call for proposals 2026 – CLOSED - Clean Hydrogen Partnership Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility Public",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "source_page",
       "source_hint": "Clean Hydrogen Partnership Call 2026",
       "source_id_hint": "clean_hydrogen_partnership",
@@ -874,7 +874,7 @@
         "watch_term_overlap"
       ],
       "deadline_hint": "Deadline model",
-      "page_hash": "sha256:9802ede73515a6df0604cda5f537aedefc324f15f93df63025e12cdd31d51923",
+      "page_hash": "sha256:e6597c73f4d5708b963cd8a063707fed66e678f88195496a8b260bec07d74214",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -885,7 +885,7 @@
       "title": "Apply for an ERC Grant – Secure Funding for Frontier Research",
       "snippet": "Apply for an ERC Grant – Secure Funding for Frontier Research Skip to main content Search Main navigation Home Apply for a grant Starting Grant Consolidator Grant Advanced Grant Proof of Concept Synergy Grant ERC Plus Grant For Non-European Researchers Panel members Independent observers Additional opportunities Science Journalism Initiative ERC for Ukraine Manage your project Set-up & develop your team Project Repor",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "ERC Advanced Grant",
       "source_id_hint": "erc_advanced",
@@ -914,7 +914,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:d86661600fc684c01238a2ce14ace955d194b9b77ef14c92153f6b8c94782471",
+      "page_hash": "sha256:6beb6b32e28b5ba3645ec581e5bc3b2367b9ec34393d95b571f78f5f2f566c1a",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -925,7 +925,7 @@
       "title": "ERC Advanced Grant - Funding for Established Research Leaders",
       "snippet": "ERC Advanced Grant - Funding for Established Research Leaders Skip to main content Search Main navigation Home Apply for a grant Starting Grant Consolidator Grant Advanced Grant Proof of Concept Synergy Grant ERC Plus Grant For Non-European Researchers Panel members Independent observers Additional opportunities Science Journalism Initiative ERC for Ukraine Manage your project Set-up & develop your team Project Repor",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "ERC Advanced Grant",
       "source_id_hint": "erc_advanced",
@@ -955,7 +955,7 @@
         "child_page"
       ],
       "deadline_hint": "deadline by simply submitting a new version, which will overwrite the old one.",
-      "page_hash": "sha256:337de2c8abc0b2cf820f6cc2b0518a3a3e8b41a76744cfa13baccc0b1db1680d",
+      "page_hash": "sha256:ca453adc775ac4b985b29fb07e137e267bbcd926d6a9e8f88ffa02d5e70b7ea8",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -966,7 +966,7 @@
       "title": "ERC Plus Grant|ERC",
       "snippet": "ERC Plus Grant|ERC Skip to main content Search Main navigation Home Apply for a grant Starting Grant Consolidator Grant Advanced Grant Proof of Concept Synergy Grant ERC Plus Grant For Non-European Researchers Panel members Independent observers Additional opportunities Science Journalism Initiative ERC for Ukraine Manage your project Set-up & develop your team Project Reporting Open Science Ethics guidance Intellect",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "ERC Advanced Grant",
       "source_id_hint": "erc_advanced",
@@ -996,7 +996,7 @@
         "child_page"
       ],
       "deadline_hint": "deadline by simply submitting a new version, which will overwrite the old one.",
-      "page_hash": "sha256:16f14d73be5380eed89c279f1378227ae29e43f8684e324a93cc830fb16b3b81",
+      "page_hash": "sha256:256ca8b8a79d8694166cabc0ea7579dc106f002c206638db360b2d76c747d77e",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -1007,7 +1007,7 @@
       "title": "Horizon Europe: €23.5 million for projects supporting sustainable, secure and competitive energy supply - European Climate, Infrastructure and Environment Executive Agency",
       "snippet": "Horizon Europe: €23.5 million for projects supporting sustainable, secure and competitive energy supply - European Climate, Infrastructure and Environment Executive Agency Skip to main content en Select your language Close bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv latviešu lt lietuvių hu magyar mt Malti nl Nederlands pl pol",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "source_page",
       "source_hint": "Horizon Europe Sustainable, Secure and Competitive Energy Supply",
       "source_id_hint": "horizon_energy_supply",
@@ -1036,7 +1036,7 @@
         "watch_term_overlap"
       ],
       "deadline_hint": "Deadline model",
-      "page_hash": "sha256:1c1b315133f1b712f203ae0d045a6b26ed03dc736befd52018fb1bee5c864792",
+      "page_hash": "sha256:c3fea040199b5c2402774e4873ebbd9c1068c4df55208a4690586b90e1e0b4fa",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -1047,7 +1047,7 @@
       "title": "About Us - Clean Hydrogen Partnership - European Union",
       "snippet": "About Us - Clean Hydrogen Partnership - European Union Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility Public Consul",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "Clean Hydrogen Partnership Call 2026",
       "source_id_hint": "clean_hydrogen_partnership",
@@ -1077,7 +1077,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:4cde0f49ec7a35d05c48bc1cb2c2452d25fb5fd73c7aece74e7624a3f64a60ab",
+      "page_hash": "sha256:84bea0726a96e10bd0864be067a8a3f81b9a3cd3090c979e516b2256cb7003f6",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -1119,7 +1119,7 @@
       "deadline_hint": null,
       "page_hash": "sha256:16447fb7747b6e6d298f5dfab19c9bd5c04bac215d5cffbc83f66d56ffee73b0",
       "notes": "",
-      "seen_in_latest_run": true
+      "seen_in_latest_run": false
     },
     {
       "id": "cand_erc_advanced_https_erc_europa_eu_apply_grant_erc_ukraine",
@@ -1204,9 +1204,9 @@
       "url": "https://www.clean-hydrogen.europa.eu/get-involved_en",
       "domain": "clean-hydrogen.europa.eu",
       "title": "Get involved - Clean Hydrogen Partnership - European Union",
-      "snippet": "Get involved - Clean Hydrogen Partnership - European Union Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility The Europ",
+      "snippet": "Get involved - Clean Hydrogen Partnership - European Union Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility Public Co",
       "first_seen": "2026-09-14T10:46:48+00:00",
-      "last_seen": "2026-10-13T12:48:32+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "Clean Hydrogen Partnership Call 2026",
       "source_id_hint": "clean_hydrogen_partnership",
@@ -1236,9 +1236,9 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:5d9d9258ff71be9f2278fbc786a60da752255b375c135563f12820d14f7740be",
+      "page_hash": "sha256:abe6f0e380b0c7eff453ba42d0dbb3f5a82963a8cbcc3fc6999caee6285f528a",
       "notes": "",
-      "seen_in_latest_run": false
+      "seen_in_latest_run": true
     },
     {
       "id": "cand_clean_hydrogen_partnership_https_www_clean_hydrogen_europa_eu_index_en",
@@ -1247,7 +1247,7 @@
       "title": "Homepage - Clean Hydrogen Partnership - European Union",
       "snippet": "Homepage - Clean Hydrogen Partnership - European Union Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility Public Consul",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "Clean Hydrogen Partnership Call 2026",
       "source_id_hint": "clean_hydrogen_partnership",
@@ -1277,7 +1277,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:03c06dfdd301efe3029815243fdb4898d9445d702c86ef470b2c05a8434c4ac4",
+      "page_hash": "sha256:48e29d857367e893e384d5c6b9842f032b794e381bc17570babb46afb1d56e4d",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -1320,7 +1320,7 @@
       "deadline_hint": null,
       "page_hash": "sha256:6d282fd3c5b64860b9e75ee88566a602b62d05d48a3eaab606705f22a659bc58",
       "notes": "",
-      "seen_in_latest_run": true
+      "seen_in_latest_run": false
     },
     {
       "id": "cand_clean_hydrogen_partnership_https_www_clean_hydrogen_europa_eu_about_us_mission_objectives_en",
@@ -1361,7 +1361,7 @@
       "deadline_hint": null,
       "page_hash": "sha256:206b0531a47df8899a4a063908d78b91252b0aec7a43c9b0e1062e31664b1129",
       "notes": "",
-      "seen_in_latest_run": true
+      "seen_in_latest_run": false
     },
     {
       "id": "cand_clean_hydrogen_partnership_https_www_clean_hydrogen_europa_eu_about_us_organisation_en",
@@ -1370,7 +1370,7 @@
       "title": "Organisation - Clean Hydrogen Partnership - European Union",
       "snippet": "Organisation - Clean Hydrogen Partnership - European Union Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility Public Co",
       "first_seen": "2026-04-24T07:16:40+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "Clean Hydrogen Partnership Call 2026",
       "source_id_hint": "clean_hydrogen_partnership",
@@ -1400,7 +1400,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:66d125810f16368aacc6643b589ecb303b25f54667b93b9e62d3a25fd1f8f024",
+      "page_hash": "sha256:bb4669f66b4f7390360bb436db79f4e542b75a7801a6c0c29a3036692a79b708",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -1411,7 +1411,7 @@
       "title": "Our Story - Clean Hydrogen Partnership - European Union",
       "snippet": "Our Story - Clean Hydrogen Partnership - European Union Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility Public Consu",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "Clean Hydrogen Partnership Call 2026",
       "source_id_hint": "clean_hydrogen_partnership",
@@ -1441,7 +1441,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:9e9d7ea1ee497c2da6306aff5c32381465c885a9226ffe1b65ad69cbec65325f",
+      "page_hash": "sha256:359565d5e00afdae8fa250c993560fc997308160fa76a57580210cec251e5f5a",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -1450,9 +1450,9 @@
       "url": "https://www.clean-hydrogen.europa.eu/projects-dashboard/our-success-stories_en",
       "domain": "clean-hydrogen.europa.eu",
       "title": "Our Success Stories - Clean Hydrogen Partnership",
-      "snippet": "Our Success Stories - Clean Hydrogen Partnership Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility The European Hydrog",
+      "snippet": "Our Success Stories - Clean Hydrogen Partnership Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility Public Consultation",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-11-04T13:06:12+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "Clean Hydrogen Partnership Call 2026",
       "source_id_hint": "clean_hydrogen_partnership",
@@ -1482,9 +1482,9 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:fe0b95d831c21e5b50acc6b1a3f45227dac48b5c6bd6d3e62c6ca6d82847f71a",
+      "page_hash": "sha256:211ab8642ff415f4c11ae4d3cc41044204ee1cf22f987c1895469cf7dd56e443",
       "notes": "",
-      "seen_in_latest_run": false
+      "seen_in_latest_run": true
     },
     {
       "id": "cand_clean_hydrogen_partnership_https_www_clean_hydrogen_europa_eu_about_us_privacy_policy_en",
@@ -1525,7 +1525,7 @@
       "deadline_hint": null,
       "page_hash": "sha256:feb9fbad7448d7b77e97d81c31d360986f90f72773bec4d0678cb073b8a5afb8",
       "notes": "",
-      "seen_in_latest_run": true
+      "seen_in_latest_run": false
     },
     {
       "id": "cand_clean_hydrogen_partnership_https_www_clean_hydrogen_europa_eu_projects_dashboard_project_factsheets_en",
@@ -1616,7 +1616,7 @@
       "title": "Projects dashboard - Clean Hydrogen Partnership - European Union",
       "snippet": "Projects dashboard - Clean Hydrogen Partnership - European Union Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility Pub",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "Clean Hydrogen Partnership Call 2026",
       "source_id_hint": "clean_hydrogen_partnership",
@@ -1646,7 +1646,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:aebaa32bc47e216d86e8b4ff14dea617f5db4980743ad7d14eb2864cc8f79d16",
+      "page_hash": "sha256:200b07b19f2f2a5f8c4deec6d118f52a7b0ce6d8b7c563f9fa2cb4ccd2e004c2",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -1698,7 +1698,7 @@
       "title": "Reach us - Clean Hydrogen Partnership - European Union",
       "snippet": "Reach us - Clean Hydrogen Partnership - European Union Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility Public Consul",
       "first_seen": "2026-04-30T07:44:04+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "Clean Hydrogen Partnership Call 2026",
       "source_id_hint": "clean_hydrogen_partnership",
@@ -1728,7 +1728,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:b8a9cc3fc032add48e99a0de9638e130feba7cc67f83b00e07099f03cda0aa65",
+      "page_hash": "sha256:0b297d8465601873f499f22a84e2fb7fad2e402c8f40065c166186033b0f22b3",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -1739,7 +1739,7 @@
       "title": "Who we are - Clean Hydrogen Partnership - European Union",
       "snippet": "Who we are - Clean Hydrogen Partnership - European Union Skip to main content European Partnership Search Search Menu Close Menu Back Previous items Next items Home About Us Who We Are Our Story Mission & Objectives Governance Vacancies Key documents Contact Privacy Policy See all Projects Projects repository Project updates Success Stories Project factsheets See all Get involved Hydrogen Valleys Facility Public Cons",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "Clean Hydrogen Partnership Call 2026",
       "source_id_hint": "clean_hydrogen_partnership",
@@ -1769,7 +1769,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:c63189f4b1f11f0fa3d52b2c861ba3c2b5443f82911f64591c14114f2d6acc4c",
+      "page_hash": "sha256:92580ba2b32b679fd7d0f8a4fdf37a4f9465d1a6cc656007750e75ce87822809",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -1780,7 +1780,7 @@
       "title": "Consolidator Grant|ERC",
       "snippet": "Consolidator Grant|ERC Skip to main content Search Main navigation Home Apply for a grant Starting Grant Consolidator Grant Advanced Grant Proof of Concept Synergy Grant ERC Plus Grant For Non-European Researchers Panel members Independent observers Additional opportunities Science Journalism Initiative ERC for Ukraine Manage your project Set-up & develop your team Project Reporting Open Science Ethics guidance Intel",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "ERC Advanced Grant",
       "source_id_hint": "erc_advanced",
@@ -1809,7 +1809,7 @@
         "child_page"
       ],
       "deadline_hint": "deadline by simply submitting a new version, which will overwrite the old one.",
-      "page_hash": "sha256:1e8193e64dd0804466903eed4fd5a3fb1d836592c174a87f797dccac42739d14",
+      "page_hash": "sha256:6b0d52059f392dfe1902074b964e51ff348deb6cba5e38ac00ff28bea2d85064",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -2100,7 +2100,7 @@
       "title": "Doctoral researcher (f_m_x) – Seismic hazard and climate change: tectonics, hydrological loading and earthquake triggering: GFZ",
       "snippet": "Doctoral researcher (f_m_x) – Seismic hazard and climate change: tectonics, hydrological loading and earthquake triggering: GFZ springe zum Hauptmenü springe zum Brotkrumen-Menü springe zum Hauptinhalt springe zum Seitenleisteninhalt springe zum Fußbereich GFZ Helmholtz-Zentrum für Geoforschung zur Suchseite Über uns Organisation Struktur Organigramm Zahlen und Fakten Geschichte Profil des GFZ Unsere Werte Gute wisse",
       "first_seen": "2026-12-04T06:05:26+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "GFZ Scientific Jobs Board",
       "source_id_hint": "gfz_jobs_board",
@@ -2129,7 +2129,7 @@
         "child_page"
       ],
       "deadline_hint": "deadline Apply",
-      "page_hash": "sha256:b4e182a4cf590349a6ebdeca4cf9199ff04357e5c7cd578a41169ceb2e19a75d",
+      "page_hash": "sha256:8315b1e0c44733861923da9bb81b07bb980da57d97b0b8e024390e42d68d7ca4",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -2140,7 +2140,7 @@
       "title": "ERC Proof of Concept Grant: Bridging Research and Innovation",
       "snippet": "ERC Proof of Concept Grant: Bridging Research and Innovation Skip to main content Search Main navigation Home Apply for a grant Starting Grant Consolidator Grant Advanced Grant Proof of Concept Synergy Grant ERC Plus Grant For Non-European Researchers Panel members Independent observers Additional opportunities Science Journalism Initiative ERC for Ukraine Manage your project Set-up & develop your team Project Report",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "ERC Advanced Grant",
       "source_id_hint": "erc_advanced",
@@ -2169,7 +2169,7 @@
         "child_page"
       ],
       "deadline_hint": "deadline of the chosen call.",
-      "page_hash": "sha256:9102c8a95deb09e9866fd14bafb043952023eeb9d457aa5cb84fc64165d5513a",
+      "page_hash": "sha256:a81af001aeeec2cd8088988da7572fa72c9d1e28d6c17734d1f4e64c38d8baae",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -2180,7 +2180,7 @@
       "title": "ERC Starting Grant - Funding Opportunities for Early-Career Researchers",
       "snippet": "ERC Starting Grant - Funding Opportunities for Early-Career Researchers Skip to main content Search Main navigation Home Apply for a grant Starting Grant Consolidator Grant Advanced Grant Proof of Concept Synergy Grant ERC Plus Grant For Non-European Researchers Panel members Independent observers Additional opportunities Science Journalism Initiative ERC for Ukraine Manage your project Set-up & develop your team Pro",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "ERC Advanced Grant",
       "source_id_hint": "erc_advanced",
@@ -2209,7 +2209,7 @@
         "child_page"
       ],
       "deadline_hint": "deadline by simply submitting a new version, which will overwrite the old one.",
-      "page_hash": "sha256:d27e3cf907bd44d8f3789a9ec05809b654f7e3d49dccbb4f197b44d14e3be67d",
+      "page_hash": "sha256:554d0df7de850aeb3f3caa93404de6ae1bfd74711b6689f76cf5f99b77d108c0",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -2220,7 +2220,7 @@
       "title": "ERC Synergy Grant: Collaborative Research Funding Opportunities",
       "snippet": "ERC Synergy Grant: Collaborative Research Funding Opportunities Skip to main content Search Main navigation Home Apply for a grant Starting Grant Consolidator Grant Advanced Grant Proof of Concept Synergy Grant ERC Plus Grant For Non-European Researchers Panel members Independent observers Additional opportunities Science Journalism Initiative ERC for Ukraine Manage your project Set-up & develop your team Project Rep",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "ERC Advanced Grant",
       "source_id_hint": "erc_advanced",
@@ -2249,7 +2249,7 @@
         "child_page"
       ],
       "deadline_hint": "deadline: The ERC checks whether your proposal meets the call’s eligibility criteria",
-      "page_hash": "sha256:8b67155c6e42415869482ccdbbcd70552d75430df519b9a110459a9949c5295d",
+      "page_hash": "sha256:29d5d92af2523cf895ef206babff83ebad4e5b9c859399a1ac4de4f82630b79c",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -2900,7 +2900,7 @@
       "title": "ERC Advanced Grant - Funding for Established Research Leaders",
       "snippet": "ERC Advanced Grant - Funding for Established Research Leaders Skip to main content Search Main navigation Home Apply for a grant Starting Grant Consolidator Grant Advanced Grant Proof of Concept Synergy Grant ERC Plus Grant For Non-European Researchers Panel members Independent observers Additional opportunities Science Journalism Initiative ERC for Ukraine Manage your project Set-up & develop your team Project Repor",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "source_page",
       "source_hint": "ERC Advanced Grant",
       "source_id_hint": "erc_advanced",
@@ -2929,7 +2929,7 @@
         "watch_term_overlap"
       ],
       "deadline_hint": "deadline by simply submitting a new version, which will overwrite the old one.",
-      "page_hash": "sha256:337de2c8abc0b2cf820f6cc2b0518a3a3e8b41a76744cfa13baccc0b1db1680d",
+      "page_hash": "sha256:ca453adc775ac4b985b29fb07e137e267bbcd926d6a9e8f88ffa02d5e70b7ea8",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -2980,7 +2980,7 @@
       "title": "All Funding Programmes | DFG",
       "snippet": "All Funding Programmes | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Statutory Bodie",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -3009,7 +3009,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:5091c510c7b1bb8f8229d6fa4d891eb49c7a69d77dfda2c4c44eae383f5235d3",
+      "page_hash": "sha256:e017d0f2c5681ecbbe237dc9afab4f404bc451959db82a929ed8c4675208041b",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -3020,7 +3020,7 @@
       "title": "Alliance of Science Organisations in Germany | DFG",
       "snippet": "Alliance of Science Organisations in Germany | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in G",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -3049,7 +3049,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:dbb6476bb5394bf7a43a8b4d442ed8e8602f88a106dce52be07d21548642c5e2",
+      "page_hash": "sha256:2f1d4640dc214377e50e3a0869099bfea116f8774643b4b6f2479f02767c58d8",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -3098,7 +3098,7 @@
       "title": "European Research Policy | DFG",
       "snippet": "European Research Policy | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Statutory Bod",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -3127,7 +3127,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:39d31a4e7e1bc367b8885428c132d92c3c02c97cb82cac277fecc0db08f93d1e",
+      "page_hash": "sha256:196822663afcc56e8073826071a4cce595f7711dafe4fe09504ab5c344e6e1ee",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -3138,7 +3138,7 @@
       "title": "FAQ – Frequently Asked Questions | DFG",
       "snippet": "FAQ – Frequently Asked Questions | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Statu",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -3167,7 +3167,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:d2f23334d270ca9adfccaa74707c8548b4445c0810425ecef35dd023335d337f",
+      "page_hash": "sha256:bb34c3b84db4eb75ddc3eadce16e097af7bbfe49dd0467b2493f22da7dc71f93",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -3178,7 +3178,7 @@
       "title": "Funding Opportunities | DFG",
       "snippet": "Funding Opportunities | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Statutory Bodies",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -3207,7 +3207,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:31e3f3f9c40986237f3c805138cdb7e38fbe2291636b226c7112f023dba71aee",
+      "page_hash": "sha256:88e4bc790fed436d4f8f99d71e7ff69e49f2a7ba71a56f9c1af5eaf738e277cb",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -3218,7 +3218,7 @@
       "title": "Funding | DFG",
       "snippet": "Funding | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Statutory Bodies ﻿ Close menu ",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -3247,7 +3247,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:394e2efbb2489f22512bea85809b33f744b0a6d7da4a5183e764f891041af5a0",
+      "page_hash": "sha256:c21c0179ff836289b9ac0a92d36855881c91d8552ef7b72ed4c78f4aeeecaf85",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -3258,7 +3258,7 @@
       "title": "How the DFG Supports Research Careers | DFG",
       "snippet": "How the DFG Supports Research Careers | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany ",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -3287,7 +3287,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:dcf21d2eaa27c748df4aeb72603eee092410831409a7869703193b72602e2e3a",
+      "page_hash": "sha256:58b397edfe90dd8c3d825250a7bd8d59e78d51a9c8d0e5bd56d07690df0e5e24",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -3329,7 +3329,7 @@
       "deadline_hint": null,
       "page_hash": "sha256:7fa8df968b87f42e87e0039340660439e3d5e09fe6cc3ba250b17bf8adb2376d",
       "notes": "",
-      "seen_in_latest_run": true
+      "seen_in_latest_run": false
     },
     {
       "id": "cand_dfg_research_grants_https_www_dfg_de_en_research_funding_funding_opportunities_calls_for_proposals",
@@ -3338,7 +3338,7 @@
       "title": "Information for Researchers: Calls for Proposals | DFG",
       "snippet": "Information for Researchers: Calls for Proposals | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations ",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -3417,7 +3417,7 @@
       "title": "Programme Contacts | DFG",
       "snippet": "Programme Contacts | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Statutory Bodies ﻿ ",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -3446,7 +3446,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:534a4701c2647357d89726c97d83368a10ddedc329d7fc120657e3cfe608d3c8",
+      "page_hash": "sha256:9e2e52174b1fe8855f4cc814277e5d1de9d1aa7942a4d0a1c9f61d1de87cca12",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -3497,7 +3497,7 @@
       "title": "Science Journalism Initiative - ERC",
       "snippet": "Science Journalism Initiative - ERC Skip to main content Search Main navigation Home Apply for a grant Starting Grant Consolidator Grant Advanced Grant Proof of Concept Synergy Grant ERC Plus Grant For Non-European Researchers Panel members Independent observers Additional opportunities Science Journalism Initiative ERC for Ukraine Manage your project Set-up & develop your team Project Reporting Open Science Ethics g",
       "first_seen": "2026-06-17T10:11:44+00:00",
-      "last_seen": "2026-12-02T00:00:04+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "ERC Advanced Grant",
       "source_id_hint": "erc_advanced",
@@ -3526,9 +3526,9 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:b891ddbf2ad5069684eb74ae1e9fdc40a8cefdabe94085af822b2217f0192d95",
+      "page_hash": "sha256:207993c13b73927fda0a939f6752d96c85f9f58488795061dcb09c95caac019b",
       "notes": "",
-      "seen_in_latest_run": false
+      "seen_in_latest_run": true
     },
     {
       "id": "cand_dfg_research_grants_https_www_dfg_de_en_research_funding_funding_opportunities_prizes",
@@ -3537,7 +3537,7 @@
       "title": "Scientific Prizes | DFG",
       "snippet": "Scientific Prizes | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Statutory Bodies ﻿ C",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -3577,7 +3577,7 @@
       "title": "Your Career at the DFG Head Office | DFG",
       "snippet": "Your Career at the DFG Head Office | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Sta",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -3606,7 +3606,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:f28a5e1cc0e42fbb9edb311712cfb6ddbc94048917bb4877b155fb8bcbf2bf99",
+      "page_hash": "sha256:3f301bf462457d962543fbba1d6c0290b2000e7b9d7bb99f5d1706d6fd320793",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -3927,7 +3927,7 @@
       "title": "ERC Grants for Non-European Researchers: Opportunities in Europe",
       "snippet": "ERC Grants for Non-European Researchers: Opportunities in Europe Skip to main content Search Main navigation Home Apply for a grant Starting Grant Consolidator Grant Advanced Grant Proof of Concept Synergy Grant ERC Plus Grant For Non-European Researchers Panel members Independent observers Additional opportunities Science Journalism Initiative ERC for Ukraine Manage your project Set-up & develop your team Project Re",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "ERC Advanced Grant",
       "source_id_hint": "erc_advanced",
@@ -3955,7 +3955,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:6ca2cbe744de1831965aabbea44a957b705eddca7ef596ed469aa29458e59dd1",
+      "page_hash": "sha256:795daeda54307f9cf6e12377e8daf61bd1f3d0103ce9e9aa4d7944c823f9bfcc",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -4081,7 +4081,7 @@
       "title": "Job Offers: GFZ",
       "snippet": "Job Offers: GFZ skip to main navigation skip to breadcrumbs navigation skip to main content skip to sidebar content skip to footer content GFZ Helmholtz Centre for Geosciences go to search page About us Organisation Structure Organisation chart Facts and Figures History GFZ Profile Our Values Good Scientific Practice Global Network Sustainability at GFZ Prizes and Awards GFZ Friends Directions and Locations Research ",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "GFZ Scientific Jobs Board",
       "source_id_hint": "gfz_jobs_board",
@@ -4109,7 +4109,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:bc27493a6935f96d4b8e713b64d797a86dc531f80cb6a998addbc10cb08e6e2e",
+      "page_hash": "sha256:14eddb790e205d336ec792f8accba6ca379c637f9ec6263d4d99e112039faa06",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -4159,7 +4159,7 @@
       "title": "Panel Members | ERC",
       "snippet": "Panel Members | ERC Skip to main content Search Main navigation Home Apply for a grant Starting Grant Consolidator Grant Advanced Grant Proof of Concept Synergy Grant ERC Plus Grant For Non-European Researchers Panel members Independent observers Additional opportunities Science Journalism Initiative ERC for Ukraine Manage your project Set-up & develop your team Project Reporting Open Science Ethics guidance Intellec",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "ERC Advanced Grant",
       "source_id_hint": "erc_advanced",
@@ -4187,7 +4187,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:b4968f3a070e05f4fd7b8e1603534e85e419e20924bcc1aa5536742a7b792f5f",
+      "page_hash": "sha256:6996e7b32e939a33712124a24081ccff65e1df1e62833d0c03dc198c4739d6c8",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -4588,7 +4588,7 @@
       "title": "Research scientist (f_m_x) - Seismology: GFZ",
       "snippet": "Research scientist (f_m_x) - Seismology: GFZ springe zum Hauptmenü springe zum Brotkrumen-Menü springe zum Hauptinhalt springe zum Seitenleisteninhalt springe zum Fußbereich GFZ Helmholtz-Zentrum für Geoforschung zur Suchseite Über uns Organisation Struktur Organigramm Zahlen und Fakten Geschichte Profil des GFZ Unsere Werte Gute wissenschaftliche Praxis Internationale Zusammenarbeit Nachhaltigkeit am GFZ Preise und ",
       "first_seen": "2026-11-24T15:59:46+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "GFZ Scientific Jobs Board",
       "source_id_hint": "gfz_jobs_board",
@@ -4616,7 +4616,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:b3e909bc5edc78411dcec656f226a886810d06d86fd5cb1a629a88abe3c5e0f6",
+      "page_hash": "sha256:78079a4cfa537173c87a28a8f348528c5dd99d33e3f3a55d4d8656393dada998",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -4627,7 +4627,7 @@
       "title": "Research scientist (f_m_x) – Geothermal Reservoir Stimulation: GFZ",
       "snippet": "Research scientist (f_m_x) – Geothermal Reservoir Stimulation: GFZ springe zum Hauptmenü springe zum Brotkrumen-Menü springe zum Hauptinhalt springe zum Seitenleisteninhalt springe zum Fußbereich GFZ Helmholtz-Zentrum für Geoforschung zur Suchseite Über uns Organisation Struktur Organigramm Zahlen und Fakten Geschichte Profil des GFZ Unsere Werte Gute wissenschaftliche Praxis Internationale Zusammenarbeit Nachhaltigk",
       "first_seen": "2026-11-18T14:16:13+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "GFZ Scientific Jobs Board",
       "source_id_hint": "gfz_jobs_board",
@@ -4655,7 +4655,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:b39a88338cf3fa381124ab1ab95688b9ad6ac4fae4cd37929b1d46185e7de0c0",
+      "page_hash": "sha256:8b8fea5ddce4c7a51ac03f5d40739766239e34bf1689e50d0b6b5641552e2361",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -4666,7 +4666,7 @@
       "title": "ResearchInfrastructure@GFZ | Regionale Observatorien",
       "snippet": "ResearchInfrastructure@GFZ | Regionale Observatorien GFZ-Startseite Englisch ResearchInfrastructure@GFZ ÜBERSICHT Suchfilter Filter löschen Kategorien Regionale Observatorien Datensysteme Organisationseinheiten GFZ Department 1 Geodäsie Sektion 1.2 Globales Geomonitoring und Schwerefeld Sektion 1.4 Fernerkundung und Geoinformatik Department 2 Geophysik Sektion 2.1 Erdbeben- und Vulkanphysik Sektion 2.2 Geophysikalisc",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "GFZ Scientific Jobs Board",
       "source_id_hint": "gfz_jobs_board",
@@ -4859,7 +4859,7 @@
       "title": "Heisenberg Programme | DFG",
       "snippet": "Heisenberg Programme | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Statutory Bodies ",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "source_page",
       "source_hint": "DFG Heisenberg Programme",
       "source_id_hint": "dfg_heisenberg",
@@ -4886,7 +4886,7 @@
         "watch_term_overlap"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:6f07dff3edcbdbd2d143acb0c3f6e4f45052d09b2990b16b08ab54e7ceca39a2",
+      "page_hash": "sha256:bec8224b957cb6ae6d700105bb276e2b265f8093d111ffaaa26cd5183a2982bb",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -4897,7 +4897,7 @@
       "title": "Individual Research Grants | DFG",
       "snippet": "Individual Research Grants | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Statutory B",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "source_page",
       "source_hint": "DFG Individual Research Grants",
       "source_id_hint": "dfg_research_grants",
@@ -4925,7 +4925,7 @@
         "watch_term_overlap"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:6841d216449d666814769573015a00219cad4d7f25b4a207b3d348a6ed67f142",
+      "page_hash": "sha256:d8294124a857c20889f9e77813e8494fcb90645f3f4c74b9e1757aa027471ef0",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -4973,7 +4973,7 @@
       "title": "Reinhart Koselleck Projects | DFG",
       "snippet": "Reinhart Koselleck Projects | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Statutory ",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "source_page",
       "source_hint": "DFG Reinhart Koselleck Projects",
       "source_id_hint": "dfg_reinhart_koselleck",
@@ -5001,7 +5001,7 @@
         "watch_term_overlap"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:23fd7f48db978d73ed9ec79980d2e42096c24d673b365ea6db92f363912ede99",
+      "page_hash": "sha256:1b02220ec880ca44cbc63d6f80ddd0faecdb50d8eba5cd78fad724332a63832a",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -5012,7 +5012,7 @@
       "title": "Scientific Networks | DFG",
       "snippet": "Scientific Networks | DFG Open menu Close menu Search Close search Search text Search FAQ - Frequently asked questions ﻿ About Us Close menu Back About Us About the DFG ﻿ Close menu Back About the DFG What is the DFG? Statutes History Annual Report Key Figures Portal GEPRIS GERiT RIsources Elan Press Contact DE bluesky mastodon instagram linkedIn youtube Alliance of Science Organisations in Germany Statutory Bodies ﻿",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "source_page",
       "source_hint": "DFG Scientific Networks",
       "source_id_hint": "dfg_scientific_networks",
@@ -5128,7 +5128,7 @@
       "title": "ResearchInfrastructure@GFZ | Globale Messnetze",
       "snippet": "ResearchInfrastructure@GFZ | Globale Messnetze GFZ-Startseite Englisch ResearchInfrastructure@GFZ ÜBERSICHT Suchfilter Filter löschen Kategorien Globale Messnetze Datendienste Datensysteme Ausgewählte Infrastrukturen GEOFON IAG Services MESI MESI Instrumentensysteme Organisationseinheiten GFZ Department 1 Geodäsie Sektion 1.1 Geodätische Weltraumverfahren Sektion 1.2 Globales Geomonitoring und Schwerefeld Department ",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "GFZ Scientific Jobs Board",
       "source_id_hint": "gfz_jobs_board",
@@ -5206,7 +5206,7 @@
       "title": "ResearchInfrastructure@GFZ | Satellitensysteme",
       "snippet": "ResearchInfrastructure@GFZ | Satellitensysteme GFZ-Startseite Englisch ResearchInfrastructure@GFZ ÜBERSICHT Suchfilter Filter löschen Kategorien Satellitensysteme Datendienste Datensysteme MESI MESI Datensysteme MESI Instrumentensysteme Organisationseinheiten GFZ Department 1 Geodäsie Sektion 1.1 Geodätische Weltraumverfahren Sektion 1.2 Globales Geomonitoring und Schwerefeld Sektion 1.4 Fernerkundung und Geoinformat",
       "first_seen": "2026-04-22T15:28:19+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "GFZ Scientific Jobs Board",
       "source_id_hint": "gfz_jobs_board",
@@ -5245,7 +5245,7 @@
       "title": "Stellenangebote: GFZ",
       "snippet": "Stellenangebote: GFZ springe zum Hauptmenü springe zum Brotkrumen-Menü springe zum Hauptinhalt springe zum Seitenleisteninhalt springe zum Fußbereich GFZ Helmholtz-Zentrum für Geoforschung zur Suchseite Über uns Organisation Struktur Organigramm Zahlen und Fakten Geschichte Profil des GFZ Unsere Werte Gute wissenschaftliche Praxis Internationale Zusammenarbeit Nachhaltigkeit am GFZ Preise und Auszeichnungen GFZ Förde",
       "first_seen": "2026-05-07T08:04:31+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "GFZ Klaus Töpfer Sustainability Fellowship",
       "source_id_hint": "gfz_klaus_toepfer",
@@ -5272,7 +5272,7 @@
         "child_page"
       ],
       "deadline_hint": null,
-      "page_hash": "sha256:c25878f6892020a6790801703d4b50162f54ef6b0af0d4a1aeb20b9b0a24d992",
+      "page_hash": "sha256:f8e8cc1a8db76390d96be3d0ae96f36d9363430b932b656ba003cf0f73f6dbd5",
       "notes": "",
       "seen_in_latest_run": true
     },
@@ -5359,7 +5359,7 @@
       "title": "GFZ Klaus Töpfer Sustainability Fellowship",
       "snippet": "�PNG \u001a \u0000\u0000\u0000 IHDR\u0000\u0000\u0004\u0016\u0000\u0000\u0002\u001a\b\u0006\u0000\u0000\u0000�0��\u0000\u0000\u0000\u0001sRGB\u0000�� �\u0000\u0000\u0000\u0004gAMA\u0000\u0000�� �a\u0005\u0000\u0000\u0000 pHYs\u0000\u0000\u0012t\u0000\u0000\u0012t\u0001�f x\u0000\u0000��IDATx^��w|$G���OuO�(﮴y�9'l��x�x&\u0007s\u0018\u001b� �p`r� p\u00180ƀ 6\u0007G��#�;8� \u0007\u0018c���:l\u000eZe�h���~��H3\u001ai%��������^�����g$�y��q�9DDDDDDDDf��/\u0010\u0011\u0011\u0011\u0011\u0011\u0011\u0011�.%\u0016DDDDDDDd֔X\u0010\u0011\u0011\u0011\u0011\u0011\u0011�YSbADDDDDDDfM�\u0005\u0011\u0011\u0011\u0011\u0011\u0011\u0011�5%\u0016DDDDDDDd֔X\u0010\u0011\u0011\u0011\u0011\u0011\u0011�YSbADDDDDDDfM�\u0005\u0011\u0011\u0011\u0011\u0011\u0011\u0011�5%\u0016DDDDDDDd֔X\u0010\u0011\u0011\u0011\u0011\u0011\u0011�YSbADDDDDDDfM�\u0005\u0011\u0011\u0011\u0011\u0011\u0011\u0011�5%\u0016DDDDDDDd֔X\u0010\u0011\u0011\u0011\u0011\u0011\u0011�YSbADDDDDDDfM�\u0005\u0011\u0011\u0011\u0011\u0011\u0011\u0011�5%\u0016DDDDDDDd֔X\u0010\u0011\u0011\u0011\u0011\u0011\u0011�YSbADDDD",
       "first_seen": "2026-11-11T12:48:39+00:00",
-      "last_seen": "2026-12-07T17:15:05+00:00",
+      "last_seen": "2026-12-08T16:53:41+00:00",
       "discovered_via": "child_link",
       "source_hint": "GFZ Klaus Töpfer Sustainability Fellowship",
       "source_id_hint": "gfz_klaus_toepfer",
