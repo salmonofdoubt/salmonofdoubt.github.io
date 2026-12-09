@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:42:40+00:00",
+  "generated_at": "2026-12-09T19:24:50+00:00",
   "schema_version": "1.0.0",
   "job_count": 5,
   "jobs": [
@@ -10,10 +10,10 @@
       "frequency": "hourly",
       "public": true,
       "maturity": "Monitor",
-      "status": "offline",
-      "message": "Data is older than the accepted stale window.",
-      "last_success_at": "2026-12-08T17:09:28+00:00",
-      "data_age_hours": 12.55,
+      "status": "fresh",
+      "message": "Data is within the expected freshness window.",
+      "last_success_at": "2026-12-09T19:24:50+00:00",
+      "data_age_hours": 0.0,
       "landing_page": "demos/ietm/",
       "files": [
         {
@@ -27,7 +27,7 @@
           "path": "demos/ietm/data/storage-flexibility.json",
           "exists": true,
           "parse_ok": true,
-          "timestamp": "2026-12-08T17:09:28+00:00",
+          "timestamp": "2026-12-09T19:24:50+00:00",
           "message": "ok"
         },
         {
@@ -49,22 +49,22 @@
       "maturity": "Monitor",
       "status": "fresh",
       "message": "Data is within the expected freshness window.",
-      "last_success_at": "2026-12-08T17:05:55+00:00",
-      "data_age_hours": 12.61,
+      "last_success_at": "2026-12-09T19:19:33+00:00",
+      "data_age_hours": 0.09,
       "landing_page": "demos/urbanforest/",
       "files": [
         {
           "path": "demos/urbanforest/news/data/news.json",
           "exists": true,
           "parse_ok": true,
-          "timestamp": "2026-12-08T17:05:55.168036+00:00",
+          "timestamp": "2026-12-09T19:19:33.669197+00:00",
           "message": "ok"
         },
         {
           "path": "demos/urbanforest/news/data/validation.json",
           "exists": true,
           "parse_ok": true,
-          "timestamp": "2026-12-08T17:05:55.302279+00:00",
+          "timestamp": "2026-12-09T19:19:33.831826+00:00",
           "message": "ok"
         }
       ],
@@ -79,15 +79,15 @@
       "maturity": "Monitor",
       "status": "fresh",
       "message": "Data is within the expected freshness window.",
-      "last_success_at": "2026-12-08T16:45:58+00:00",
-      "data_age_hours": 12.95,
+      "last_success_at": "2026-12-09T18:59:43+00:00",
+      "data_age_hours": 0.42,
       "landing_page": "demos/ndrt/",
       "files": [
         {
           "path": "demos/ndrt/news/data/news.json",
           "exists": true,
           "parse_ok": true,
-          "timestamp": "2026-12-08T16:45:58.662759+00:00",
+          "timestamp": "2026-12-09T18:59:43.198578+00:00",
           "message": "ok"
         },
         {
@@ -109,15 +109,15 @@
       "maturity": "Demo",
       "status": "fresh",
       "message": "Data is within the expected freshness window.",
-      "last_success_at": "2026-12-08T16:54:38+00:00",
-      "data_age_hours": 12.8,
+      "last_success_at": "2026-12-09T19:07:11+00:00",
+      "data_age_hours": 0.29,
       "landing_page": "demos/birds/",
       "files": [
         {
           "path": "demos/birds/data/recent-observations.json",
           "exists": true,
           "parse_ok": true,
-          "timestamp": "2026-12-08T16:54:38.959112+00:00",
+          "timestamp": "2026-12-09T19:07:11.501834+00:00",
           "message": "ok"
         },
         {
@@ -140,7 +140,7 @@
       "status": "offline",
       "message": "Data is older than the accepted stale window.",
       "last_success_at": "2026-05-20T15:07:41+00:00",
-      "data_age_hours": 4862.58,
+      "data_age_hours": 4876.29,
       "landing_page": "demos/ilpf/",
       "files": [
         {
