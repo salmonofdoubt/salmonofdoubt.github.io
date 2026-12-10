@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-09T18:59:55.206971+00:00",
-  "latest_generated_at": "2026-12-09T18:59:43.198578+00:00",
+  "generated_at": "2026-12-10T20:56:16.286545+00:00",
+  "latest_generated_at": "2026-12-10T20:56:05.927641+00:00",
   "total_items": 95,
   "total_sources": 30,
-  "sources_active": 20,
-  "sources_checked_no_current_items": 9,
+  "sources_active": 22,
+  "sources_checked_no_current_items": 7,
   "sources_failed": 1,
   "items_by_section": {
     "grants-opportunities": 18,
-    "ireland-catchment-practice": 18,
+    "ireland-catchment-practice": 15,
     "research-papers": 36,
-    "waterbody-evidence-alerts": 23
+    "waterbody-evidence-alerts": 26
   },
   "annotation_coverage": {
     "action_relevance": 95,
     "pressure_categories": 95,
     "local_relevance": 59,
-    "opportunity_fit": 23,
+    "opportunity_fit": 24,
     "research_use_type": 59
   },
   "archive_snapshots": 180,
@@ -32,8 +32,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 2,
-      "discovered_hint_count": 11,
-      "elapsed_ms": 29,
+      "discovered_hint_count": 12,
+      "elapsed_ms": 44,
       "error": null
     },
     {
@@ -47,8 +47,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 53,
-      "elapsed_ms": 46,
+      "discovered_hint_count": 55,
+      "elapsed_ms": 55,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 79,
-      "elapsed_ms": 58,
+      "elapsed_ms": 74,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 73,
-      "elapsed_ms": 53,
+      "elapsed_ms": 66,
       "error": null
     },
     {
@@ -91,9 +91,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 8,
+      "current_item_count": 5,
       "discovered_hint_count": 100,
-      "elapsed_ms": 67,
+      "elapsed_ms": 72,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "http_status": 200,
       "current_item_count": 3,
       "discovered_hint_count": 70,
-      "elapsed_ms": 54,
+      "elapsed_ms": 65,
       "error": null
     },
     {
@@ -122,8 +122,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 59,
-      "elapsed_ms": 48,
+      "discovered_hint_count": 60,
+      "elapsed_ms": 55,
       "error": null
     },
     {
@@ -138,7 +138,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 49,
-      "elapsed_ms": 43,
+      "elapsed_ms": 54,
       "error": null
     },
     {
@@ -152,8 +152,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 3,
-      "discovered_hint_count": 79,
-      "elapsed_ms": 57,
+      "discovered_hint_count": 78,
+      "elapsed_ms": 60,
       "error": null
     },
     {
@@ -168,7 +168,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 95,
-      "elapsed_ms": 836,
+      "elapsed_ms": 724,
       "error": null
     },
     {
@@ -183,7 +183,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 349,
-      "elapsed_ms": 1239,
+      "elapsed_ms": 867,
       "error": null
     },
     {
@@ -198,7 +198,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 48,
-      "elapsed_ms": 42,
+      "elapsed_ms": 56,
       "error": null
     },
     {
@@ -209,11 +209,11 @@
       "scope": "ireland birds ecology",
       "url": "https://news.google.com/rss/search?q=%28wetland%20birds%20OR%20waterbirds%20OR%20waders%20OR%20shorebirds%20OR%20estuary%20birds%20OR%20wintering%20birds%29%20%28Ireland%20OR%20Irish%29%20%28estuary%20OR%20river%20OR%20lagoon%20OR%20wetland%20OR%20saltmarsh%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "checked-no-current-items",
+      "status": "active",
       "http_status": 200,
-      "current_item_count": 0,
-      "discovered_hint_count": 75,
-      "elapsed_ms": 53,
+      "current_item_count": 1,
+      "discovered_hint_count": 76,
+      "elapsed_ms": 61,
       "error": null
     },
     {
@@ -227,8 +227,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 50,
-      "elapsed_ms": 41,
+      "discovered_hint_count": 48,
+      "elapsed_ms": 49,
       "error": null
     },
     {
@@ -239,11 +239,11 @@
       "scope": "ireland invasive ecology",
       "url": "https://news.google.com/rss/search?q=%28invasive%20species%20OR%20invasive%20plant%20OR%20invasive%20aquatic%20OR%20spartina%20OR%20japanese%20knotweed%20OR%20himalayan%20balsam%20OR%20zebra%20mussel%29%20%28river%20OR%20estuary%20OR%20lagoon%20OR%20wetland%20OR%20water%29%20%28Ireland%20OR%20Irish%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "checked-no-current-items",
+      "status": "active",
       "http_status": 200,
-      "current_item_count": 0,
+      "current_item_count": 1,
       "discovered_hint_count": 9,
-      "elapsed_ms": 21,
+      "elapsed_ms": 39,
       "error": null
     },
     {
@@ -258,7 +258,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 25,
-      "elapsed_ms": 28,
+      "elapsed_ms": 43,
       "error": null
     },
     {
@@ -272,8 +272,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 51,
-      "elapsed_ms": 43,
+      "discovered_hint_count": 50,
+      "elapsed_ms": 50,
       "error": null
     },
     {
@@ -286,9 +286,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 2,
-      "discovered_hint_count": 50,
-      "elapsed_ms": 44,
+      "current_item_count": 3,
+      "discovered_hint_count": 49,
+      "elapsed_ms": 59,
       "error": null
     },
     {
@@ -302,8 +302,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 45,
-      "elapsed_ms": 40,
+      "discovered_hint_count": 46,
+      "elapsed_ms": 66,
       "error": null
     },
     {
@@ -318,7 +318,7 @@
       "http_status": 200,
       "current_item_count": 5,
       "discovered_hint_count": 130,
-      "elapsed_ms": 787,
+      "elapsed_ms": 830,
       "error": null
     },
     {
@@ -333,7 +333,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 117,
-      "elapsed_ms": 1665,
+      "elapsed_ms": 1014,
       "error": null
     },
     {
@@ -347,8 +347,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 4,
-      "discovered_hint_count": 224,
-      "elapsed_ms": 303,
+      "discovered_hint_count": 223,
+      "elapsed_ms": 350,
       "error": null
     },
     {
@@ -363,7 +363,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 181,
-      "elapsed_ms": 563,
+      "elapsed_ms": 624,
       "error": null
     },
     {
@@ -378,7 +378,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 426,
-      "elapsed_ms": 850,
+      "elapsed_ms": 801,
       "error": null
     },
     {
@@ -393,7 +393,7 @@
       "http_status": 200,
       "current_item_count": 3,
       "discovered_hint_count": 84,
-      "elapsed_ms": 746,
+      "elapsed_ms": 480,
       "error": null
     },
     {
@@ -408,7 +408,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 38,
-      "elapsed_ms": 1685,
+      "elapsed_ms": 1793,
       "error": null
     },
     {
@@ -420,10 +420,10 @@
       "url": "https://cinea.ec.europa.eu/programmes/life/calls-proposals_en",
       "host": "cinea.ec.europa.eu",
       "status": "failed",
-      "http_status": 429,
+      "http_status": 404,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 546,
+      "elapsed_ms": 149,
       "error": null
     },
     {
@@ -438,7 +438,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 107,
-      "elapsed_ms": 67,
+      "elapsed_ms": 63,
       "error": null
     },
     {
@@ -453,7 +453,7 @@
       "http_status": 200,
       "current_item_count": 13,
       "discovered_hint_count": 94,
-      "elapsed_ms": 1075,
+      "elapsed_ms": 870,
       "error": null
     },
     {
@@ -468,7 +468,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 109,
-      "elapsed_ms": 650,
+      "elapsed_ms": 602,
       "error": null
     }
   ]
