@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_checked_at": "2026-12-09T21:16:27.101Z",
-  "last_consolidated_at": "2026-12-04T14:57:55.706Z",
+  "last_checked_at": "2026-12-10T23:00:23.323Z",
+  "last_consolidated_at": "2026-12-10T23:00:23.323Z",
   "last_question_bank_change_at": "2026-12-04T14:57:55.706Z",
-  "content_fingerprint": "aa5003c287dac5f2a75093859f3b254e23738364833693e7101c93db5042cb6e",
-  "content_changed": false,
+  "content_fingerprint": "9af00336e0afe1fca6a53877edea5dd8d525e8c072d076ede1cb0e7a67689789",
+  "content_changed": true,
   "bank_fingerprint": "79ee6fffa03d819725662e08ebc0a566de02ac427eca287f068628fd7681882d",
   "question_count": 328,
   "question_status": {
@@ -62,9 +62,9 @@
   "uncovered_weeks": [],
   "new_questions_ingested": 0,
   "ingestion_tracking": {
-    "updated_at": "2026-12-09T21:16:27.101Z",
-    "last_automated_check_at": "2026-12-09T21:16:23.994Z",
-    "last_automation_ingest_at": "2026-12-09T21:16:27.026Z",
+    "updated_at": "2026-12-10T23:00:23.323Z",
+    "last_automated_check_at": "2026-12-10T23:00:21.477Z",
+    "last_automation_ingest_at": "2026-12-10T23:00:23.235Z",
     "last_automation_ingested_count": 0,
     "last_automation_added_ids": [],
     "staged_candidate_count": 104,
@@ -564,13 +564,13 @@
       "name": "Get Styled D4B",
       "mode": "fingerprint-only",
       "status": "reachable-shell",
-      "bytes": 255039,
-      "html_fingerprint": "777195cb915ead72a9272454b8f5aee7efb61aa99541b34aba9b5ce5f9e14a86",
+      "bytes": 421824,
+      "html_fingerprint": "37b53e8b6a90a4f8cabd254437be0182d71931884a3ed0f96b08d19465fa3535",
       "assets_checked": 0,
       "assets_total": 0,
       "assets": [],
-      "fingerprint": "a8b7e5ccf6626bfd84c4bb025d9acd44cf1faf69424ff0382114b37f910e1814",
-      "content_changed": false
+      "fingerprint": "bb24652077eb41eac39e82399811d714a397a3668a79bd4042b32eed735e2755",
+      "content_changed": true
     },
     {
       "id": "drive",
