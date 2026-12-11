@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T02:42:04+00:00",
+    "generated_at": "2026-12-11T17:11:47+00:00",
     "schema_version": "transition_pathway_v2",
     "builder": "build_transition_pathway.py",
     "caveat": "This layer separates official annual RES-E, provisional grid-observed evidence, demand-drag scenarios, and capacity-arrival assumptions. It is intended to replace browser-side modelling in the RES-E panel."
@@ -47,29 +47,22 @@
     "status": "available",
     "observed_window": {
       "start_date": "2026-05-12",
-      "end_date": "2026-12-06",
-      "value": 31.9,
+      "end_date": "2026-12-11",
+      "value": 31.7,
       "unit": "%",
       "method": "demand_weighted_observed_daily_history",
-      "sample_count": 205,
+      "sample_count": 206,
       "caveat": "Observed grid renewable-cover proxy from local daily history. This is not official annual RES-E and must not be joined silently to the SEAI series."
     },
     "latest_snapshot": {
-      "datetime": "2026-12-06T02:30:00+00:00",
-      "value": 40.6,
+      "datetime": "2026-12-11T17:00:00+00:00",
+      "value": 4.4,
       "unit": "%",
       "basis": "latest_grid_snapshot",
       "source_label": "Smart Grid Dashboard API",
       "caveat": "Single live/latest grid snapshot. Useful for current status only; not an annual RES-E observation and not suitable as a trajectory point."
     },
     "daily_values": [
-      {
-        "date": "2026-09-04",
-        "captured_at": "2026-09-04T23:23:59+00:00",
-        "value": 33.5,
-        "weight_mw": 4253.0,
-        "estimated_backfill": false
-      },
       {
         "date": "2026-09-05",
         "captured_at": "2026-09-05T23:58:12+00:00",
@@ -692,6 +685,13 @@
         "value": 40.6,
         "weight_mw": 4628.0,
         "estimated_backfill": false
+      },
+      {
+        "date": "2026-12-11",
+        "captured_at": "2026-12-11T17:11:42+00:00",
+        "value": 4.4,
+        "weight_mw": 6779.0,
+        "estimated_backfill": false
       }
     ]
   },
@@ -699,7 +699,7 @@
     "basis": "capacity_register_plus_explicit_delivery_assumptions",
     "caveat": "Expected arrivals use contracted/support-awarded capacity, capacity factors, delivery-confidence settings and explicit delivery profiles. Project raw-line dates are audited but not treated as reliable online dates unless classified separately.",
     "project_count_by_status": {
-      "aggregate_observed": 3,
+      "aggregate_observed": 2,
       "connected": 596,
       "contracted": 413
     },
@@ -707,12 +707,12 @@
       {
         "status": "aggregate_observed",
         "technology": "solar",
-        "capacity_mw": 34.0
+        "capacity_mw": 25.0
       },
       {
         "status": "aggregate_observed",
         "technology": "wind_onshore",
-        "capacity_mw": 2985.5
+        "capacity_mw": 1995.0
       },
       {
         "status": "connected",
@@ -1015,15 +1015,15 @@
         "timing_basis": "generic_year_weak_not_online_date",
         "timing_year": 2026,
         "count": 1,
-        "capacity_mw": 34.0
+        "capacity_mw": 25.0
       },
       {
         "status": "aggregate_observed",
         "technology": "wind_onshore",
         "timing_basis": "generic_year_weak_not_online_date",
         "timing_year": 2026,
-        "count": 2,
-        "capacity_mw": 2985.5
+        "count": 1,
+        "capacity_mw": 1995.0
       },
       {
         "status": "connected",
