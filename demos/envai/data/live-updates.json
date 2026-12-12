@@ -13,6 +13,45 @@
   ],
   "releaseEvents": [
     {
+      "id": "release:boettiger-lab/geo-agent:v5.5.2",
+      "toolId": "glen",
+      "title": "GLEN Geospatial Navigator",
+      "tag": "v5.5.2",
+      "eventDate": "2026-12-12",
+      "eventType": "Official GitHub release",
+      "url": "https://github.com/SchmidtDSE/glen/releases/tag/v5.5.2",
+      "evidence": "https://github.com/SchmidtDSE/glen/releases/tag/v5.5.2",
+      "source": "GitHub release / boettiger-lab/geo-agent",
+      "summary": "A source-dated release from the project’s watched GitHub repository. Features and impact are not independently assessed.",
+      "aiType": "AI-augmented"
+    },
+    {
+      "id": "release:boettiger-lab/geo-agent:v5.5.1",
+      "toolId": "glen",
+      "title": "GLEN Geospatial Navigator",
+      "tag": "v5.5.1",
+      "eventDate": "2026-12-12",
+      "eventType": "Official GitHub release",
+      "url": "https://github.com/SchmidtDSE/glen/releases/tag/v5.5.1",
+      "evidence": "https://github.com/SchmidtDSE/glen/releases/tag/v5.5.1",
+      "source": "GitHub release / boettiger-lab/geo-agent",
+      "summary": "A source-dated release from the project’s watched GitHub repository. Features and impact are not independently assessed.",
+      "aiType": "AI-augmented"
+    },
+    {
+      "id": "release:boettiger-lab/geo-agent:v5.5.0",
+      "toolId": "glen",
+      "title": "GLEN Geospatial Navigator",
+      "tag": "v5.5.0",
+      "eventDate": "2026-12-12",
+      "eventType": "Official GitHub release",
+      "url": "https://github.com/SchmidtDSE/glen/releases/tag/v5.5.0",
+      "evidence": "https://github.com/SchmidtDSE/glen/releases/tag/v5.5.0",
+      "source": "GitHub release / boettiger-lab/geo-agent",
+      "summary": "A source-dated release from the project’s watched GitHub repository. Features and impact are not independently assessed.",
+      "aiType": "AI-augmented"
+    },
+    {
       "id": "release:boettiger-lab/geo-agent:v5.3.0",
       "toolId": "glen",
       "title": "GLEN Geospatial Navigator",
@@ -1389,7 +1428,7 @@
     "floodhub": {
       "url": "https://sites.research.google/floods/l/",
       "state": "retired",
-      "consecutiveMissing": 23,
+      "consecutiveMissing": 24,
       "lastCheckedAt": "2026-12-12",
       "httpStatus": 404,
       "lastReachableAt": null
