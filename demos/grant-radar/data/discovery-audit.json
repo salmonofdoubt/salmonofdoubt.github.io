@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11T21:59:03+00:00",
+  "generated_at": "2026-12-12T20:45:02+00:00",
   "engine": "hub-discovery-2.0",
   "discovery_degraded": false,
   "coverage_warning": null,
   "seed_count": 26,
   "seed_pages_attempted": 26,
-  "seed_pages_failed": 7,
-  "links_seen": 4544,
-  "funding_like_links": 459,
+  "seed_pages_failed": 6,
+  "links_seen": 4637,
+  "funding_like_links": 492,
   "candidate_fetches": 300,
-  "pending_review_count": 115,
+  "pending_review_count": 120,
   "status_counts": {
-    "pending_review": 115,
-    "suppressed_non_actionable": 53,
+    "pending_review": 120,
+    "suppressed_non_actionable": 46,
     "rejected": 3,
     "promoted": 3,
     "suppressed_existing": 10,
@@ -22,10 +22,10 @@
   },
   "candidate_type_counts": {
     "recurring_programme": 60,
-    "funding_call": 87,
+    "funding_call": 93,
     "scholarship": 21,
     "generic_funding_hub": 6,
-    "tender": 20,
+    "tender": 12,
     "unknown": 55
   },
   "seeds": [
@@ -233,10 +233,10 @@
       "id": "geo_horizon_energy_supply_watch",
       "name": "Geo watch: Horizon Europe Sustainable, Secure and Competitive Energy Supply",
       "url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/horizon-europe-eu235-million-projects-supporting-sustainable-secure-and-competitive-energy-supply_en",
-      "status": "fetch_error",
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/horizon-europe-eu235-million-projects-supporting-sustainable-secure-and-competitive-energy-supply_en",
-      "links_seen": 0,
-      "funding_like_links": 0,
+      "status": "ok",
+      "fetch_error": null,
+      "links_seen": 93,
+      "funding_like_links": 33,
       "candidates_fetched": 0
     },
     {
