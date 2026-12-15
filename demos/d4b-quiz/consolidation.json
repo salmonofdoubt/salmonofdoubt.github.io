@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_checked_at": "2026-12-13T21:53:00.763Z",
-  "last_consolidated_at": "2026-12-12T22:24:48.929Z",
+  "last_checked_at": "2026-12-15T02:02:36.182Z",
+  "last_consolidated_at": "2026-12-15T02:02:36.182Z",
   "last_question_bank_change_at": "2026-12-04T14:57:55.706Z",
-  "content_fingerprint": "32262259e19b93e633f31d591780877389b2c6fd6082d15c274fccf97c283cca",
-  "content_changed": false,
+  "content_fingerprint": "41f74875cc0ba699210d9345c54261319ea8e050afc53b196fbf73f1d5039909",
+  "content_changed": true,
   "bank_fingerprint": "79ee6fffa03d819725662e08ebc0a566de02ac427eca287f068628fd7681882d",
   "question_count": 328,
   "question_status": {
@@ -62,9 +62,9 @@
   "uncovered_weeks": [],
   "new_questions_ingested": 0,
   "ingestion_tracking": {
-    "updated_at": "2026-12-13T21:53:00.763Z",
-    "last_automated_check_at": "2026-12-13T21:52:57.786Z",
-    "last_automation_ingest_at": "2026-12-13T21:53:00.670Z",
+    "updated_at": "2026-12-15T02:02:36.182Z",
+    "last_automated_check_at": "2026-12-15T02:02:29.514Z",
+    "last_automation_ingest_at": "2026-12-15T02:02:36.090Z",
     "last_automation_ingested_count": 0,
     "last_automation_added_ids": [],
     "staged_candidate_count": 104,
@@ -529,35 +529,9 @@
       "id": "leprechaun",
       "name": "Digital Leprechaun",
       "mode": "fingerprint-only",
-      "status": "reachable-shell",
-      "bytes": 4724,
-      "html_fingerprint": "923f25540cb88b5d458002da440d0a8541d83cb672b5c4554d8c361a1e69fda5",
-      "assets_checked": 4,
-      "assets_total": 4,
-      "assets": [
-        {
-          "path": "/projects/digital4Business/assets/theme.js",
-          "fingerprint": "23903d5fb7c7583045bd2256f0f091845a11b816746411597de3e953537ab2e1",
-          "status": "checked"
-        },
-        {
-          "path": "/projects/digital4Business/assets/learn-nav.js",
-          "fingerprint": "a3ae5229fd9b90cc0542432e772bf435255a8653c6ee071c156b6b7608412202",
-          "status": "checked"
-        },
-        {
-          "path": "/projects/digital4Business/assets/app.js",
-          "fingerprint": "29d490eaeff42665d14cb701fbefc07cf9b28065f107640c463afc58c8c35d3e",
-          "status": "checked"
-        },
-        {
-          "path": "/projects/digital4Business/assets/coffee.js",
-          "fingerprint": "15ddb8492571c6fc8b8786c48ff0814f4c8477ff558b3f6bc0d1cc806bdbb34c",
-          "status": "checked"
-        }
-      ],
-      "fingerprint": "ea10cc69f4ae6ae2d83659b5db3af5f4a5258b7db9b5ec14ca59dc422bf9bcd0",
-      "content_changed": false
+      "status": "unavailable",
+      "error": "write EPROTO 003DACEA9B7D0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error",
+      "content_changed": null
     },
     {
       "id": "get-styled",
