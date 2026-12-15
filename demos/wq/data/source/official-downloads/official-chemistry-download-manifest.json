@@ -1,7 +1,7 @@
 {
-  "generated_at_epoch": 1796674507,
+  "generated_at_epoch": 1797302538,
   "root": "/home/runner/work/salmonofdoubt.github.io/salmonofdoubt.github.io/demos/wq",
-  "seed_probe_urls": 1351,
+  "seed_probe_urls": 467,
   "scanned_urls": 250,
   "endpoint_strings": 0,
   "candidate_download_urls": 0,
@@ -11,7 +11,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/08_1",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -19,7 +19,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/08_3",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -27,7 +27,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/08_4",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -35,7 +35,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/08_5",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -43,7 +43,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/09_17",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -51,7 +51,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/BROADMEADOW_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -59,7 +59,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/Broadmeadow%20Water",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -67,7 +67,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/Broadmeadow_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -75,7 +75,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/DELVIN_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -83,23 +83,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/Delvin_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_020_0000",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_030_0100",
-      "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -107,7 +91,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_060_0000",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -115,15 +99,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_060_0100",
       "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_070_0000",
-      "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -131,7 +107,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_080_0100",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -139,39 +115,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08B020400",
       "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08B020600",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08B020700",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08B020800",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08B330980",
-      "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -179,367 +123,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08D010080",
       "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08D010250",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08D010300",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08D010400",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08D030300",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08F010500",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08F050930",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08G080700",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08H010200",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08H010280",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08H010400",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08M020100",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08N010110",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08N010280",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08N010400",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08N010500",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08N010700",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08R010150",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08W010050",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08W010070",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08W010300",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_08W010610",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_090_0000",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_090_0100",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_090_0200",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_090_0300",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_09H230880",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_09M030500",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_09S010300",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_09S011100",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_09S071100",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_002",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_008",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_011",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_012",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_014",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_016",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_020",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_021",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_025",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_028",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_031",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_033",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_039",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_062",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/chemistry/IE_EA_G_086",
-      "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -547,7 +131,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/Malahide%20Bay",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -555,7 +139,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/Mayne%20Estuary",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -563,7 +147,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/Mayne_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -571,7 +155,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/NANNY",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -579,7 +163,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/Nanny%5BMeath%5D_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -587,7 +171,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/chemistry/Nanny%5BMeath%5D_SC_020",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -595,7 +179,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/08_1",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -603,7 +187,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/08_3",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -611,7 +195,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/08_4",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -619,7 +203,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/08_5",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -627,7 +211,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/09_17",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -635,7 +219,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/BROADMEADOW_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -643,7 +227,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/Broadmeadow%20Water",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -651,7 +235,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/Broadmeadow_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -659,7 +243,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/DELVIN_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -667,23 +251,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/Delvin_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_020_0000",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_030_0100",
-      "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -691,7 +259,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_060_0000",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -699,15 +267,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_060_0100",
       "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_070_0000",
-      "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -715,7 +275,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_080_0100",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -723,39 +283,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08B020400",
       "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08B020600",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08B020700",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08B020800",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08B330980",
-      "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -763,367 +291,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08D010080",
       "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08D010250",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08D010300",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08D010400",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08D030300",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08F010500",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08F050930",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08G080700",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08H010200",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08H010280",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08H010400",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08M020100",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08N010110",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08N010280",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08N010400",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08N010500",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08N010700",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08R010150",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08W010050",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08W010070",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08W010300",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_08W010610",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_090_0000",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_090_0100",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_090_0200",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_090_0300",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_09H230880",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_09M030500",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_09S010300",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_09S011100",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_09S071100",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_002",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_008",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_011",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_012",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_014",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_016",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_020",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_021",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_025",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_028",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_031",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_033",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_039",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_062",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/download/chemistry/IE_EA_G_086",
-      "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1131,7 +299,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/Malahide%20Bay",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1139,7 +307,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/Mayne%20Estuary",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1147,7 +315,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/Mayne_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1155,7 +323,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/NANNY",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1163,7 +331,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/Nanny%5BMeath%5D_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1171,7 +339,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/download/chemistry/Nanny%5BMeath%5D_SC_020",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1179,7 +347,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/08_1/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1187,7 +355,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/08_1/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1195,7 +363,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/08_3/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1203,7 +371,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/08_3/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1211,7 +379,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/08_4/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1219,7 +387,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/08_4/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1227,7 +395,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/08_5/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1235,7 +403,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/08_5/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1243,7 +411,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/09_17/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1251,7 +419,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/09_17/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1259,7 +427,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/BROADMEADOW_010/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1267,7 +435,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/BROADMEADOW_010/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1275,7 +443,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/Broadmeadow%20Water/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1283,7 +451,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/Broadmeadow%20Water/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1291,7 +459,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/Broadmeadow_SC_010/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1299,7 +467,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/Broadmeadow_SC_010/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1307,7 +475,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/DELVIN_010/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1315,7 +483,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/DELVIN_010/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1323,7 +491,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/Delvin_SC_010/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1331,39 +499,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/Delvin_SC_010/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_020_0000/chemistry",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_020_0000/chemistrydownload",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_030_0100/chemistry",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_030_0100/chemistrydownload",
-      "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1371,7 +507,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_060_0000/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1379,7 +515,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_060_0000/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1387,7 +523,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_060_0100/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1395,23 +531,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_060_0100/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_070_0000/chemistry",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_070_0000/chemistrydownload",
-      "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1419,7 +539,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_080_0100/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1427,7 +547,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_080_0100/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1435,7 +555,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08B020400/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1443,71 +563,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08B020400/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08B020600/chemistry",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08B020600/chemistrydownload",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08B020700/chemistry",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08B020700/chemistrydownload",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08B020800/chemistry",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08B020800/chemistrydownload",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08B330980/chemistry",
-      "status": "not_found",
-      "reason": "HTTP 404",
-      "saved_as": "",
-      "bytes": 0,
-      "content_type": ""
-    },
-    {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08B330980/chemistrydownload",
-      "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1515,7 +571,7 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08D010080/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
@@ -1523,487 +579,1431 @@
     {
       "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08D010080/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08D010250/chemistry",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/Malahide%20Bay/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08D010250/chemistrydownload",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/Malahide%20Bay/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08D010300/chemistry",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/Mayne%20Estuary/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08D010300/chemistrydownload",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/Mayne%20Estuary/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08D010400/chemistry",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/Mayne_SC_010/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08D010400/chemistrydownload",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/Mayne_SC_010/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08D030300/chemistry",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/NANNY/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08D030300/chemistrydownload",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/NANNY/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08F010500/chemistry",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/Nanny%5BMeath%5D_SC_010/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08F010500/chemistrydownload",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/Nanny%5BMeath%5D_SC_010/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08F050930/chemistry",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/Nanny%5BMeath%5D_SC_020/chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08F050930/chemistrydownload",
+      "url": "https://wfdapi.edenireland.ie/api/waterbody/Nanny%5BMeath%5D_SC_020/chemistrydownload",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08G080700/chemistry",
+      "url": "https://www.catchments.ie/?s=08_1",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08G080700/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=08_3",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08H010200/chemistry",
+      "url": "https://www.catchments.ie/?s=08_4",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08H010200/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=08_5",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08H010280/chemistry",
+      "url": "https://www.catchments.ie/?s=09_17",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08H010280/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=BROADMEADOW_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08H010400/chemistry",
+      "url": "https://www.catchments.ie/?s=Broadmeadow%20Water",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08H010400/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=Broadmeadow_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08M020100/chemistry",
+      "url": "https://www.catchments.ie/?s=DELVIN_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08M020100/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=Delvin_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08N010110/chemistry",
+      "url": "https://www.catchments.ie/?s=IE_EA_060_0000",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08N010110/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=IE_EA_060_0100",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08N010280/chemistry",
+      "url": "https://www.catchments.ie/?s=IE_EA_080_0100",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08N010280/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=IE_EA_08B020400",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08N010400/chemistry",
+      "url": "https://www.catchments.ie/?s=IE_EA_08D010080",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08N010400/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=Malahide%20Bay",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08N010500/chemistry",
+      "url": "https://www.catchments.ie/?s=Mayne%20Estuary",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08N010500/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=Mayne_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08N010700/chemistry",
+      "url": "https://www.catchments.ie/?s=NANNY",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08N010700/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=Nanny%5BMeath%5D_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08R010150/chemistry",
+      "url": "https://www.catchments.ie/?s=Nanny%5BMeath%5D_SC_020",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08R010150/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=chemical",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08W010050/chemistry",
+      "url": "https://www.catchments.ie/?s=chemistry",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08W010050/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=csv",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08W010070/chemistry",
+      "url": "https://www.catchments.ie/?s=determinand",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08W010070/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=download",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08W010300/chemistry",
+      "url": "https://www.catchments.ie/?s=monitoring",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08W010300/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=result",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08W010610/chemistry",
+      "url": "https://www.catchments.ie/?s=sample",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_08W010610/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=subcatchment",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_090_0000/chemistry",
+      "url": "https://www.catchments.ie/?s=water%20quality",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_090_0000/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=waterbody",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_090_0100/chemistry",
+      "url": "https://www.catchments.ie/?s=waterquality",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_090_0100/chemistrydownload",
+      "url": "https://www.catchments.ie/?s=xlsx",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_090_0200/chemistry",
+      "url": "https://www.catchments.ie/catchments-ie-changes-chemistry-data-downloads/",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_090_0200/chemistrydownload",
+      "url": "https://www.catchments.ie/data/",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_090_0300/chemistry",
+      "url": "https://www.catchments.ie/data/#/search/08_1",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_090_0300/chemistrydownload",
+      "url": "https://www.catchments.ie/data/#/search/08_3",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_09H230880/chemistry",
+      "url": "https://www.catchments.ie/data/#/search/08_4",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_09H230880/chemistrydownload",
+      "url": "https://www.catchments.ie/data/#/search/08_5",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_09M030500/chemistry",
+      "url": "https://www.catchments.ie/data/#/search/09_17",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_09M030500/chemistrydownload",
+      "url": "https://www.catchments.ie/data/#/search/BROADMEADOW_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_09S010300/chemistry",
+      "url": "https://www.catchments.ie/data/#/search/Broadmeadow%20Water",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_09S010300/chemistrydownload",
+      "url": "https://www.catchments.ie/data/#/search/Broadmeadow_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_09S011100/chemistry",
+      "url": "https://www.catchments.ie/data/#/search/DELVIN_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_09S011100/chemistrydownload",
+      "url": "https://www.catchments.ie/data/#/search/Delvin_SC_010",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_09S071100/chemistry",
+      "url": "https://www.catchments.ie/data/#/search/IE_EA_060_0000",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""
     },
     {
-      "url": "https://wfdapi.edenireland.ie/api/waterbody/IE_EA_09S071100/chemistrydownload",
+      "url": "https://www.catchments.ie/data/#/search/IE_EA_060_0100",
       "status": "not_found",
-      "reason": "HTTP 404",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/IE_EA_080_0100",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/IE_EA_08B020400",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/IE_EA_08D010080",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/Malahide%20Bay",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/Mayne%20Estuary",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/Mayne_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/NANNY",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/Nanny%5BMeath%5D_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/Nanny%5BMeath%5D_SC_020",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/chemical",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/chemistry",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/csv",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/determinand",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/download",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/monitoring",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/result",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/sample",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/subcatchment",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/water%20quality",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/waterbody",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/waterquality",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/search/xlsx",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/08_1",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/08_3",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/08_4",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/08_5",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/09_17",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/BROADMEADOW_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/Broadmeadow%20Water",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/Broadmeadow_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/DELVIN_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/Delvin_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/IE_EA_060_0000",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/IE_EA_060_0100",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/IE_EA_080_0100",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/IE_EA_08B020400",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/IE_EA_08D010080",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/Malahide%20Bay",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/Mayne%20Estuary",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/Mayne_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/NANNY",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/Nanny%5BMeath%5D_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/Nanny%5BMeath%5D_SC_020",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/chemical",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/chemistry",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/csv",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/determinand",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/download",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/monitoring",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/result",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/sample",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/subcatchment",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/water%20quality",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/waterbody",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/waterquality",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/subcatchment/xlsx",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/08_1",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/08_3",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/08_4",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/08_5",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/09_17",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/BROADMEADOW_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/Broadmeadow%20Water",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/Broadmeadow_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/DELVIN_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/Delvin_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/IE_EA_060_0000",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/IE_EA_060_0100",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/IE_EA_080_0100",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/IE_EA_08B020400",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/IE_EA_08D010080",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/Malahide%20Bay",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/Mayne%20Estuary",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/Mayne_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/NANNY",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/Nanny%5BMeath%5D_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/Nanny%5BMeath%5D_SC_020",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/chemical",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/chemistry",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/csv",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/determinand",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/download",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/monitoring",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/result",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/sample",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/subcatchment",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/water%20quality",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/waterbody",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/waterquality",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/#/waterbody/xlsx",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=08_1",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=08_3",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=08_4",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=08_5",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=09_17",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=BROADMEADOW_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=Broadmeadow%20Water",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=Broadmeadow_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=DELVIN_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=Delvin_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=IE_EA_060_0000",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=IE_EA_060_0100",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=IE_EA_080_0100",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=IE_EA_08B020400",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=IE_EA_08D010080",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=Malahide%20Bay",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=Mayne%20Estuary",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=Mayne_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=NANNY",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=Nanny%5BMeath%5D_SC_010",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=Nanny%5BMeath%5D_SC_020",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=chemical",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=chemistry",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=csv",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=determinand",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=download",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=monitoring",
+      "status": "not_found",
+      "reason": "HTTP 403",
+      "saved_as": "",
+      "bytes": 0,
+      "content_type": ""
+    },
+    {
+      "url": "https://www.catchments.ie/data/?search=result",
+      "status": "not_found",
+      "reason": "HTTP 403",
       "saved_as": "",
       "bytes": 0,
       "content_type": ""

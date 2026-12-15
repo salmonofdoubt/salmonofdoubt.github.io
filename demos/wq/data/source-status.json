@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T10:34:25Z",
+  "generated_at_utc": "2026-12-15T02:42:18Z",
   "sources": [
     {
       "name": "OPW waterlevel.ie latest readings",
@@ -16,8 +16,8 @@
       "id": "opw_waterlevel",
       "status": "ok",
       "records": 2047,
-      "fetched_at_utc": "2026-12-14T10:34:25Z",
-      "elapsed_ms": 1792
+      "fetched_at_utc": "2026-12-15T02:42:18Z",
+      "elapsed_ms": 2053
     },
     {
       "name": "EPA Bathing Water locations",
@@ -32,10 +32,10 @@
       "is_live_signal": false,
       "display_hint": "Seasonal location/profile/classification context.",
       "id": "epa_bathing_locations",
-      "status": "ok",
+      "status": "partial",
       "records": 0,
-      "fetched_at_utc": "2026-12-14T10:34:25Z",
-      "elapsed_ms": 2020
+      "fetched_at_utc": "2026-12-15T02:42:18Z",
+      "error": "HTTP 403: Forbidden"
     },
     {
       "name": "EPA Bathing Water measurements",
@@ -50,10 +50,10 @@
       "is_live_signal": false,
       "display_hint": "Latest official bathing sample, not continuous live sensing.",
       "id": "epa_bathing_measurements",
-      "status": "ok",
+      "status": "partial",
       "records": 0,
-      "fetched_at_utc": "2026-12-14T10:34:25Z",
-      "elapsed_ms": 1652
+      "fetched_at_utc": "2026-12-15T02:42:18Z",
+      "error": "HTTP 403: Forbidden"
     },
     {
       "name": "EPA Bathing Water alerts",
@@ -68,10 +68,10 @@
       "is_live_signal": true,
       "display_hint": "Current bathing-water alert or restriction.",
       "id": "epa_bathing_alerts",
-      "status": "ok",
+      "status": "partial",
       "records": 0,
-      "fetched_at_utc": "2026-12-14T10:34:25Z",
-      "elapsed_ms": 931
+      "fetched_at_utc": "2026-12-15T02:42:18Z",
+      "error": "HTTP 403: Forbidden"
     },
     {
       "name": "EPA WFD Open Data context",
@@ -88,8 +88,8 @@
       "id": "epa_wfd",
       "status": "partial",
       "records": 0,
-      "fetched_at_utc": "2026-12-14T10:34:25Z",
-      "error": "Baldoyle: URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'wfdapi.edenireland.ie'. (_ssl.c:1081); Baldoyle Bay: URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'wfdapi.edenireland.ie'. (_ssl.c:1081); Howth: URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'wfdapi.edenireland.ie'. (_ssl.c:1081)"
+      "fetched_at_utc": "2026-12-15T02:42:18Z",
+      "error": "Baldoyle: HTTP 403: Forbidden; Baldoyle Bay: HTTP 403: Forbidden; Howth: HTTP 403: Forbidden"
     },
     {
       "name": "EPA Geoportal water quality datasets",
@@ -106,7 +106,7 @@
       "id": "epa_geoportal_context",
       "status": "planned",
       "records": 1,
-      "fetched_at_utc": "2026-12-14T10:34:25Z"
+      "fetched_at_utc": "2026-12-15T02:42:18Z"
     },
     {
       "name": "Marine Institute Irish Weather Buoy Network",
@@ -123,8 +123,8 @@
       "id": "marine_institute_weather_buoys",
       "status": "ok",
       "records": 4,
-      "fetched_at_utc": "2026-12-14T10:34:25Z",
-      "elapsed_ms": 1103
+      "fetched_at_utc": "2026-12-15T02:42:18Z",
+      "elapsed_ms": 1172
     },
     {
       "name": "Met Éireann current station observations",
@@ -141,8 +141,8 @@
       "id": "met_eireann_observations",
       "status": "ok",
       "records": 7,
-      "fetched_at_utc": "2026-12-14T10:34:25Z",
-      "elapsed_ms": 793
+      "fetched_at_utc": "2026-12-15T02:42:18Z",
+      "elapsed_ms": 2619
     },
     {
       "name": "Local focus-place anchors",
@@ -159,7 +159,7 @@
       "id": "local_focus_places",
       "status": "ok",
       "records": 6,
-      "fetched_at_utc": "2026-12-14T10:34:25Z",
+      "fetched_at_utc": "2026-12-15T02:42:18Z",
       "elapsed_ms": 0
     },
     {
@@ -177,8 +177,8 @@
       "id": "epa_official_wq",
       "status": "failed",
       "records": 0,
-      "fetched_at_utc": "2026-12-14T10:34:25Z",
-      "error": "subcatchment 08_3: URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'wfdapi.edenireland.ie'. (_ssl.c:1081); subcatchment 09_17: URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'wfdapi.edenireland.ie'. (_ssl.c:1081); subcatchment 08_1: URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'wfdapi.edenireland.ie'. (_ssl.c:1081); subcatchment 08_4: URL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'wfdapi.edenireland.ie'. (_ssl.c:1081)"
+      "fetched_at_utc": "2026-12-15T02:42:18Z",
+      "error": "subcatchment 08_3: HTTP 403: Forbidden; subcatchment 09_17: HTTP 403: Forbidden; subcatchment 08_1: HTTP 403: Forbidden; subcatchment 08_4: HTTP 403: Forbidden"
     },
     {
       "name": "EPA/Catchments official chemistry values",
@@ -195,7 +195,7 @@
       "id": "epa_official_chemistry",
       "status": "empty",
       "records": 0,
-      "fetched_at_utc": "2026-12-14T10:34:25Z",
+      "fetched_at_utc": "2026-12-15T02:42:18Z",
       "files": 0,
       "directory": "data/source/epa-chemistry"
     }
