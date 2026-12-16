@@ -1,6 +1,6 @@
-# Water NbS Story Radar · 2026-12-14
+# Water NbS Story Radar · 2026-12-16
 
-Generated: 2026-12-14T22:59:22.051017+00:00
+Generated: 2026-12-16T01:24:34.896050+00:00
 Candidates: 142 from 12 sources
 NDRT local case-study candidates imported: 6
 
@@ -57,7 +57,52 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 2. Ireland's Air Quality Is Generally Good, Benefitting People's Health
+### 2. Divided opinion on bypass options for Meath 'bottleneck' - RTE.ie
+
+Score: 88 · excellent · Source: Google News: Julianstown Traffic Relief Scheme
+
+URL: https://news.google.com/rss/articles/CBMigwFBVV95cUxONVB1YjFGQnBaMHVPa05VUEtnbmZUYzRMLThyN19qZVEwYlNMNkY5YU01eHEtTGhIQUlxdk9lUzJIcmpjRHVqakx4WDlBbGktMWRObFZ5d0txQnVuczZsNHVkSjdLMVR0M2p4T1J3dU15cGcyVzhGWkJhSWVLdV9fSFhQUQ
+
+Angle: Local planning and river-corridor governance
+
+Freshness: Current enough for LinkedIn if the practical water hook is strong.
+
+Water signal: Catchment relevance is inferred from NDRT screening metadata. Verify the primary source for any claimed river crossing, riparian, drainage, floodplain or ecological interaction before posting.
+
+Practical signal: Planning and route-selection signal. The editorial value is in asking when river-corridor function enters option comparison, not in assuming an environmental impact.
+
+Brand fit: Strong local case-study fit when route selection or infrastructure decisions may interact with river corridors, riparian function, drainage, floodplains or aquatic connectivity. The environmental interaction must be verified in the primary source before posting.
+
+Summary: Divided opinion on bypass options for Meath 'bottleneck' RTE.ie Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred. Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting.
+
+LinkedIn draft:
+
+A local catchment-planning signal from East Meath.
+
+Divided opinion on bypass options for Meath 'bottleneck' - RTE.ie
+
+What interests me here is not the transport politics by itself, but the point at which environmental function enters route selection. Where infrastructure may interact with a river corridor, the useful questions come before mitigation is designed.
+
+I would want to know:
+• whether any option crosses or constrains a river or riparian corridor
+• how drainage, sediment and construction runoff are treated
+• whether floodplain and hydromorphological function are part of option comparison
+• what ecological survey evidence exists at the route-selection stage
+• whether avoidance has been tested before mitigation
+
+This is a screening question, not a claim that a particular option is environmentally unacceptable. The broader NbS point is that river corridors are functioning infrastructure too, and route selection should recognise that function early.
+
+Source:
+Google News: Julianstown Traffic Relief Scheme. (2026-11-20). Divided opinion on bypass options for Meath 'bottleneck' - RTE.ie.
+https://news.google.com/rss/articles/CBMigwFBVV95cUxONVB1YjFGQnBaMHVPa05VUEtnbmZUYzRMLThyN19qZVEwYlNMNkY5YU01eHEtTGhIQUlxdk9lUzJIcmpjRHVqakx4WDlBbGktMWRObFZ5d0txQnVuczZsNHVkSjdLMVR0M2p4T1J3dU15cGcyVzhGWkJhSWVLdV9fSFhQUQ
+
+#NatureBasedSolutions #CatchmentManagement #Riparian #WaterQuality #Planning #Ireland
+
+Decision: [ ] pick  [ ] watch  [ ] reject
+
+---
+
+### 3. Ireland's Air Quality Is Generally Good, Benefitting People's Health
 
 Score: 72 · strong · Source: EPA Ireland News Releases
 
@@ -106,7 +151,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 3. Julianstown Traffic Relief Scheme backed after HGV vote, residents say - Drogheda Life
+### 4. Julianstown Traffic Relief Scheme backed after HGV vote, residents say - Drogheda Life
 
 Score: 72 · strong · Source: Google News: East Meath planning and infrastructure
 
@@ -151,7 +196,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 4. Julianstown Traffic Relief Scheme at heart of new residents’ group - Drogheda Life
+### 5. Julianstown Traffic Relief Scheme at heart of new residents’ group - Drogheda Life
 
 Score: 72 · strong · Source: Google News: East Meath planning and infrastructure
 
@@ -196,7 +241,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 5. Proposal for Julianstown bypass and public realm works enjoys widespread support - The Irish Times
+### 6. Proposal for Julianstown bypass and public realm works enjoys widespread support - The Irish Times
 
 Score: 72 · strong · Source: Google News: East Meath planning and infrastructure
 
@@ -236,55 +281,6 @@ Google News: East Meath planning and infrastructure. (2026-09-26). Proposal for 
 https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNTFINUFPY2gyRF9ZLXBlbzVZQ2xUa3NQNnhCNXB0cDRZTnlnY3dFTzIzcDlqLXRnZTJMQUxhUUlvT0x3UG55Y2ozMU9Oc0RPVGVJbXNIejFOdnphWWczcldGOWFOYU1zaGhyNDVMOGlJc29ZODhJZzZZUE92dkpkRFQzdGJqb0FpejdCN09xblpSbFl6TWlzZjlFMTFvTGdtS2VoNmRaVzJJMWhralo3SkRwNGZEbnlVV3FRZ2NNSjNDYngtZElqa05nQ243M05N
 
 #NatureBasedSolutions #CatchmentManagement #Riparian #WaterQuality #Planning #Ireland
-
-Decision: [ ] pick  [ ] watch  [ ] reject
-
----
-
-### 6. River nitrogen levels show an increase in the first half of 2026 compared to the same period in 2025
-
-Score: 72 · strong · Source: EPA Ireland News Releases
-
-URL: https://www.epa.ie/news-releases/news-releases-2026/river-nitrogen-levels-show-an-increase-in-the-first-half-of-2026-compared-to-the-same-period-in-2025.php
-
-Angle: WFD, monitoring and evidence
-
-Freshness: No longer fresh news; use only if it gives useful policy, design, or delivery context.
-
-Water signal: Strong water-quality/ecology signal detected. Evidence terms: water quality, river, catchment, wfd, nitrogen, bathing water.
-
-Practical signal: Practical delivery signal detected. Evidence terms: monitoring, evidence, delivery.
-
-Brand fit: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
-
-Summary: The EPA has today published its Early Insights Nitrogen Indicator Report, which provides an early indication of trends in river nitrogen levels based on the first six months of the year.
-
-LinkedIn draft:
-
-A practical Water NbS signal for Ireland.
-
-River nitrogen levels show an increase in the first half of 2026 compared to the same period in 2025
-
-This caught my attention because it connects land management with what ultimately matters in a catchment: cleaner surface water, healthier aquatic ecology, and better conditions for water-related biodiversity.
-
-For me, the useful question is not simply whether a project is green or nature-based. The useful question is whether it changes a pressure pathway.
-
-What I would look for:
-• pressure reduced: nutrients, sediment, runoff, hydromorphological alteration, or habitat fragmentation
-• catchment position: source area, pathway, riparian zone, floodplain, wetland, drain, stream, or receiving water
-• practical intervention: buffer, wetland, pond, SuDS feature, peatland rewetting, river restoration, fencing, planting, or flow attenuation
-• monitoring evidence: chemistry, sediment, flow, macroinvertebrates, fish, habitat condition, or ecological status
-• repeatability: whether this can be maintained and applied elsewhere in Ireland
-
-My take: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
-
-This is where Nature-based Solutions become serious: not as decorative greening, but as practical catchment infrastructure that supports water quality, ecology, and biodiversity.
-
-Source:
-EPA Ireland News Releases. (2026-09-16). River nitrogen levels show an increase in the first half of 2026 compared to the same period in 2025.
-https://www.epa.ie/news-releases/news-releases-2026/river-nitrogen-levels-show-an-increase-in-the-first-half-of-2026-compared-to-the-same-period-in-2025.php
-
-#NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
 
 Decision: [ ] pick  [ ] watch  [ ] reject
 
