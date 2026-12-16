@@ -1,45 +1,49 @@
 {
-  "generated_at": "2026-12-14T22:43:49.422370+00:00",
-  "latest_generated_at": "2026-12-14T22:43:36.591441+00:00",
+  "generated_at": "2026-12-16T01:15:29.170550+00:00",
+  "latest_generated_at": "2026-12-16T01:15:15.979133+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "Top practical signals ranked for Nanny-Delvin Rivers Trust action, monitoring, engagement, funding, and evidence use.",
   "lane_counts": {
-    "grants-opportunities": 18,
+    "grants-opportunities": 16,
     "ireland-catchment-practice": 14,
     "research-papers": 36,
-    "waterbody-evidence-alerts": 27
+    "waterbody-evidence-alerts": 29
   },
   "top_pressure_categories": [
     {
       "pressure": "habitat / biodiversity",
-      "count": 37
-    },
-    {
-      "pressure": "NbS / restoration",
-      "count": 33
+      "count": 39
     },
     {
       "pressure": "citizen science / monitoring",
-      "count": 27
+      "count": 28
     },
     {
       "pressure": "policy / governance",
-      "count": 26
+      "count": 25
     },
     {
       "pressure": "water quality",
-      "count": 26
+      "count": 25
     },
     {
-      "pressure": "funding / grant",
+      "pressure": "NbS / restoration",
       "count": 23
     },
     {
       "pressure": "agricultural runoff",
+      "count": 22
+    },
+    {
+      "pressure": "funding / grant",
       "count": 21
     },
     {
       "pressure": "nutrients",
+      "count": 14
+    },
+    {
+      "pressure": "invasive species",
       "count": 13
     },
     {
@@ -48,15 +52,11 @@
     },
     {
       "pressure": "septic / domestic wastewater",
-      "count": 6
+      "count": 5
     },
     {
       "pressure": "sediment / hydromorphology",
-      "count": 3
-    },
-    {
-      "pressure": "research evidence",
-      "count": 3
+      "count": 4
     }
   ],
   "items": [
@@ -69,7 +69,7 @@
       "published": "2026-11-24",
       "score": 100,
       "practical_score": 146.0,
-      "freshness_label": "20 days old",
+      "freshness_label": "22 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
@@ -124,11 +124,11 @@
       "practical_score": 143.0,
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -139,7 +139,7 @@
       },
       "opportunity_fit": null,
       "research_use_type": "Monitoring method",
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols."
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities."
     },
     {
       "id": "e7c5419887f19cb2",
@@ -152,11 +152,11 @@
       "practical_score": 143.0,
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -167,7 +167,63 @@
       },
       "opportunity_fit": null,
       "research_use_type": "Monitoring method",
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols."
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities."
+    },
+    {
+      "id": "0d7e1b395190388d",
+      "title": "Invasive non-native species",
+      "url": "https://theriverstrust.org/about-us/news?c=160996",
+      "section": "waterbody-evidence-alerts",
+      "source_name": "The Rivers Trust News",
+      "published": null,
+      "score": 100,
+      "practical_score": 143.0,
+      "freshness_label": "Date unknown",
+      "pressure_categories": [
+        "invasive species",
+        "nutrients",
+        "habitat / biodiversity",
+        "citizen science / monitoring",
+        "policy / governance"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "opportunity_fit": null,
+      "research_use_type": "Monitoring method",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities."
+    },
+    {
+      "id": "f78d0fb11f436d4e",
+      "title": "Nature & wildlife",
+      "url": "https://theriverstrust.org/about-us/news?c=5336",
+      "section": "waterbody-evidence-alerts",
+      "source_name": "The Rivers Trust News",
+      "published": null,
+      "score": 100,
+      "practical_score": 143.0,
+      "freshness_label": "Date unknown",
+      "pressure_categories": [
+        "invasive species",
+        "nutrients",
+        "habitat / biodiversity",
+        "citizen science / monitoring",
+        "policy / governance"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "opportunity_fit": null,
+      "research_use_type": "Monitoring method",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities."
     },
     {
       "id": "eb715ea248c86af1",
@@ -180,11 +236,11 @@
       "practical_score": 143.0,
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -195,7 +251,7 @@
       },
       "opportunity_fit": null,
       "research_use_type": "Monitoring method",
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols."
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities."
     },
     {
       "id": "88af00feef889694",
@@ -208,11 +264,11 @@
       "practical_score": 143.0,
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -223,7 +279,7 @@
       },
       "opportunity_fit": null,
       "research_use_type": "Monitoring method",
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols."
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities."
     },
     {
       "id": "ec8f30afea9b62a7",
@@ -236,11 +292,11 @@
       "practical_score": 143.0,
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -251,7 +307,7 @@
       },
       "opportunity_fit": null,
       "research_use_type": "Monitoring method",
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols."
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities."
     },
     {
       "id": "b573912aa50f6be0",
@@ -264,11 +320,11 @@
       "practical_score": 143.0,
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -279,63 +335,7 @@
       },
       "opportunity_fit": null,
       "research_use_type": "Monitoring method",
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols."
-    },
-    {
-      "id": "635a732b3168613b",
-      "title": "Plastic Pollution",
-      "url": "https://theriverstrust.org/about-us/news?c=46709",
-      "section": "waterbody-evidence-alerts",
-      "source_name": "The Rivers Trust News",
-      "published": null,
-      "score": 100,
-      "practical_score": 143.0,
-      "freshness_label": "Date unknown",
-      "pressure_categories": [
-        "nutrients",
-        "habitat / biodiversity",
-        "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "opportunity_fit": null,
-      "research_use_type": "Monitoring method",
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols."
-    },
-    {
-      "id": "5439804a3bae6e06",
-      "title": "Policy & Advocacy",
-      "url": "https://theriverstrust.org/about-us/news?c=98799",
-      "section": "waterbody-evidence-alerts",
-      "source_name": "The Rivers Trust News",
-      "published": null,
-      "score": 100,
-      "practical_score": 143.0,
-      "freshness_label": "Date unknown",
-      "pressure_categories": [
-        "nutrients",
-        "habitat / biodiversity",
-        "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "opportunity_fit": null,
-      "research_use_type": "Monitoring method",
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols."
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities."
     }
   ]
 }
