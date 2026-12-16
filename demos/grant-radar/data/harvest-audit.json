@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:45:48+00:00",
+  "generated_at": "2026-12-16T01:17:20+00:00",
   "engine": "dynamic-state-harvest-2.0",
   "state_mismatches": [
     {
@@ -25,6 +25,14 @@
       "page_state": "upcoming",
       "state_source": "page_status_upcoming",
       "deadline_text": "3rd November 2026"
+    },
+    {
+      "id": "geo_horizon_energy_supply",
+      "name": "Horizon Europe Sustainable, Secure and Competitive Energy Supply",
+      "registry_state": "open",
+      "page_state": "closed",
+      "state_source": "page_status_closed",
+      "deadline_text": null
     }
   ],
   "fetch_failures_using_last_known_good": [
@@ -43,11 +51,39 @@
       "programme_state": "upcoming"
     },
     {
+      "id": "farming_for_water_eip",
+      "name": "Farming for Water EIP",
+      "error": "521 Server Error: <none> for url: https://farmingforwater.ie/",
+      "last_successful_fetch_at": "2026-12-14T22:45:48+00:00",
+      "programme_state": "open"
+    },
+    {
       "id": "gsi_geoheritage",
       "name": "Geological Survey Ireland Geoheritage Grant Scheme",
       "error": "404 Client Error: Not Found for url: https://www.gsi.ie/en-ie/programmes-and-projects/geoheritage/projects/Pages/Annual-Geoheritage-Grant-Funding.aspx",
       "last_successful_fetch_at": "2026-10-21T16:04:10+00:00",
       "programme_state": "upcoming"
+    },
+    {
+      "id": "lawpro_catchment_support_fund",
+      "name": "LAWPRO Catchment Support Fund",
+      "error": "521 Server Error: <none> for url: https://riverbasin.ie/catchment-support-fund/",
+      "last_successful_fetch_at": "2026-12-14T22:45:48+00:00",
+      "programme_state": "closed"
+    },
+    {
+      "id": "lawpro_cwdf",
+      "name": "LAWPRO Community Water Development Fund",
+      "error": "521 Server Error: <none> for url: https://riverbasin.ie/cwdf/",
+      "last_successful_fetch_at": "2026-12-14T22:45:48+00:00",
+      "programme_state": "closed"
+    },
+    {
+      "id": "lawpro_small_grants",
+      "name": "LAWPRO Small Grants and Events Scheme",
+      "error": "521 Server Error: <none> for url: https://riverbasin.ie/small-grants-and-events-scheme/",
+      "last_successful_fetch_at": "2026-12-14T22:45:48+00:00",
+      "programme_state": "closed"
     },
     {
       "id": "leader_programme",
@@ -76,13 +112,6 @@
       "error": "403 Client Error: Forbidden for url: https://www.gov.ie/en/department-of-housing-local-government-and-heritage/press-releases/minister-browne-announces-fourfold-increase-in-investment-in-water-quality-initiatives-in-2026/",
       "last_successful_fetch_at": "2026-06-11T09:48:55+00:00",
       "programme_state": "upcoming"
-    },
-    {
-      "id": "geo_horizon_energy_supply",
-      "name": "Horizon Europe Sustainable, Secure and Competitive Energy Supply",
-      "error": "429 Client Error: Too Many Requests for url: https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/horizon-europe-eur235-million-projects-supporting-sustainable-secure-and-competitive-energy-supply_en",
-      "last_successful_fetch_at": "2026-12-13T20:01:33+00:00",
-      "programme_state": "closed"
     },
     {
       "id": "geo_rifs_klaus_toepfer",
@@ -119,10 +148,10 @@
     }
   ],
   "state_source_counts": {
-    "last_known_good": 9,
-    "registry_fallback": 23,
+    "last_known_good": 12,
+    "registry_fallback": 19,
     "deadline_past_recurring": 2,
-    "page_status_closed": 2,
+    "page_status_closed": 3,
     "registry_fallback_after_fetch_error": 4,
     "page_status_open": 1,
     "page_status_upcoming": 1
