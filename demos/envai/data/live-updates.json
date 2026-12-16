@@ -1467,7 +1467,7 @@
     "floodhub": {
       "url": "https://sites.research.google/floods/l/",
       "state": "retired",
-      "consecutiveMissing": 27,
+      "consecutiveMissing": 28,
       "lastCheckedAt": "2026-12-16",
       "httpStatus": 404,
       "lastReachableAt": null
@@ -1642,10 +1642,10 @@
     },
     "ember-electricity": {
       "url": "https://ember-energy.org/data/electricity-data-explorer/",
-      "state": "reachable",
+      "state": "unconfirmed",
       "consecutiveMissing": 0,
       "lastCheckedAt": "2026-12-16",
-      "httpStatus": 200,
+      "httpStatus": 403,
       "lastReachableAt": "2026-12-16"
     },
     "climate-central-coastal": {
@@ -1722,11 +1722,11 @@
     },
     "copernicus-land-viewer": {
       "url": "https://land.copernicus.eu/en",
-      "state": "unconfirmed",
+      "state": "reachable",
       "consecutiveMissing": 0,
       "lastCheckedAt": "2026-12-16",
-      "httpStatus": 503,
-      "lastReachableAt": "2026-11-23"
+      "httpStatus": 200,
+      "lastReachableAt": "2026-12-16"
     },
     "collect-earth-online": {
       "url": "https://www.openforis.org/collect-earth-online/",
