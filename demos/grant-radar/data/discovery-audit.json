@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-16T15:59:12+00:00",
+  "generated_at": "2026-12-17T11:42:05+00:00",
   "engine": "hub-discovery-2.0",
   "discovery_degraded": false,
   "coverage_warning": null,
   "seed_count": 26,
   "seed_pages_attempted": 26,
   "seed_pages_failed": 7,
-  "links_seen": 4541,
-  "funding_like_links": 458,
+  "links_seen": 4477,
+  "funding_like_links": 471,
   "candidate_fetches": 300,
-  "pending_review_count": 121,
+  "pending_review_count": 119,
   "status_counts": {
-    "pending_review": 121,
-    "suppressed_non_actionable": 44,
+    "pending_review": 119,
+    "suppressed_non_actionable": 54,
     "rejected": 3,
     "promoted": 3,
     "suppressed_existing": 10,
     "suppressed_stale": 5,
-    "suppressed_generic_page": 4,
-    "suppressed_fetch_error": 56
+    "suppressed_generic_page": 5,
+    "suppressed_fetch_error": 45
   },
   "candidate_type_counts": {
     "recurring_programme": 60,
-    "funding_call": 94,
+    "funding_call": 92,
     "scholarship": 21,
-    "generic_funding_hub": 5,
-    "tender": 10,
-    "unknown": 56
+    "generic_funding_hub": 6,
+    "tender": 20,
+    "unknown": 45
   },
   "seeds": [
     {
@@ -223,20 +223,20 @@
       "id": "geo_erc_advanced_watch",
       "name": "Geo watch: ERC Advanced Grant",
       "url": "https://erc.europa.eu/funding/advanced-grants",
-      "status": "ok",
-      "fetch_error": null,
-      "links_seen": 160,
-      "funding_like_links": 20,
+      "status": "fetch_error",
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://erc.europa.eu/funding/advanced-grants",
+      "links_seen": 0,
+      "funding_like_links": 0,
       "candidates_fetched": 0
     },
     {
       "id": "geo_horizon_energy_supply_watch",
       "name": "Geo watch: Horizon Europe Sustainable, Secure and Competitive Energy Supply",
       "url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/horizon-europe-eu235-million-projects-supporting-sustainable-secure-and-competitive-energy-supply_en",
-      "status": "fetch_error",
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/horizon-europe-eu235-million-projects-supporting-sustainable-secure-and-competitive-energy-supply_en",
-      "links_seen": 0,
-      "funding_like_links": 0,
+      "status": "ok",
+      "fetch_error": null,
+      "links_seen": 92,
+      "funding_like_links": 33,
       "candidates_fetched": 0
     },
     {
@@ -275,7 +275,7 @@
       "url": "https://www.gfz.de/karriere/stellenangebote",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 159,
+      "links_seen": 161,
       "funding_like_links": 0,
       "candidates_fetched": 0
     },
@@ -285,7 +285,7 @@
       "url": "https://www.gfz.de/karriere/stellenangebote/details/10891",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 159,
+      "links_seen": 161,
       "funding_like_links": 0,
       "candidates_fetched": 0
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:02:07+00:00",
+  "generated_at": "2026-12-17T11:46:01+00:00",
   "engine": "dynamic-state-harvest-2.0",
   "state_mismatches": [
     {
@@ -25,6 +25,14 @@
       "page_state": "upcoming",
       "state_source": "page_status_upcoming",
       "deadline_text": "3rd November 2026"
+    },
+    {
+      "id": "geo_horizon_energy_supply",
+      "name": "Horizon Europe Sustainable, Secure and Competitive Energy Supply",
+      "registry_state": "open",
+      "page_state": "closed",
+      "state_source": "page_status_closed",
+      "deadline_text": null
     }
   ],
   "fetch_failures_using_last_known_good": [
@@ -78,11 +86,11 @@
       "programme_state": "upcoming"
     },
     {
-      "id": "geo_horizon_energy_supply",
-      "name": "Horizon Europe Sustainable, Secure and Competitive Energy Supply",
-      "error": "429 Client Error: Too Many Requests for url: https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/horizon-europe-eur235-million-projects-supporting-sustainable-secure-and-competitive-energy-supply_en",
-      "last_successful_fetch_at": "2026-12-16T01:17:20+00:00",
-      "programme_state": "closed"
+      "id": "geo_erc_advanced",
+      "name": "ERC Advanced Grant",
+      "error": "503 Server Error: Service Unavailable for url: https://erc.europa.eu/funding/advanced-grants",
+      "last_successful_fetch_at": "2026-12-16T15:17:30+00:00",
+      "programme_state": "upcoming"
     },
     {
       "id": "geo_rifs_klaus_toepfer",
@@ -120,9 +128,9 @@
   ],
   "state_source_counts": {
     "last_known_good": 9,
-    "registry_fallback": 23,
+    "registry_fallback": 22,
     "deadline_past_recurring": 2,
-    "page_status_closed": 2,
+    "page_status_closed": 3,
     "registry_fallback_after_fetch_error": 4,
     "page_status_open": 1,
     "page_status_upcoming": 1
