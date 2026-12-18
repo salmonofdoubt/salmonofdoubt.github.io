@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:46:01+00:00",
+  "generated_at": "2026-12-18T11:24:27+00:00",
   "engine": "dynamic-state-harvest-2.0",
   "state_mismatches": [
     {
@@ -86,13 +86,6 @@
       "programme_state": "upcoming"
     },
     {
-      "id": "geo_erc_advanced",
-      "name": "ERC Advanced Grant",
-      "error": "503 Server Error: Service Unavailable for url: https://erc.europa.eu/funding/advanced-grants",
-      "last_successful_fetch_at": "2026-12-16T15:17:30+00:00",
-      "programme_state": "upcoming"
-    },
-    {
       "id": "geo_rifs_klaus_toepfer",
       "name": "RIFS Klaus Töpfer Sustainability Fellowship",
       "error": "403 Client Error: Forbidden for url: https://www.rifs-potsdam.de/en/node/11996",
@@ -127,8 +120,8 @@
     }
   ],
   "state_source_counts": {
-    "last_known_good": 9,
-    "registry_fallback": 22,
+    "last_known_good": 8,
+    "registry_fallback": 23,
     "deadline_past_recurring": 2,
     "page_status_closed": 3,
     "registry_fallback_after_fetch_error": 4,

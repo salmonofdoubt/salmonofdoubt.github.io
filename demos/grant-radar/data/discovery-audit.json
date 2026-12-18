@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-17T11:42:05+00:00",
+  "generated_at": "2026-12-18T11:20:13+00:00",
   "engine": "hub-discovery-2.0",
   "discovery_degraded": false,
   "coverage_warning": null,
   "seed_count": 26,
   "seed_pages_attempted": 26,
-  "seed_pages_failed": 7,
-  "links_seen": 4477,
-  "funding_like_links": 471,
+  "seed_pages_failed": 8,
+  "links_seen": 4343,
+  "funding_like_links": 423,
   "candidate_fetches": 300,
-  "pending_review_count": 119,
+  "pending_review_count": 102,
   "status_counts": {
-    "pending_review": 119,
-    "suppressed_non_actionable": 54,
+    "pending_review": 102,
+    "suppressed_non_actionable": 48,
     "rejected": 3,
     "promoted": 3,
     "suppressed_existing": 10,
     "suppressed_stale": 5,
-    "suppressed_generic_page": 5,
-    "suppressed_fetch_error": 45
+    "suppressed_generic_page": 4,
+    "suppressed_fetch_error": 32
   },
   "candidate_type_counts": {
-    "recurring_programme": 60,
-    "funding_call": 92,
+    "recurring_programme": 62,
+    "funding_call": 72,
     "scholarship": 21,
-    "generic_funding_hub": 6,
-    "tender": 20,
-    "unknown": 45
+    "generic_funding_hub": 5,
+    "tender": 15,
+    "unknown": 32
   },
   "seeds": [
     {
@@ -35,9 +35,9 @@
       "url": "https://www.researchireland.ie/funding/",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 105,
-      "funding_like_links": 47,
-      "candidates_fetched": 47
+      "links_seen": 104,
+      "funding_like_links": 46,
+      "candidates_fetched": 46
     },
     {
       "id": "heritage_council_funding_hub",
@@ -123,11 +123,11 @@
       "id": "horizon_cluster6_watch",
       "name": "Horizon Europe Cluster 6 watch",
       "url": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-6-food-bioeconomy-natural-resources-agriculture-and-environment_en",
-      "status": "ok",
-      "fetch_error": null,
-      "links_seen": 135,
-      "funding_like_links": 47,
-      "candidates_fetched": 47
+      "status": "fetch_error",
+      "fetch_error": "429 Client Error: Too Many Requests for url: https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-6-food-bioeconomy-natural-resources-agriculture-and-environment_en",
+      "links_seen": 0,
+      "funding_like_links": 0,
+      "candidates_fetched": 0
     },
     {
       "id": "farming_for_water_hub",
@@ -197,7 +197,7 @@
       "fetch_error": null,
       "links_seen": 642,
       "funding_like_links": 60,
-      "candidates_fetched": 54
+      "candidates_fetched": 60
     },
     {
       "id": "geo_dfg_reinhart_koselleck_watch",
@@ -207,7 +207,7 @@
       "fetch_error": null,
       "links_seen": 644,
       "funding_like_links": 60,
-      "candidates_fetched": 0
+      "candidates_fetched": 42
     },
     {
       "id": "geo_dfg_heisenberg_watch",
@@ -224,7 +224,7 @@
       "name": "Geo watch: ERC Advanced Grant",
       "url": "https://erc.europa.eu/funding/advanced-grants",
       "status": "fetch_error",
-      "fetch_error": "503 Server Error: Service Unavailable for url: https://erc.europa.eu/funding/advanced-grants",
+      "fetch_error": "429 Client Error: Too Many Requests for url: https://erc.europa.eu/apply-grant/advanced-grant",
       "links_seen": 0,
       "funding_like_links": 0,
       "candidates_fetched": 0
@@ -275,7 +275,7 @@
       "url": "https://www.gfz.de/karriere/stellenangebote",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 161,
+      "links_seen": 162,
       "funding_like_links": 0,
       "candidates_fetched": 0
     },
@@ -285,7 +285,7 @@
       "url": "https://www.gfz.de/karriere/stellenangebote/details/10891",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 161,
+      "links_seen": 162,
       "funding_like_links": 0,
       "candidates_fetched": 0
     }
