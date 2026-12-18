@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-12-17T11:53:12.216478+00:00",
-  "latest_generated_at": "2026-12-17T11:53:12.027805+00:00",
+  "generated_at": "2026-12-18T11:33:44.340479+00:00",
+  "latest_generated_at": "2026-12-18T11:33:44.267935+00:00",
   "title": "UrbanForest weekly practical digest",
   "summary": "Top practical signals for urban forest and UrbanForest delivery, funding, evidence, maintenance, and communication.",
   "lane_counts": {
     "ireland-urban-forest-practice": 26,
-    "research-evidence": 43,
-    "funding-opportunities": 20,
+    "research-evidence": 47,
+    "funding-opportunities": 16,
     "design-maintenance-risk": 2,
     "transferable-urbanforest-practice": 2
   },
   "top_benefit_categories": [
     {
       "benefit": "Biodiversity / habitat",
-      "count": 33
+      "count": 37
     },
     {
       "benefit": "Funding / grants",
-      "count": 28
-    },
-    {
-      "benefit": "Community stewardship",
-      "count": 21
+      "count": 24
     },
     {
       "benefit": "Tree survival / maintenance",
-      "count": 21
-    },
-    {
-      "benefit": "Urban heat / shade",
       "count": 20
     },
     {
-      "benefit": "School / education",
+      "benefit": "Urban heat / shade",
+      "count": 19
+    },
+    {
+      "benefit": "Community stewardship",
       "count": 18
+    },
+    {
+      "benefit": "School / education",
+      "count": 17
+    },
+    {
+      "benefit": "Stormwater / SuDS",
+      "count": 17
     },
     {
       "benefit": "Urban forest / NbS",
       "count": 16
     },
     {
-      "benefit": "Stormwater / SuDS",
+      "benefit": "Monitoring / evaluation",
       "count": 16
     },
     {
-      "benefit": "Monitoring / evaluation",
-      "count": 14
-    },
-    {
       "benefit": "Wellbeing / health",
-      "count": 12
-    },
-    {
-      "benefit": "Planning / policy",
-      "count": 8
+      "count": 13
     },
     {
       "benefit": "Soil health",
       "count": 8
+    },
+    {
+      "benefit": "Planning / policy",
+      "count": 7
     }
   ],
   "items": [
@@ -183,37 +183,6 @@
       "urbanforest_relevance": "Opportunity signal: may help fund urban heat / shade, biodiversity / habitat, tree survival / maintenance, school/community planting, monitoring, maintenance, or UrbanForest delivery."
     },
     {
-      "id": "6f4e0ae82572a3f1",
-      "title": "New Ross School Wins National Pollinator Award for Community Wildflower Project - South East Radio",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORlIteGpqajlCVE1EcXZCUnQ3TXpfeS1hVEpiVjFFVUVoVDZtcW9UZ3lHcmZ1NmtiNy1KM3NmRjdrRDJraEhUUTQyZXVqc3dwcXRjWjlzZTBzMVlSVjR4a0RpR2Z5ZkZEeTlENnFsZWFpOGwzSzNYaTEyOVBfZ0tkSmFHczBsOTBiUTlzb0RCeTB1V0xmeU56a1VSY3dyRDdtalNtMXJtemxWUjJYRjI3OGZtdGFuYWQ0QWxMT3VZV0k?oc=5",
-      "section": "funding-opportunities",
-      "source_name": "Google News: school garden tree funding Ireland",
-      "published": "2026-06-08",
-      "score": 86,
-      "practical_score": 133.0,
-      "benefit_categories": [
-        "Biodiversity / habitat",
-        "School / education",
-        "Community stewardship",
-        "Funding / grants"
-      ],
-      "local_relevance": {
-        "score": 8,
-        "label": "Transferable relevance",
-        "matched_terms": [
-          "school"
-        ]
-      },
-      "opportunity_fit": {
-        "fit": "High",
-        "score": 77,
-        "eligible_hint": "Check fit for schools, community groups, universities, local authorities, NGOs, biodiversity projects, monitoring, or maintenance.",
-        "action_needed": "Check deadline, lead applicant, match funding, eligible costs, and whether maintenance or monitoring can be funded."
-      },
-      "research_use_type": "Biodiversity evidence",
-      "urbanforest_relevance": "Opportunity signal: may help fund biodiversity / habitat, school / education, community stewardship, school/community planting, monitoring, maintenance, or UrbanForest delivery."
-    },
-    {
       "id": "073b2523d843a620",
       "title": "New York City’s Living Infrastructure: Funding and Managing NYC’s Urban Forest and Tree Canopy - NYC.gov",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN3NOaGR2RVkwS09NWkNtNFNGeGtVbjc3NHgwZXQ1bE0xZlI5anNNNHRhcGRhQmMtVmQ1MzB3RzZoMkxTUGI1VEdCTGQ1UXBJNDNXNWxNYk9lU09kaGtmdnRUaFJzZUdmRU1nNjVJU1dRckxBMWJ0Q25BbC1ZNlVCY2xLVXljaUhQVG82dm1Gemg5TXZGSTJQWDZ3U1plLVBWVEdNNkFfR0lmM2Y3Q1Z2X1o0dTVlME5HZTJXeGpJRndwdXZlVTBZ?oc=5",
@@ -323,6 +292,32 @@
         "Biodiversity / habitat",
         "Tree survival / maintenance",
         "Monitoring / evaluation"
+      ],
+      "local_relevance": {
+        "score": 0,
+        "label": "Transferable relevance",
+        "matched_terms": []
+      },
+      "opportunity_fit": null,
+      "research_use_type": "Monitoring method",
+      "urbanforest_relevance": "Maintenance signal: useful because urban forests succeed or fail through watering, aftercare, replacement planting, soil care, and stewardship after launch."
+    },
+    {
+      "id": "2d012a6e2b8426e7",
+      "title": "Evaluating the Miyawaki Afforestation Technique in Urban Landscapes: Opportunities and Challenges",
+      "url": "https://doi.org/10.15320/iconarp.2025.326",
+      "section": "research-evidence",
+      "source_name": "Iconarp International J of Architecture and Planning",
+      "published": "2025-06-30",
+      "score": 91,
+      "practical_score": 127.0,
+      "benefit_categories": [
+        "Urban heat / shade",
+        "Biodiversity / habitat",
+        "Soil health",
+        "Stormwater / SuDS",
+        "Tree survival / maintenance",
+        "Planning / policy"
       ],
       "local_relevance": {
         "score": 0,
