@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T17:20:55+00:00",
+    "generated_at": "2026-12-19T20:20:52+00:00",
     "row_count": 250,
     "mode": "daily-snapshot-history",
     "warm_start_window_days": 30,
@@ -4988,22 +4988,22 @@
     },
     {
       "date": "2026-12-19",
-      "captured_at": "2026-12-19T17:20:55+00:00",
-      "demand_mw": 6257.0,
-      "demand_gw": 6.26,
-      "renewables_percent": 36.4,
-      "wind_percent": 36.4,
+      "captured_at": "2026-12-19T20:20:52+00:00",
+      "demand_mw": 5676.0,
+      "demand_gw": 5.68,
+      "renewables_percent": 63.4,
+      "wind_percent": 63.4,
       "solar_percent": 0.0,
-      "imports_percent": 23.5,
-      "residual_percent": 40.1,
-      "co2_g_per_kwh": 191.0,
+      "imports_percent": 0.0,
+      "residual_percent": 36.6,
+      "co2_g_per_kwh": 173.0,
       "co2_available": true,
       "target_gap_pp": 38.7,
       "target_status": "Off track",
       "household_electricity_c_per_kwh": 31.72,
       "household_gas_c_per_kwh": 12.33,
-      "electricity_system_price_eur_per_mwh": 219.91,
-      "electricity_system_price_c_per_kwh_equiv": 21.99,
+      "electricity_system_price_eur_per_mwh": 132.01,
+      "electricity_system_price_c_per_kwh_equiv": 13.2,
       "gas_balancing_price_c_per_kwh": 3.84
     }
   ]
