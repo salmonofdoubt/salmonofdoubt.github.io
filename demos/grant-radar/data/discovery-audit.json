@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-18T11:20:13+00:00",
+  "generated_at": "2026-12-19T10:47:14+00:00",
   "engine": "hub-discovery-2.0",
   "discovery_degraded": false,
   "coverage_warning": null,
   "seed_count": 26,
   "seed_pages_attempted": 26,
-  "seed_pages_failed": 8,
-  "links_seen": 4343,
-  "funding_like_links": 423,
+  "seed_pages_failed": 7,
+  "links_seen": 4550,
+  "funding_like_links": 458,
   "candidate_fetches": 300,
-  "pending_review_count": 102,
+  "pending_review_count": 116,
   "status_counts": {
-    "pending_review": 102,
+    "pending_review": 116,
     "suppressed_non_actionable": 48,
     "rejected": 3,
     "promoted": 3,
     "suppressed_existing": 10,
     "suppressed_stale": 5,
-    "suppressed_generic_page": 4,
-    "suppressed_fetch_error": 32
+    "suppressed_generic_page": 5,
+    "suppressed_fetch_error": 54
   },
   "candidate_type_counts": {
-    "recurring_programme": 62,
-    "funding_call": 72,
-    "scholarship": 21,
-    "generic_funding_hub": 5,
-    "tender": 15,
-    "unknown": 32
+    "recurring_programme": 59,
+    "funding_call": 90,
+    "scholarship": 22,
+    "generic_funding_hub": 6,
+    "tender": 13,
+    "unknown": 54
   },
   "seeds": [
     {
@@ -35,9 +35,9 @@
       "url": "https://www.researchireland.ie/funding/",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 104,
-      "funding_like_links": 46,
-      "candidates_fetched": 46
+      "links_seen": 105,
+      "funding_like_links": 47,
+      "candidates_fetched": 47
     },
     {
       "id": "heritage_council_funding_hub",
@@ -55,7 +55,7 @@
       "url": "https://lawaters.ie/funding/",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 117,
+      "links_seen": 118,
       "funding_like_links": 0,
       "candidates_fetched": 0
     },
@@ -123,11 +123,11 @@
       "id": "horizon_cluster6_watch",
       "name": "Horizon Europe Cluster 6 watch",
       "url": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-6-food-bioeconomy-natural-resources-agriculture-and-environment_en",
-      "status": "fetch_error",
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-6-food-bioeconomy-natural-resources-agriculture-and-environment_en",
-      "links_seen": 0,
-      "funding_like_links": 0,
-      "candidates_fetched": 0
+      "status": "ok",
+      "fetch_error": null,
+      "links_seen": 135,
+      "funding_like_links": 47,
+      "candidates_fetched": 47
     },
     {
       "id": "farming_for_water_hub",
@@ -197,7 +197,7 @@
       "fetch_error": null,
       "links_seen": 642,
       "funding_like_links": 60,
-      "candidates_fetched": 60
+      "candidates_fetched": 54
     },
     {
       "id": "geo_dfg_reinhart_koselleck_watch",
@@ -207,7 +207,7 @@
       "fetch_error": null,
       "links_seen": 644,
       "funding_like_links": 60,
-      "candidates_fetched": 42
+      "candidates_fetched": 0
     },
     {
       "id": "geo_dfg_heisenberg_watch",
@@ -223,20 +223,20 @@
       "id": "geo_erc_advanced_watch",
       "name": "Geo watch: ERC Advanced Grant",
       "url": "https://erc.europa.eu/funding/advanced-grants",
-      "status": "fetch_error",
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://erc.europa.eu/apply-grant/advanced-grant",
-      "links_seen": 0,
-      "funding_like_links": 0,
+      "status": "ok",
+      "fetch_error": null,
+      "links_seen": 160,
+      "funding_like_links": 20,
       "candidates_fetched": 0
     },
     {
       "id": "geo_horizon_energy_supply_watch",
       "name": "Geo watch: Horizon Europe Sustainable, Secure and Competitive Energy Supply",
       "url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/horizon-europe-eu235-million-projects-supporting-sustainable-secure-and-competitive-energy-supply_en",
-      "status": "ok",
-      "fetch_error": null,
-      "links_seen": 92,
-      "funding_like_links": 33,
+      "status": "fetch_error",
+      "fetch_error": "429 Client Error: Too Many Requests for url: https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/horizon-europe-eu235-million-projects-supporting-sustainable-secure-and-competitive-energy-supply_en",
+      "links_seen": 0,
+      "funding_like_links": 0,
       "candidates_fetched": 0
     },
     {
@@ -275,7 +275,7 @@
       "url": "https://www.gfz.de/karriere/stellenangebote",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 162,
+      "links_seen": 163,
       "funding_like_links": 0,
       "candidates_fetched": 0
     },
@@ -285,7 +285,7 @@
       "url": "https://www.gfz.de/karriere/stellenangebote/details/10891",
       "status": "ok",
       "fetch_error": null,
-      "links_seen": 162,
+      "links_seen": 163,
       "funding_like_links": 0,
       "candidates_fetched": 0
     }
