@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:48:33.737355+00:00",
+  "generated_at": "2026-12-20T10:52:21.327536+00:00",
   "note": "Source-led daily radar for Nanny-Delvin: practical Irish catchment signals, waterbody evidence/alerts, grants/opportunities, and research ranked by Trust usefulness.",
   "sections": [
     {
@@ -26,6 +26,35 @@
   "count": 95,
   "items": [
     {
+      "id": "9054ed5c965b23f5",
+      "title": "Inland Fisheries Ireland secures conviction against Uisce Éireann for pollution of Kilkenny river - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYVhBa1pZbEthM0tVeWpoQlpNdkVWUGlUcjI4cFhHSzhkTnFuXzZWYmpJOUtXclh3blA5WFo5XzV6b0pUTnhyTlo3ZmZMVEpOby1fWFQwdWFJLWtCRkJLY0RDSWplQUZpTGx3RlVheTYycTNQZUV2N3EycUdSVVRLcjdCNVVJSWtqb1QtRk5fcTRYODJOYXJrRk83R3pXLWdFUHliQ3N5SWg3ODdtTWRYY0hFbWRqU2VleW9Nem1JeUJKeUlGcWV6UDZuTEZGcjlIZDFlb3llOUxYQVpZVU12aGcxTW1LZDVTOUdiZG1R?oc=5",
+      "summary": "Inland Fisheries Ireland secures conviction against Uisce Éireann for pollution of Kilkenny river Irish Independent",
+      "published": "2026-12-16",
+      "source_id": "google-news-ireland-river-water-quality",
+      "source_name": "Google News: Ireland river water quality",
+      "publisher": "Google News: Ireland river water quality",
+      "section": "ireland-catchment-practice",
+      "theme": "water-quality",
+      "tags": [
+        "water-quality"
+      ],
+      "score": 100,
+      "freshness_status": "fresh",
+      "freshness_label": "4 days old",
+      "pressure_categories": [
+        "general catchment signal"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "General practical signal: may help the Trust track general catchment signal, policy, funding, monitoring, or community action."
+    },
+    {
       "id": "f22075e7bbe09507",
       "title": "Building resilient river systems: a systematic review of nature-based interventions in Ireland",
       "url": "https://doi.org/10.1016/j.nbsj.2026.100405",
@@ -35,12 +64,13 @@
       "source_name": "Nature-Based Solutions",
       "publisher": "Nature-Based Solutions",
       "section": "research-papers",
-      "theme": "citizen-science",
+      "theme": "water-quality",
       "tags": [
         "research",
         "ireland",
-        "citizen-science",
-        "monitoring",
+        "water-quality",
+        "catchment",
+        "agriculture",
         "open-access",
         "review",
         "ireland-first"
@@ -55,12 +85,13 @@
       "openalex_id": "https://openalex.org/W7252724688",
       "pressure_categories": [
         "water quality",
+        "agricultural runoff",
         "NbS / restoration",
         "citizen science / monitoring",
         "habitat / biodiversity"
       ],
       "research_use_type": "Review / evidence synthesis",
-      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, NbS / restoration, citizen science / monitoring."
+      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff, NbS / restoration."
     },
     {
       "id": "4a091e9fa684a202",
@@ -80,7 +111,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "25 days old",
+      "freshness_label": "26 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
@@ -118,7 +149,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "30 days old",
+      "freshness_label": "31 days old",
       "pressure_categories": [
         "funding / grant"
       ],
@@ -153,7 +184,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "38 days old",
+      "freshness_label": "39 days old",
       "pressure_categories": [
         "NbS / restoration"
       ],
@@ -325,7 +356,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "487 days old · background",
+      "freshness_label": "488 days old · background",
       "pressure_categories": [
         "nutrients",
         "habitat / biodiversity",
@@ -918,11 +949,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2020 · 492 citations · open access",
+      "freshness_label": "2020 · 493 citations · open access",
       "practical_fit": "High practical fit · Comparable temperate relevance",
       "geographic_relevance": "Comparable temperate relevance",
       "doi": "https://doi.org/10.2166/bgs.2020.932",
-      "cited_by_count": 492,
+      "cited_by_count": 493,
       "openalex_id": "https://openalex.org/W2999551343",
       "pressure_categories": [
         "NbS / restoration",
@@ -1024,11 +1055,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2018 · 200 citations · open access",
+      "freshness_label": "2018 · 201 citations · open access",
       "practical_fit": "High practical fit · Ireland / direct relevance",
       "geographic_relevance": "Ireland / direct relevance",
       "doi": "https://doi.org/10.1016/j.scitotenv.2018.07.243",
-      "cited_by_count": 200,
+      "cited_by_count": 201,
       "openalex_id": "https://openalex.org/W2882980423",
       "pressure_categories": [
         "water quality",
@@ -1163,11 +1194,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2016 · 1772 citations · open access",
+      "freshness_label": "2016 · 1773 citations · open access",
       "practical_fit": "High practical fit · Comparable temperate relevance",
       "geographic_relevance": "Comparable temperate relevance",
       "doi": "https://doi.org/10.1016/j.scitotenv.2016.11.106",
-      "cited_by_count": 1772,
+      "cited_by_count": 1773,
       "openalex_id": "https://openalex.org/W2557411037",
       "pressure_categories": [
         "NbS / restoration"
@@ -2029,7 +2060,7 @@
       ],
       "score": 97,
       "freshness_status": "fresh",
-      "freshness_label": "51 days old",
+      "freshness_label": "52 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "NbS / restoration"
@@ -2133,7 +2164,7 @@
       ],
       "score": 93,
       "freshness_status": "reference",
-      "freshness_label": "499 days old · background",
+      "freshness_label": "500 days old · background",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -2234,7 +2265,7 @@
       ],
       "score": 90,
       "freshness_status": "fresh",
-      "freshness_label": "12 days old",
+      "freshness_label": "13 days old",
       "pressure_categories": [
         "agricultural runoff"
       ],
@@ -2263,7 +2294,7 @@
       ],
       "score": 90,
       "freshness_status": "fresh",
-      "freshness_label": "82 days old",
+      "freshness_label": "83 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "citizen science / monitoring",
@@ -2286,6 +2317,43 @@
       "research_use_type": "Monitoring method"
     },
     {
+      "id": "9f87e0ec90efb7ec",
+      "title": "From black bees to bat boxes: Louth groups share €100k environmental funding - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV3hCV1NVUDYxR0lNUVA2Z0JSUzRFcU10bGV1cWh2b1dtdDJZZlNJZzZhMzI5Z1FOZWYxVkh0RjlzeE9kVl9UbmNnZ3JFdWk4RGdYTU1aWUhmb2k3b3o2elZCQmxOV2xsTnQxdlJZTkJKWjNxdjZDaDZDX1h5czRxcU9lbXhONVpoUWpJNEZmSWYwN2d6bmZ1WFhjTG04NE9WNEd3eDI2MHJmNnBWRWNOelIyQjVDTEt2VXdha0NsWEpOaHI2VV9DMElaSQ?oc=5",
+      "summary": "From black bees to bat boxes: Louth groups share €100k environmental funding Irish Independent",
+      "published": "2026-11-08",
+      "source_id": "google-news-community-water-grants",
+      "source_name": "Google News: water and biodiversity grants Ireland",
+      "publisher": "Google News: water and biodiversity grants Ireland",
+      "section": "grants-opportunities",
+      "theme": "grant",
+      "tags": [
+        "grant"
+      ],
+      "score": 89,
+      "freshness_status": "fresh",
+      "freshness_label": "42 days old",
+      "pressure_categories": [
+        "habitat / biodiversity",
+        "funding / grant"
+      ],
+      "local_relevance": {
+        "score": 32,
+        "label": "Moderate local relevance",
+        "matched_terms": [
+          "Ireland",
+          "louth"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support habitat / biodiversity, funding / grant, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "High",
+        "score": 77,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      }
+    },
+    {
       "id": "5821ef6dd0c20b6f",
       "title": "Agri jobs: Meath water quality EIP seeks community animator - Irish Farmers Journal",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXZON2w4WXFFUUZYNmpwaXNEdkNFN3l5cldIajhBWXo0aDBPd0g3elFESFFoeW51bkRUaFZ1UHptVUVnaXVwcF9WVnRMbGIwODVKR1hPTlRRcUNsMkdOWlVuUXFUWk02SDhtYWFiTU5KMTBoRmZlRlRhYW9OSjJEOHE2VUthOHdHSGhrajk0X1VpVnBZQjN2cDkxVmgwR0N6UE5HLVViQ2M?oc=5",
@@ -2301,7 +2369,7 @@
       ],
       "score": 89,
       "freshness_status": "fresh",
-      "freshness_label": "77 days old",
+      "freshness_label": "78 days old",
       "pressure_categories": [
         "agricultural runoff"
       ],
@@ -2368,7 +2436,7 @@
       ],
       "score": 88,
       "freshness_status": "fresh",
-      "freshness_label": "12 days old",
+      "freshness_label": "13 days old",
       "pressure_categories": [
         "nutrients",
         "incident / alert"
@@ -2402,7 +2470,7 @@
       ],
       "score": 88,
       "freshness_status": "fresh",
-      "freshness_label": "57 days old",
+      "freshness_label": "58 days old",
       "pressure_categories": [
         "river ecology",
         "agricultural runoff",
@@ -2472,7 +2540,7 @@
       ],
       "score": 87,
       "freshness_status": "fresh",
-      "freshness_label": "36 days old",
+      "freshness_label": "37 days old",
       "pressure_categories": [
         "septic / domestic wastewater",
         "funding / grant"
@@ -2493,40 +2561,33 @@
       }
     },
     {
-      "id": "09e109d73c5e2985",
-      "title": "Naul man angry over Delvin River pollution incidents - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWRRRmtVMWJkQTJNNHRSdUpFcExILVVYeUtENWdhbDRSVU9VRnotZFBEektIVWN2TnJDbW9JYUg3WUV3S1FFLTkzbDZfNUJxQmZJX25zN2MwZzVhMGZ3dUhyRERMZVVjcjdMTDJLampSQ3BYWFlzeEFoV3U0MUpROWEzQ0V6ZmkxSkFnb1IxZ3ZKWXc1TmptZjdFX3ZHNWFGNHBqSzc1dS1lYTcyS1Fj?oc=5",
-      "summary": "Naul man angry over Delvin River pollution incidents Irish Independent",
-      "published": "2020-06-13",
-      "source_id": "google-news-nanny-delvin-local",
-      "source_name": "Google News: Nanny-Delvin local catchment",
-      "publisher": "Google News: Nanny-Delvin local catchment",
+      "id": "04cb05b68c891c5e",
+      "title": "Oil-like substance sparks pollution fears over Waterford city river - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU0YwUEh6S1pBUVZCWnNScDBQb1oyWVNQTGR1YVM4QkNmc1ZMbzRwbGtZMGdKZmhoMFlhbGtsY21mRS1DR1dVTWtfLUdVRzFtempLdk9NbEZUVG41dUo0NUNNNFJ4VGZJeTZHN3AzTUJ0bHg5OThJOWZTYTktR19RVjh0R2ZHLTZTTkloR1plV21jNDNXZVhzYUQ1d1NBVTFrSFRsVERzSU45Nzdod3lPczlqUzJDQ3Q1SVVvZVFFQk8wcGwzZmdJ?oc=5",
+      "summary": "Oil-like substance sparks pollution fears over Waterford city river Irish Independent",
+      "published": "2026-12-17",
+      "source_id": "google-news-ireland-river-water-quality",
+      "source_name": "Google News: Ireland river water quality",
+      "publisher": "Google News: Ireland river water quality",
       "section": "ireland-catchment-practice",
-      "theme": "nanny-delvin-local",
+      "theme": "water-quality",
       "tags": [
-        "nanny-delvin-local",
-        "water-quality",
-        "incident-alert"
+        "water-quality"
       ],
-      "score": 87,
-      "freshness_status": "reference",
-      "freshness_label": "2380 days old · background",
+      "score": 86,
+      "freshness_status": "fresh",
+      "freshness_label": "3 days old",
       "pressure_categories": [
-        "incident / alert"
+        "general catchment signal"
       ],
       "local_relevance": {
-        "score": 100,
-        "label": "High local relevance",
+        "score": 10,
+        "label": "Ireland-wide relevance",
         "matched_terms": [
-          "Ireland",
-          "delvin",
-          "delvin river",
-          "nanny",
-          "nanny-delvin",
-          "naul"
+          "Ireland"
         ]
       },
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
+      "action_relevance": "General practical signal: may help the Trust track general catchment signal, policy, funding, monitoring, or community action."
     },
     {
       "id": "eb4363ce8387d823",
@@ -2544,7 +2605,7 @@
       ],
       "score": 85,
       "freshness_status": "fresh",
-      "freshness_label": "88 days old",
+      "freshness_label": "89 days old",
       "pressure_categories": [
         "agricultural runoff",
         "policy / governance"
@@ -2749,7 +2810,7 @@
       ],
       "score": 82,
       "freshness_status": "fresh",
-      "freshness_label": "25 days old",
+      "freshness_label": "26 days old",
       "pressure_categories": [
         "funding / grant",
         "policy / governance"
@@ -2852,7 +2913,7 @@
       ],
       "score": 80,
       "freshness_status": "reference",
-      "freshness_label": "185 days old · background",
+      "freshness_label": "186 days old · background",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -2917,7 +2978,7 @@
       ],
       "score": 79,
       "freshness_status": "fresh",
-      "freshness_label": "67 days old",
+      "freshness_label": "68 days old",
       "pressure_categories": [
         "septic / domestic wastewater",
         "funding / grant"
@@ -2953,7 +3014,7 @@
       ],
       "score": 79,
       "freshness_status": "reference",
-      "freshness_label": "197 days old · background",
+      "freshness_label": "198 days old · background",
       "pressure_categories": [
         "incident / alert"
       ],
@@ -2982,7 +3043,7 @@
       ],
       "score": 79,
       "freshness_status": "reference",
-      "freshness_label": "197 days old · background",
+      "freshness_label": "198 days old · background",
       "pressure_categories": [
         "incident / alert"
       ],
@@ -3011,7 +3072,7 @@
       ],
       "score": 78,
       "freshness_status": "fresh",
-      "freshness_label": "83 days old",
+      "freshness_label": "84 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "citizen science / monitoring",
@@ -3050,7 +3111,7 @@
       ],
       "score": 78,
       "freshness_status": "fresh",
-      "freshness_label": "85 days old",
+      "freshness_label": "86 days old",
       "pressure_categories": [
         "agricultural runoff",
         "incident / alert"
@@ -3081,7 +3142,7 @@
       ],
       "score": 78,
       "freshness_status": "reference",
-      "freshness_label": "198 days old · background",
+      "freshness_label": "199 days old · background",
       "pressure_categories": [
         "river ecology",
         "funding / grant",
@@ -3119,7 +3180,7 @@
       ],
       "score": 77,
       "freshness_status": "fresh",
-      "freshness_label": "58 days old",
+      "freshness_label": "59 days old",
       "pressure_categories": [
         "septic / domestic wastewater",
         "funding / grant"
@@ -3155,7 +3216,7 @@
       ],
       "score": 77,
       "freshness_status": "fresh",
-      "freshness_label": "66 days old",
+      "freshness_label": "67 days old",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -3184,7 +3245,7 @@
       ],
       "score": 77,
       "freshness_status": "reference",
-      "freshness_label": "214 days old · background",
+      "freshness_label": "215 days old · background",
       "pressure_categories": [
         "septic / domestic wastewater",
         "policy / governance"
@@ -3214,7 +3275,7 @@
       ],
       "score": 77,
       "freshness_status": "reference",
-      "freshness_label": "214 days old · background",
+      "freshness_label": "215 days old · background",
       "pressure_categories": [
         "septic / domestic wastewater",
         "policy / governance"
@@ -3246,7 +3307,7 @@
       ],
       "score": 77,
       "freshness_status": "reference",
-      "freshness_label": "399 days old · background",
+      "freshness_label": "400 days old · background",
       "pressure_categories": [
         "birds / wetland ecology",
         "habitat / biodiversity",
@@ -3284,7 +3345,7 @@
       ],
       "score": 77,
       "freshness_status": "reference",
-      "freshness_label": "1141 days old · background",
+      "freshness_label": "1142 days old · background",
       "pressure_categories": [
         "septic / domestic wastewater",
         "funding / grant"
@@ -3300,73 +3361,6 @@
       "opportunity_fit": {
         "fit": "Medium",
         "score": 63,
-        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
-        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      }
-    },
-    {
-      "id": "140a55b859e48b5e",
-      "title": "Uisce Éireann convicted over pollution of Kilkenny river - Water Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzZmTHZHZnhaM3c1Ynluc0dsaFJxbmpzeXhvMTNna29LQW1Gbll4Y2hydjQ2LVh3YVEyU19YcHV3bzFRaVN5eWkyRV91NDFvM25OWlBxMXQwdWVKLTJDQ0ZRZ2ZCNnRfY3lWZjVXdDhxTHQ1NTdlQTRMQndSaVo3Y0FyRDFhWlpZRFBXaWdxUEU2WXQzVU1yTDcyTlVhTV9rTUE?oc=5",
-      "summary": "Uisce Éireann convicted over pollution of Kilkenny river Water Magazine",
-      "published": "2026-12-15",
-      "source_id": "google-news-ireland-river-water-quality",
-      "source_name": "Google News: Ireland river water quality",
-      "publisher": "Google News: Ireland river water quality",
-      "section": "ireland-catchment-practice",
-      "theme": "water-quality",
-      "tags": [
-        "water-quality"
-      ],
-      "score": 76,
-      "freshness_status": "fresh",
-      "freshness_label": "4 days old",
-      "pressure_categories": [
-        "general catchment signal"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "General practical signal: may help the Trust track general catchment signal, policy, funding, monitoring, or community action."
-    },
-    {
-      "id": "5a44b9fad9f13f70",
-      "title": "Connecting a local community to their river in Co Tyrone - Department of Agriculture, Environment and Rural Affairs",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUFNxRVdlMG1CWV9feVY2YXBvUng4dHJjMVdjM2ttVXFQUXdhQjRWa2oyUWlPYWNkYmtZaEVEbDE1WHM1dElVVThLbVQ2UTRRU3JYV3RSZ05IWXk5dks4d2Q1OXFkUHNUSF9OSTlYbU5odnhlTDBuZWdOQnJZQ1Z3aVlXY3dwcEEyWUNINXpB?oc=5",
-      "summary": "Connecting a local community to their river in Co Tyrone Department of Agriculture, Environment and Rural Affairs",
-      "published": "2026-09-21",
-      "source_id": "google-news-community-water-grants",
-      "source_name": "Google News: water and biodiversity grants Ireland",
-      "publisher": "Google News: water and biodiversity grants Ireland",
-      "section": "waterbody-evidence-alerts",
-      "theme": "catchment",
-      "tags": [
-        "catchment"
-      ],
-      "score": 76,
-      "freshness_status": "fresh",
-      "freshness_label": "89 days old",
-      "pressure_categories": [
-        "agricultural runoff",
-        "habitat / biodiversity",
-        "funding / grant",
-        "policy / governance"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Funding signal for the Trust: check whether this can support agricultural runoff, habitat / biodiversity, funding / grant, citizen science, engagement, or small catchment actions.",
-      "opportunity_fit": {
-        "fit": "High",
-        "score": 95,
         "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
         "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
       }
