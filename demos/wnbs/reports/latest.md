@@ -1,6 +1,6 @@
-# Water NbS Story Radar · 2026-12-19
+# Water NbS Story Radar · 2026-12-20
 
-Generated: 2026-12-19T10:53:59.778843+00:00
+Generated: 2026-12-20T10:57:13.672891+00:00
 Candidates: 142 from 12 sources
 NDRT local case-study candidates imported: 6
 
@@ -8,56 +8,7 @@ Editorial lens: practical measures that improve surface water quality, aquatic e
 
 ## Editorial picks to consider
 
-### 1. Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment
-
-Score: 100 · excellent · Source: EPA Ireland News Releases
-
-URL: https://www.epa.ie/news-releases/news-releases-2026/poor-management-of-wastewater-treatment-plants-by-uisce-eireann-continues-to-harm-our-environment.php
-
-Angle: WFD, monitoring and evidence
-
-Freshness: Current enough for LinkedIn if the practical water hook is strong.
-
-Water signal: Strong water-quality/ecology signal detected. Evidence terms: water quality, catchment, wfd, bathing water.
-
-Practical signal: Practical delivery signal detected. Evidence terms: monitoring, evidence, maintenance, operation, delivery.
-
-Brand fit: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
-
-Summary: he EPA published its Urban Wastewater Treatment in 2025 report today, which highlights the need to accelerate the delivery of wastewater infrastructure and improve the operation and maintenance of existing treatment plants.
-
-LinkedIn draft:
-
-A practical Water NbS signal for Ireland.
-
-Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment
-
-This caught my attention because it connects land management with what ultimately matters in a catchment: cleaner surface water, healthier aquatic ecology, and better conditions for water-related biodiversity.
-
-For me, the useful question is not simply whether a project is green or nature-based. The useful question is whether it changes a pressure pathway.
-
-What I would look for:
-• pressure reduced: nutrients, sediment, runoff, hydromorphological alteration, or habitat fragmentation
-• catchment position: source area, pathway, riparian zone, floodplain, wetland, drain, stream, or receiving water
-• practical intervention: buffer, wetland, pond, SuDS feature, peatland rewetting, river restoration, fencing, planting, or flow attenuation
-• monitoring evidence: chemistry, sediment, flow, macroinvertebrates, fish, habitat condition, or ecological status
-• repeatability: whether this can be maintained and applied elsewhere in Ireland
-
-My take: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
-
-This is where Nature-based Solutions become serious: not as decorative greening, but as practical catchment infrastructure that supports water quality, ecology, and biodiversity.
-
-Source:
-EPA Ireland News Releases. (2026-11-04). Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment.
-https://www.epa.ie/news-releases/news-releases-2026/poor-management-of-wastewater-treatment-plants-by-uisce-eireann-continues-to-harm-our-environment.php
-
-#NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
-
-Decision: [ ] pick  [ ] watch  [ ] reject
-
----
-
-### 2. Divided opinion on bypass options for Meath 'bottleneck' - RTE.ie
+### 1. Divided opinion on bypass options for Meath 'bottleneck' - RTE.ie
 
 Score: 88 · excellent · Source: Google News: Julianstown Traffic Relief Scheme
 
@@ -97,6 +48,55 @@ Google News: Julianstown Traffic Relief Scheme. (2026-11-20). Divided opinion on
 https://news.google.com/rss/articles/CBMigwFBVV95cUxONVB1YjFGQnBaMHVPa05VUEtnbmZUYzRMLThyN19qZVEwYlNMNkY5YU01eHEtTGhIQUlxdk9lUzJIcmpjRHVqakx4WDlBbGktMWRObFZ5d0txQnVuczZsNHVkSjdLMVR0M2p4T1J3dU15cGcyVzhGWkJhSWVLdV9fSFhQUQ
 
 #NatureBasedSolutions #CatchmentManagement #Riparian #WaterQuality #Planning #Ireland
+
+Decision: [ ] pick  [ ] watch  [ ] reject
+
+---
+
+### 2. Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment
+
+Score: 72 · strong · Source: EPA Ireland News Releases
+
+URL: https://www.epa.ie/news-releases/news-releases-2026/poor-management-of-wastewater-treatment-plants-by-uisce-eireann-continues-to-harm-our-environment.php
+
+Angle: WFD, monitoring and evidence
+
+Freshness: No longer fresh news; use only if it gives useful policy, design, or delivery context.
+
+Water signal: Strong water-quality/ecology signal detected. Evidence terms: water quality, catchment, wfd, bathing water.
+
+Practical signal: Practical delivery signal detected. Evidence terms: monitoring, evidence, maintenance, operation, delivery.
+
+Brand fit: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
+
+Summary: he EPA published its Urban Wastewater Treatment in 2025 report today, which highlights the need to accelerate the delivery of wastewater infrastructure and improve the operation and maintenance of existing treatment plants.
+
+LinkedIn draft:
+
+A practical Water NbS signal for Ireland.
+
+Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment
+
+This caught my attention because it connects land management with what ultimately matters in a catchment: cleaner surface water, healthier aquatic ecology, and better conditions for water-related biodiversity.
+
+For me, the useful question is not simply whether a project is green or nature-based. The useful question is whether it changes a pressure pathway.
+
+What I would look for:
+• pressure reduced: nutrients, sediment, runoff, hydromorphological alteration, or habitat fragmentation
+• catchment position: source area, pathway, riparian zone, floodplain, wetland, drain, stream, or receiving water
+• practical intervention: buffer, wetland, pond, SuDS feature, peatland rewetting, river restoration, fencing, planting, or flow attenuation
+• monitoring evidence: chemistry, sediment, flow, macroinvertebrates, fish, habitat condition, or ecological status
+• repeatability: whether this can be maintained and applied elsewhere in Ireland
+
+My take: Strong fit because it lets you discuss measurable outcomes, traceability, and whether interventions improve ecological status.
+
+This is where Nature-based Solutions become serious: not as decorative greening, but as practical catchment infrastructure that supports water quality, ecology, and biodiversity.
+
+Source:
+EPA Ireland News Releases. (2026-11-04). Poor management of wastewater treatment plants by Uisce Éireann continues to harm our environment.
+https://www.epa.ie/news-releases/news-releases-2026/poor-management-of-wastewater-treatment-plants-by-uisce-eireann-continues-to-harm-our-environment.php
+
+#NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
 
 Decision: [ ] pick  [ ] watch  [ ] reject
 
