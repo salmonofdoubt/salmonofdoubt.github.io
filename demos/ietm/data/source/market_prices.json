@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T23:17:42+00:00",
+    "generated_at": "2026-12-22T11:19:05+00:00",
     "mode": "system-market-price-layer",
     "caveat": "Market/system prices are not household tariffs. Household affordability remains the SEAI semi-annual price layer.",
     "sources": [
@@ -12,24 +12,24 @@
   "market_prices": [
     {
       "label": "Electricity system price",
-      "value": "193.23 \u20ac/MWh",
-      "numeric_value": 193.23,
+      "value": "142.76 \u20ac/MWh",
+      "numeric_value": 142.76,
       "unit": "\u20ac/MWh",
-      "equivalent_value": "19.32 c/kWh",
-      "numeric_value_c_per_kwh": 19.32,
+      "equivalent_value": "14.28 c/kWh",
+      "numeric_value_c_per_kwh": 14.28,
       "status": "mapped",
-      "period": "2026-12-21",
+      "period": "2026-12-22",
       "freshness": "latest settlement period visible on Smart Grid Dashboard",
       "source": "EirGrid Smart Grid Dashboard imbalance settlement price",
       "source_url": "https://www.smartgriddashboard.com/roi/market-pricing/",
       "detail": "Latest electricity imbalance settlement price. This is a system/market signal, not a household electricity tariff.",
       "stats": {
-        "latest_eur_per_mwh": 193.23,
-        "latest_c_per_kwh_equivalent": 19.32,
-        "dashboard_date": "21/12/2026",
-        "latest_line": "193.23",
-        "daily_min_eur_per_mwh": 100.5,
-        "daily_max_eur_per_mwh": 517.96
+        "latest_eur_per_mwh": 142.76,
+        "latest_c_per_kwh_equivalent": 14.28,
+        "dashboard_date": "22/12/2026",
+        "latest_line": "142.76",
+        "daily_min_eur_per_mwh": 87.48,
+        "daily_max_eur_per_mwh": 248.91
       }
     },
     {
