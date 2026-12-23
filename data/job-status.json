@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:16:05+00:00",
+  "generated_at": "2026-12-23T21:57:42+00:00",
   "schema_version": "1.0.0",
   "job_count": 5,
   "jobs": [
@@ -10,10 +10,10 @@
       "frequency": "hourly",
       "public": true,
       "maturity": "Monitor",
-      "status": "stale",
-      "message": "Data missed the fresh window but is not yet offline.",
+      "status": "offline",
+      "message": "Data is older than the accepted stale window.",
       "last_success_at": "2026-12-23T12:40:33+00:00",
-      "data_age_hours": 4.59,
+      "data_age_hours": 9.29,
       "landing_page": "demos/ietm/",
       "files": [
         {
@@ -50,7 +50,7 @@
       "status": "fresh",
       "message": "Data is within the expected freshness window.",
       "last_success_at": "2026-12-23T12:37:32+00:00",
-      "data_age_hours": 4.64,
+      "data_age_hours": 9.34,
       "landing_page": "demos/urbanforest/",
       "files": [
         {
@@ -80,7 +80,7 @@
       "status": "fresh",
       "message": "Data is within the expected freshness window.",
       "last_success_at": "2026-12-23T12:21:46+00:00",
-      "data_age_hours": 4.91,
+      "data_age_hours": 9.6,
       "landing_page": "demos/ndrt/",
       "files": [
         {
@@ -110,7 +110,7 @@
       "status": "fresh",
       "message": "Data is within the expected freshness window.",
       "last_success_at": "2026-12-23T12:29:02+00:00",
-      "data_age_hours": 4.78,
+      "data_age_hours": 9.48,
       "landing_page": "demos/birds/",
       "files": [
         {
@@ -140,7 +140,7 @@
       "status": "offline",
       "message": "Data is older than the accepted stale window.",
       "last_success_at": "2026-05-20T15:07:41+00:00",
-      "data_age_hours": 5210.14,
+      "data_age_hours": 5214.83,
       "landing_page": "demos/ilpf/",
       "files": [
         {
