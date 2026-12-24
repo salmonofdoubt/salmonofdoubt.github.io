@@ -1,6 +1,6 @@
-# Water NbS Story Radar · 2026-12-23
+# Water NbS Story Radar · 2026-12-24
 
-Generated: 2026-12-23T12:30:32.243338+00:00
+Generated: 2026-12-24T12:38:50.545065+00:00
 Candidates: 160 from 12 sources
 NDRT local case-study candidates imported: 6
 
