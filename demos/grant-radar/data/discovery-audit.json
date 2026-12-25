@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:29:07+00:00",
+  "generated_at": "2026-12-25T12:15:08+00:00",
   "engine": "hub-discovery-2.0",
   "discovery_degraded": false,
   "coverage_warning": null,
@@ -9,24 +9,24 @@
   "links_seen": 4642,
   "funding_like_links": 491,
   "candidate_fetches": 300,
-  "pending_review_count": 117,
+  "pending_review_count": 120,
   "status_counts": {
-    "pending_review": 117,
-    "suppressed_non_actionable": 49,
+    "pending_review": 120,
+    "suppressed_non_actionable": 55,
     "rejected": 3,
     "promoted": 3,
     "suppressed_existing": 10,
     "suppressed_stale": 5,
     "suppressed_generic_page": 5,
-    "suppressed_fetch_error": 54
+    "suppressed_fetch_error": 39
   },
   "candidate_type_counts": {
     "recurring_programme": 59,
-    "funding_call": 91,
+    "funding_call": 94,
     "scholarship": 22,
     "generic_funding_hub": 6,
-    "tender": 14,
-    "unknown": 54
+    "tender": 20,
+    "unknown": 39
   },
   "seeds": [
     {
@@ -94,7 +94,7 @@
       "name": "Geological Survey Ireland geoheritage watch",
       "url": "https://www.gsi.ie/en-ie/programmes-and-projects/geoheritage/projects/Pages/Annual-Geoheritage-Grant-Funding.aspx",
       "status": "fetch_error",
-      "fetch_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "fetch_error": "HTTPSConnectionPool(host='www.gsi.ie', port=443): Max retries exceeded with url: /en-ie/programmes-and-projects/geoheritage/projects/Pages/Annual-Geoheritage-Grant-Funding.aspx (Caused by NewConnectionError(\"HTTPSConnection(host='www.gsi.ie', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
       "links_seen": 0,
       "funding_like_links": 0,
       "candidates_fetched": 0
