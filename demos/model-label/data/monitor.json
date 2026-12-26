@@ -4,7 +4,7 @@
     "openai-cards": {
       "source_id": "openai-cards",
       "url": "https://deploymentsafety.openai.com/",
-      "last_attempt": "2026-12-25T12:39:18Z",
+      "last_attempt": "2026-12-26T11:58:01Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -12,7 +12,7 @@
       "final_url": "https://deploymentsafety.openai.com/",
       "http_status": 200,
       "sha256": "5b4dc052539674e2e72ae9f859462f320a0afa96f879174ef405843330b9d1bd",
-      "last_success": "2026-12-25T12:39:18Z",
+      "last_success": "2026-12-26T11:58:01Z",
       "language": "en",
       "characters": 951,
       "excerpt": "Skip to content\nDeployment Safety Hub\nDeployment safety\nSharing the technical work we do to make our systems safe, including how deployed models perform in evaluations, the risks we measure, and the steps we take to impr",
@@ -23,45 +23,45 @@
     "openai-training": {
       "source_id": "openai-training",
       "url": "https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed",
-      "last_attempt": "2026-12-25T12:39:19Z",
+      "last_attempt": "2026-12-26T11:58:02Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
       "title": "How ChatGPT and our foundation models are developed | OpenAI Help Center",
       "final_url": "https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed",
       "http_status": 200,
-      "sha256": "59aaa40b7288b4bfd2cfbffc331a9eb254a94f669d5c531b23b0f42da4dee0f3",
-      "last_success": "2026-12-25T12:39:19Z",
+      "sha256": "8e7877414ffee7b6efdf5101079d66ba5729f1f603e15d850693953106d952d3",
+      "last_success": "2026-12-26T11:58:03Z",
       "language": "en-US",
-      "characters": 12886,
-      "excerpt": "OpenAI Support\nLanguageEnglish\nLogin\nHow ChatGPT and our foundation models are developed\nLearn more about how we develop our models and apply them in products like ChatGPT.\nUpdated: 9 days ago\nOpenAI’s foundation models,",
+      "characters": 12887,
+      "excerpt": "OpenAI Support\nLanguageEnglish\nLogin\nHow ChatGPT and our foundation models are developed\nLearn more about how we develop our models and apply them in products like ChatGPT.\nUpdated: 10 days ago\nOpenAI’s foundation models",
       "page_last_modified": null,
       "review_needed": true,
-      "changed_at": "2026-12-25T12:39:19Z"
+      "changed_at": "2026-12-26T11:58:03Z"
     },
     "gemini-cards": {
       "source_id": "gemini-cards",
       "url": "https://deepmind.google/models/model-cards/",
-      "last_attempt": "2026-12-25T12:39:20Z",
+      "last_attempt": "2026-12-26T11:58:03Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
-      "title": "Google DeepMind model cards",
+      "title": "Model cards — Google DeepMind",
       "final_url": "https://deepmind.google/models/model-cards/",
       "http_status": 200,
-      "sha256": "2bf92d417a603cdd9680ad97cc01c83a002853065779b6ded6e6bf02947d0b17",
-      "last_success": "2026-12-25T12:39:21Z",
-      "language": null,
-      "characters": 18077,
-      "excerpt": "�\b\u0000\u0000\u0000\u0000\u0000\u0002���z\u001bG���}����ۖwX �\u0007��iY>�ݔ�dyڽ�p�@��\u0005��(�\u0014���ً�/��핼�d\u0015P8� \u0001R�\u001b� \u0014��2###\"####\n�k;j�����\u0019�{O\n��k��8n��p\u0018t�v0\u000e��q�ﶛ_�~�������ǯ�����y3\n�N\u0018��<���ku�Q\n����_O�E�q8\u00187\u000f�a3l��\u000745\n���'݋�;\u0012���?\n���^���e�=�\u0000�E�\u0015���;莻AϏ[A/l",
+      "sha256": "63045b0bb8a90684ee1957d0309b3191be73de6c8f95ad6fb13a5aa45d726105",
+      "last_success": "2026-12-26T11:58:04Z",
+      "language": "en",
+      "characters": 4370,
+      "excerpt": "Skip to main content\nBuild with Gemini\nTry Gemini\nModel cards\nSimple, structured overviews of how an advanced AI model was designed and evaluated.\nGemini\nGenerative models\nRobotics\nGemma\nGemini\nOur most intelligent AI mo",
       "page_last_modified": null,
       "review_needed": true,
-      "changed_at": "2026-12-24T12:49:14Z"
+      "changed_at": "2026-12-26T11:58:04Z"
     },
     "gemini-policy": {
       "source_id": "gemini-policy",
       "url": "https://gemini.google/policy-guidelines/",
-      "last_attempt": "2026-12-25T12:39:22Z",
+      "last_attempt": "2026-12-26T11:58:05Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -69,7 +69,7 @@
       "final_url": "https://gemini.google/policy-guidelines/",
       "http_status": 200,
       "sha256": "05642b9b90515e3aa64e13544a58e40274736601dac7d7d8435195109811550d",
-      "last_success": "2026-12-25T12:39:23Z",
+      "last_success": "2026-12-26T11:58:07Z",
       "language": "en-US",
       "characters": 3963,
       "excerpt": "Skip to main content\nSubscriptions\nWhat's New\nTry Gemini\nPolicy guidelines for the Gemini app\nOur goal for the Gemini app is to be maximally helpful to users, while avoiding outputs that could cause real-world harm or of",
@@ -80,7 +80,7 @@
     "claude-transparency": {
       "source_id": "claude-transparency",
       "url": "https://www.anthropic.com/transparency",
-      "last_attempt": "2026-12-25T12:39:23Z",
+      "last_attempt": "2026-12-26T11:58:08Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -88,7 +88,7 @@
       "final_url": "https://www.anthropic.com/transparency",
       "http_status": 200,
       "sha256": "bca95aee201096f1776d03cc036cd044b926f02665934f041531629a42328ca7",
-      "last_success": "2026-12-25T12:39:24Z",
+      "last_success": "2026-12-26T11:58:08Z",
       "language": "en",
       "characters": 164408,
       "excerpt": "Skip to main content\nAnthropic’s Transparency Hub\nA look at Anthropic's key processes, programs, and practices for responsible AI development.\n01Model Report\n02System Trust and Reporting\n03Voluntary Commitments\n01Model R",
@@ -99,7 +99,7 @@
     "claude-constitution": {
       "source_id": "claude-constitution",
       "url": "https://www.anthropic.com/constitution",
-      "last_attempt": "2026-12-25T12:39:24Z",
+      "last_attempt": "2026-12-26T11:58:09Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -107,7 +107,7 @@
       "final_url": "https://www.anthropic.com/constitution",
       "http_status": 200,
       "sha256": "296679f8dc81693e3c3510bea1ed14fe52d44b746d0fd1104ee2d13e58ebef88",
-      "last_success": "2026-12-25T12:39:25Z",
+      "last_success": "2026-12-26T11:58:09Z",
       "language": "en",
       "characters": 108114,
       "excerpt": "Skip to main content\nClaude’s constitution\nOur vision for Claude’s character\nDecember 2026\nPreface\nClaude’s constitution is a detailed description of Anthropic’s intentions for Claude’s values and behavior. It’s the fina",
@@ -118,7 +118,7 @@
     "america-faq": {
       "source_id": "america-faq",
       "url": "https://america.gov/faq",
-      "last_attempt": "2026-12-25T12:39:25Z",
+      "last_attempt": "2026-12-26T11:58:10Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -126,7 +126,7 @@
       "title": "Frequently asked questions – America.gov",
       "final_url": "https://america.gov/faq",
       "sha256": "80ff78ff347aa2ed1d3027a763b855b806c538b8c8574142fc2532d00a66fa25",
-      "last_success": "2026-12-25T12:39:26Z",
+      "last_success": "2026-12-26T11:58:10Z",
       "language": "en",
       "characters": 2609,
       "excerpt": "Skip to main content\nAn official website of the United States government\nMenu\nFrequently asked questions.\nIs America.gov politically neutral?\nAmerica.gov does not provide campaign or party information. Its answers are ba",
@@ -137,7 +137,7 @@
     "america-foia": {
       "source_id": "america-foia",
       "url": "https://www.gsa.gov/reference/freedom-of-information-act-foia",
-      "last_attempt": "2026-12-25T12:39:28Z",
+      "last_attempt": "2026-12-26T11:58:12Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -145,18 +145,18 @@
       "final_url": "https://www.gsa.gov/reference/freedom-of-information-act-foia",
       "http_status": 200,
       "sha256": "1c24e90bd3ac8f6c15e4623472018e3b8f9b920548bd0aaaa432cdf366ed093b",
-      "last_success": "2026-12-25T12:39:28Z",
+      "last_success": "2026-12-26T11:58:13Z",
       "language": "en",
       "characters": 12187,
       "excerpt": "Skip to main content\nAn official website of the United States government\nHere’s how you know\nHere’s how you know\nOfficial websites use .gov\nA .gov website belongs to an official government organization in the United Stat",
-      "page_last_modified": "Fri, 25 Dec 2026 12:17:16 GMT",
+      "page_last_modified": "Sat, 26 Dec 2026 11:17:19 GMT",
       "review_needed": true,
       "changed_at": "2026-12-16T16:20:08Z"
     },
     "america-partner": {
       "source_id": "america-partner",
       "url": "https://blog.google/company-news/outreach-and-initiatives/public-policy/america-gov-google-public-sector/",
-      "last_attempt": "2026-12-25T12:39:26Z",
+      "last_attempt": "2026-12-26T11:58:11Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -164,7 +164,7 @@
       "final_url": "https://blog.google/company-news/outreach-and-initiatives/public-policy/america-gov-google-public-sector/",
       "http_status": 200,
       "sha256": "61843b44ab4414358cc0232eaa37244136a97e333424cfa60e1171b19a7717c4",
-      "last_success": "2026-12-25T12:39:27Z",
+      "last_success": "2026-12-26T11:58:11Z",
       "language": "en-us",
       "characters": 3960,
       "excerpt": "Back\nInnovation & AI\nSee all in Innovation & AI\nModels & Research\nGoogle DeepMind\nGoogle Research\nGoogle Labs\nGemini models\nQuantum computing\nSee all\nProducts\nDeveloper tools\nGemini app\nGemini Notebook\nSee all\nInfrastruc",
@@ -175,7 +175,7 @@
     "registry-openai": {
       "source_id": "registry-openai",
       "url": "https://developers.openai.com/api/docs/models",
-      "last_attempt": "2026-12-25T12:39:37Z",
+      "last_attempt": "2026-12-26T11:58:22Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -293,7 +293,7 @@
       "final_url": "https://developers.openai.com/api/docs/models",
       "http_status": 200,
       "sha256": "4b57a5edf1d41c69988a820b340611724733a44df98df9e2e2a2f4ce033eabe2",
-      "last_success": "2026-12-25T12:39:37Z",
+      "last_success": "2026-12-26T11:58:22Z",
       "language": "en",
       "characters": 15570,
       "excerpt": "For the complete documentation index, see llms.txt. Markdown versions of documentation pages are available by appending\n.md to the page URL.\nChatGPT\nAPI Dashboard\nTry ChatGPT\nLanguage\nLoading languages…\nThemeTheme\nSearch",
@@ -304,7 +304,7 @@
     "registry-google": {
       "source_id": "registry-google",
       "url": "https://ai.google.dev/gemini-api/docs/models",
-      "last_attempt": "2026-12-25T12:39:38Z",
+      "last_attempt": "2026-12-26T11:58:23Z",
       "robots": "checked",
       "status": "error",
       "error": "No recognised catalogue entries; parser or catalogue may have changed",
@@ -535,7 +535,7 @@
     "registry-anthropic": {
       "source_id": "registry-anthropic",
       "url": "https://platform.claude.com/docs/en/models/overview",
-      "last_attempt": "2026-12-25T12:39:40Z",
+      "last_attempt": "2026-12-26T11:58:24Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -659,7 +659,7 @@
       "final_url": "https://platform.claude.com/docs/en/models/overview",
       "http_status": 200,
       "sha256": "f1a3b9312a8c95ed91a973d1194bfc9f1c476a6855cf64eca072191787ec5e56",
-      "last_success": "2026-12-25T12:39:40Z",
+      "last_success": "2026-12-26T11:58:25Z",
       "language": "en-US",
       "characters": 15651,
       "excerpt": "Skip to content\n\nClaude Platform Docs\nStart here\nIntroductionConnect to the API\nProducts\nClaude models Compare the models and choose oneMessages API Direct access to the modelsManaged Agents Agents that run on managed i",
@@ -670,10 +670,10 @@
     "status-openai": {
       "source_id": "status-openai",
       "url": "https://status.openai.com/api/v2/summary.json",
-      "last_attempt": "2026-12-26T07:25:36Z",
+      "last_attempt": "2026-12-26T11:58:25Z",
       "robots": "Public machine-readable status API",
       "status": "ok",
-      "last_success": "2026-12-26T07:25:37Z",
+      "last_success": "2026-12-26T11:58:26Z",
       "error": null,
       "operator": {
         "status": "serving",
@@ -693,11 +693,11 @@
     "status-claude": {
       "source_id": "status-claude",
       "url": "https://status.claude.com/api/v2/summary.json",
-      "last_attempt": "2026-12-26T07:25:37Z",
+      "last_attempt": "2026-12-26T11:58:26Z",
       "robots": "Public machine-readable status API",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-26T07:25:38Z",
+      "last_success": "2026-12-26T11:58:27Z",
       "operator": {
         "status": "serving",
         "reason": "Operator-reported components; not an independent query test",
@@ -713,7 +713,7 @@
     "openai-spec": {
       "source_id": "openai-spec",
       "url": "https://developers.openai.com/api/docs/models/gpt-5.2",
-      "last_attempt": "2026-12-25T12:39:29Z",
+      "last_attempt": "2026-12-26T11:58:13Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -721,7 +721,7 @@
       "final_url": "https://developers.openai.com/api/docs/models/gpt-5.2",
       "http_status": 200,
       "sha256": "cbfdb2697fa1bf3a3182e6c27bfefe3b70909adb700aa33b1473b5e013d45e22",
-      "last_success": "2026-12-25T12:39:30Z",
+      "last_success": "2026-12-26T11:58:14Z",
       "language": "en",
       "characters": 14708,
       "excerpt": "For the complete documentation index, see llms.txt. Markdown versions of documentation pages are available by appending\n.md to the page URL.\nChatGPT\nAPI Dashboard\nTry ChatGPT\nLanguage\nLoading languages…\nThemeTheme\nSearch",
@@ -732,7 +732,7 @@
     "gemini-spec": {
       "source_id": "gemini-spec",
       "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-pro-preview",
-      "last_attempt": "2026-12-25T12:39:30Z",
+      "last_attempt": "2026-12-26T11:58:15Z",
       "robots": "checked",
       "status": "error",
       "error": "No usable page text; a JavaScript page or access challenge may require manual review",
@@ -751,7 +751,7 @@
     "claude-spec": {
       "source_id": "claude-spec",
       "url": "https://platform.claude.com/docs/en/models/opus-4-6/overview",
-      "last_attempt": "2026-12-25T12:39:32Z",
+      "last_attempt": "2026-12-26T11:58:17Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -759,7 +759,7 @@
       "final_url": "https://platform.claude.com/docs/en/models/opus-4-6/overview",
       "http_status": 200,
       "sha256": "96c40feeca77f57cb8cffc9acf579635ba26bab15b89681f65bb24361ae44f02",
-      "last_success": "2026-12-25T12:39:32Z",
+      "last_success": "2026-12-26T11:58:17Z",
       "language": "en-US",
       "characters": 4820,
       "excerpt": "Skip to content\n\nClaude Platform Docs\nStart here\nIntroductionConnect to the API\nProducts\nClaude models Compare the models and choose oneMessages API Direct access to the modelsManaged Agents Agents that run on managed i",
@@ -770,7 +770,7 @@
     "openai-spec-current": {
       "source_id": "openai-spec-current",
       "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
-      "last_attempt": "2026-12-25T12:39:33Z",
+      "last_attempt": "2026-12-26T11:58:18Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -778,7 +778,7 @@
       "final_url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
       "http_status": 200,
       "sha256": "cd4659b6915428561345a2134b196f8395e2ff44e66eafbc76be7daa506b4a1d",
-      "last_success": "2026-12-25T12:39:33Z",
+      "last_success": "2026-12-26T11:58:18Z",
       "language": "en",
       "characters": 15193,
       "excerpt": "For the complete documentation index, see llms.txt. Markdown versions of documentation pages are available by appending\n.md to the page URL.\nChatGPT\nAPI Dashboard\nTry ChatGPT\nLanguage\nLoading languages…\nThemeTheme\nSearch",
@@ -789,7 +789,7 @@
     "gemini-spec-current": {
       "source_id": "gemini-spec-current",
       "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
-      "last_attempt": "2026-12-25T12:39:34Z",
+      "last_attempt": "2026-12-26T11:58:19Z",
       "robots": "checked",
       "status": "error",
       "error": "No usable page text; a JavaScript page or access challenge may require manual review",
@@ -808,7 +808,7 @@
     "claude-spec-current": {
       "source_id": "claude-spec-current",
       "url": "https://platform.claude.com/docs/en/models/fable-5-1/overview",
-      "last_attempt": "2026-12-25T12:39:36Z",
+      "last_attempt": "2026-12-26T11:58:20Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -816,7 +816,7 @@
       "final_url": "https://platform.claude.com/docs/en/models/fable-5-1/overview",
       "http_status": 200,
       "sha256": "e0f7260349181a62aa8ff82131c8718b471901dd1db2abc3ddaea0942ca70116",
-      "last_success": "2026-12-25T12:39:36Z",
+      "last_success": "2026-12-26T11:58:21Z",
       "language": "en-US",
       "characters": 5621,
       "excerpt": "Skip to content\n\nClaude Platform Docs\nStart here\nIntroductionConnect to the API\nProducts\nClaude models Compare the models and choose oneMessages API Direct access to the modelsManaged Agents Agents that run on managed i",
@@ -827,7 +827,7 @@
     "energy-gemini": {
       "source_id": "energy-gemini",
       "url": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
-      "last_attempt": "2026-12-25T12:39:43Z",
+      "last_attempt": "2026-12-26T11:58:28Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -835,7 +835,7 @@
       "final_url": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
       "http_status": 200,
       "sha256": "c1487cd9561a131b564046637a707fa38ad725d3a8acd03d6d3ac66c130517c7",
-      "last_success": "2026-12-25T12:39:43Z",
+      "last_success": "2026-12-26T11:58:31Z",
       "language": "en-US",
       "characters": 9932,
       "excerpt": "Jump to Content\nCloud\nBlog\nContact sales Get started for free\nCloud\nBlog\nContact sales Get started for free\nInfrastructure\nHow much energy does Google’s AI use? We did the math\nAugust 21, 2025\nAmin Vahdat\nChief Technolog",
@@ -846,13 +846,13 @@
     "energy-search": {
       "source_id": "energy-search",
       "url": "https://publicpolicy.googleblog.com/2009/01/powering-google-search.html",
-      "last_attempt": "2026-12-25T12:39:44Z",
+      "last_attempt": "2026-12-26T11:58:32Z",
       "robots": "no robots file",
-      "status": "ok",
-      "error": null,
+      "status": "blocked",
+      "error": "HTTP 429; last successful capture retained if available.",
       "title": "Google Public Policy Blog: Powering a Google search",
       "final_url": "https://publicpolicy.googleblog.com/2009/01/powering-google-search.html",
-      "http_status": 200,
+      "http_status": 429,
       "sha256": "76cb750934f00db21a57f0b36430d0d5d80b6898691ff92dc48a06ddd62cad2d",
       "last_success": "2026-12-25T12:39:45Z",
       "language": "en",
@@ -864,7 +864,7 @@
     "training-bloom": {
       "source_id": "training-bloom",
       "url": "https://arxiv.org/abs/2211.02001",
-      "last_attempt": "2026-12-25T12:39:45Z",
+      "last_attempt": "2026-12-26T11:58:34Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -872,7 +872,7 @@
       "final_url": "https://arxiv.org/abs/2211.02001",
       "http_status": 200,
       "sha256": "e16c9d3c246fcd487877c74e8bedb533d515b3a5da308ade0c132e4d6819b4d7",
-      "last_success": "2026-12-25T12:39:46Z",
+      "last_success": "2026-12-26T11:58:34Z",
       "language": "en",
       "characters": 4032,
       "excerpt": "Skip to main content\nSearch\nSearch arXiv\nPress Enter to search · Advanced search\nComputer Science > Machine Learning\narXiv:2211.02001 (cs)\n[Submitted on 3 Nov 2022]\nTitle:Estimating the Carbon Footprint of BLOOM, a 176B ",
@@ -883,26 +883,26 @@
     "training-llama": {
       "source_id": "training-llama",
       "url": "https://huggingface.co/meta-llama/Llama-3.1-405B",
-      "last_attempt": "2026-12-25T12:39:46Z",
+      "last_attempt": "2026-12-26T11:58:35Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
       "title": "meta-llama/Llama-3.1-405B · Hugging Face",
       "final_url": "https://huggingface.co/meta-llama/Llama-3.1-405B",
       "http_status": 200,
-      "sha256": "e6aa94c5ccdd78fa13af85c4097e8334b884891ad0912af11ee9cb0005ee902d",
-      "last_success": "2026-12-25T12:39:47Z",
+      "sha256": "933242460db79e8f23fc693b2c1bafe9110ca434ab803a0714ecea2786fa5d71",
+      "last_success": "2026-12-26T11:58:35Z",
       "language": "en",
       "characters": 32925,
-      "excerpt": "Hugging Face\nSearch models, datasets, users... Ctrl K\nLog In\nSign Up\nmeta-llama\n/\nLlama-3.1-405B\nLike 1k\nFollow\nMeta Llama 91.1k\nText Generation\nTransformers\nSafetensors\nPyTorch\n8 languages\nllama\nfacebook\nmeta\nllama-3\nEv",
+      "excerpt": "Hugging Face\nSearch models, datasets, users... Ctrl K\nLog In\nSign Up\nmeta-llama\n/\nLlama-3.1-405B\nLike 1k\nFollow\nMeta Llama 91.2k\nText Generation\nTransformers\nSafetensors\nPyTorch\n8 languages\nllama\nfacebook\nmeta\nllama-3\nEv",
       "page_last_modified": null,
       "review_needed": true,
-      "changed_at": "2026-12-25T12:39:47Z"
+      "changed_at": "2026-12-26T11:58:35Z"
     },
     "energy-openai-claim": {
       "source_id": "energy-openai-claim",
       "url": "https://blog.samaltman.com/the-gentle-singularity",
-      "last_attempt": "2026-12-25T12:39:48Z",
+      "last_attempt": "2026-12-26T11:58:36Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -910,7 +910,7 @@
       "final_url": "https://blog.samaltman.com/the-gentle-singularity",
       "http_status": 200,
       "sha256": "f91ea993cde0d875a9de70ddd8b116335adf0cdd01582025614425c4cbba4358",
-      "last_success": "2026-12-25T12:39:49Z",
+      "last_success": "2026-12-26T11:58:37Z",
       "language": null,
       "characters": 10381,
       "excerpt": "Sam Altman\n« Back to blog\nThe Gentle Singularity\nWe are past the event horizon; the takeoff has started. Humanity is close to building digital superintelligence, and at least so far it’s much less weird than it seems lik",
@@ -920,7 +920,7 @@
     "energy-inference-study": {
       "source_id": "energy-inference-study",
       "url": "https://arxiv.org/abs/2509.20241v2",
-      "last_attempt": "2026-12-25T12:39:49Z",
+      "last_attempt": "2026-12-26T11:58:38Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -928,7 +928,7 @@
       "final_url": "https://arxiv.org/abs/2509.20241v2",
       "http_status": 200,
       "sha256": "a1fe84d6cd783b25509cbc3c8518a8dc488e81f14172f059cde76f8a323c6307",
-      "last_success": "2026-12-25T12:39:50Z",
+      "last_success": "2026-12-26T11:58:38Z",
       "language": "en",
       "characters": 4484,
       "excerpt": "Skip to main content\nSearch\nSearch arXiv\nPress Enter to search · Advanced search\nComputer Science > Machine Learning\narXiv:2509.20241v2 (cs)\n[Submitted on 24 Sep 2025 (v1), last revised 9 Jun 2026 (this version, v2)]\nTit",
@@ -939,7 +939,7 @@
     "energy-google-paper": {
       "source_id": "energy-google-paper",
       "url": "https://arxiv.org/html/2508.15734v1",
-      "last_attempt": "2026-12-25T12:39:50Z",
+      "last_attempt": "2026-12-26T11:58:39Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -947,7 +947,7 @@
       "final_url": "https://arxiv.org/html/2508.15734v1",
       "http_status": 200,
       "sha256": "936143e1d3321dcff82e6f812bf2fd629d7d196f7c0dc3a99d3c432dc66987a0",
-      "last_success": "2026-12-25T12:39:51Z",
+      "last_success": "2026-12-26T11:58:39Z",
       "language": "en",
       "characters": 53625,
       "excerpt": "Skip to main content\nReport GitHub Issue\n×\nTitle:\nContent selection saved. Describe the issue below:\nDescription:\nWhy HTML?\nReport Issue\nBack to Abstract\nDownload PDF\nContents\nReading mode\nColour theme\nLicense: CC BY 4.0",
@@ -958,7 +958,7 @@
     "energy-mistral-lca": {
       "source_id": "energy-mistral-lca",
       "url": "https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai/",
-      "last_attempt": "2026-12-25T12:39:51Z",
+      "last_attempt": "2026-12-26T11:58:40Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -966,7 +966,7 @@
       "final_url": "https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai/",
       "http_status": 200,
       "sha256": "28dd57d33185a22189cb348e436f5b1ff70df38e911293fdb0019bc17a519a7f",
-      "last_success": "2026-12-25T12:39:52Z",
+      "last_success": "2026-12-26T11:58:40Z",
       "language": "en",
       "characters": 8510,
       "excerpt": "Skip to content\nResearch\nSovereign AI\nCloud\nCustomers\nCompany\nGet in touch\nTry Vibe\nSovereign AI\nWhy Sovereign AI\nProducts\nMethod\nSovereign AI in practice\nCloud\nInference\nCompute\nCustomers\nEnergy & utilities\nManufacturin",
@@ -977,10 +977,10 @@
     "status-gemini": {
       "source_id": "status-gemini",
       "url": "https://www.google.com/appsstatus/dashboard/incidents.json",
-      "last_attempt": "2026-12-26T07:25:38Z",
+      "last_attempt": "2026-12-26T11:58:41Z",
       "robots": "Public machine-readable status API",
       "status": "ok",
-      "last_success": "2026-12-26T07:25:38Z",
+      "last_success": "2026-12-26T11:58:41Z",
       "error": null,
       "operator": {
         "status": "serving",
@@ -998,7 +998,7 @@
     "training-estimate-hardware": {
       "source_id": "training-estimate-hardware",
       "url": "https://www.nvidia.com/en-us/data-center/h100/",
-      "last_attempt": "2026-12-25T12:39:54Z",
+      "last_attempt": "2026-12-26T11:58:42Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -1006,18 +1006,18 @@
       "final_url": "https://www.nvidia.com/en-us/data-center/h100/",
       "http_status": 200,
       "sha256": "cb33e652fce4123a40475842703a74dfedbfb80b83f18f2f19cd3931b3eaeb63",
-      "last_success": "2026-12-25T12:39:54Z",
+      "last_success": "2026-12-26T11:58:42Z",
       "language": "en-us",
       "characters": 10963,
       "excerpt": "NVIDIA H100 GPU\nExtraordinary performance, scalability, and security for every data center.\nView Datasheet\nIntroduction\nWorkloads\nH100 NVL\nNVIDIA Enterprise\nSpecifications\nIntroduction\nWorkloads\nH100 NVL\nNVIDIA Enterpris",
-      "page_last_modified": "Thu, 24 Dec 2026 04:17:54 GMT",
+      "page_last_modified": "Fri, 25 Dec 2026 02:38:06 GMT",
       "review_needed": true,
       "changed_at": "2026-10-31T11:16:03Z"
     },
     "security-openai-gpt-6-1-sol": {
       "source_id": "security-openai-gpt-6-1-sol",
       "url": "https://deploymentsafety.openai.com/gpt-6-1-sol/respecting-auto-review",
-      "last_attempt": "2026-12-25T12:39:55Z",
+      "last_attempt": "2026-12-26T11:58:43Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -1025,7 +1025,7 @@
       "final_url": "https://deploymentsafety.openai.com/gpt-6-1-sol/respecting-auto-review",
       "http_status": 200,
       "sha256": "07b3fa618ae40cafcc1dad37893a05b7ccecfd61fef1f40797e25042adfaa768",
-      "last_success": "2026-12-25T12:39:55Z",
+      "last_success": "2026-12-26T11:58:43Z",
       "language": "en",
       "characters": 40463,
       "excerpt": "Skip to content\nDeployment Safety Hub\nView PDF↗\nPublished September 29, 2026\nAddendum to GPT-6 Astra System Card: GPT-6.1 Sol\n1. Introduction\nToday, we’re introducing GPT-6.1 Sol. GPT-6.1 is the latest model\nfamily in th",
@@ -1036,7 +1036,7 @@
     "security-gemini-3-8-flash": {
       "source_id": "security-gemini-3-8-flash",
       "url": "https://deepmind.google/models/model-cards/gemini-3-8-flash/",
-      "last_attempt": "2026-12-25T12:39:56Z",
+      "last_attempt": "2026-12-26T11:58:44Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -1044,7 +1044,7 @@
       "final_url": "https://deepmind.google/models/model-cards/gemini-3-8-flash/",
       "http_status": 200,
       "sha256": "c1364148ebc77a02c41b0c38605cf66b9902dcfb6731f35980efce0f291d05a0",
-      "last_success": "2026-12-25T12:39:57Z",
+      "last_success": "2026-12-26T11:58:45Z",
       "language": "en",
       "characters": 9915,
       "excerpt": "Skip to main content\nBuild with Gemini\nTry Gemini\nPublished 2 September 2026\nGemini 3.8 Flash\nLearn more\nView PDF version\nModel Cards are intended to provide essential information on Gemini models, including known limita",
@@ -1055,7 +1055,7 @@
     "security-claude-fable-5-1": {
       "source_id": "security-claude-fable-5-1",
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
-      "last_attempt": "2026-12-25T12:39:57Z",
+      "last_attempt": "2026-12-26T11:58:46Z",
       "robots": "checked",
       "status": "ok",
       "error": null,
@@ -1063,7 +1063,7 @@
       "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
       "http_status": 200,
       "sha256": "9774a4eec98d6657d677f635ca891661a41410cc1625d7698a2b5408220dca59",
-      "last_success": "2026-12-25T12:39:58Z",
+      "last_success": "2026-12-26T11:58:46Z",
       "language": "en",
       "characters": 33232,
       "excerpt": "Skip to main content\nSeptember 2026\n:Claude: Fable 5.1and Mythos 5.1\nMade with Fable 5.1\n01Introduction\nPublishedSep 15, 2026\nCategoryAnnouncements\nTopicsCodingProductivityDiscovery\nWe’re introducing Claude Fable 5.1 and",
@@ -1074,7 +1074,7 @@
     "america-how": {
       "source_id": "america-how",
       "url": "https://america.gov/how-it-works",
-      "last_attempt": "2026-12-25T12:39:58Z",
+      "last_attempt": "2026-12-26T11:58:47Z",
       "robots": "checked",
       "status": "ok",
       "http_status": 200,
@@ -1082,7 +1082,7 @@
       "title": "How it works – America.gov",
       "final_url": "https://america.gov/how-it-works",
       "sha256": "5e420b4bae923cecef0649529d99e00a53d89808f80bf74fa8fcd8bb2d206e7f",
-      "last_success": "2026-12-25T12:39:59Z",
+      "last_success": "2026-12-26T11:58:47Z",
       "language": "en",
       "characters": 3665,
       "excerpt": "Skip to main content\nAn official website of the United States government\nMenu\nAmerica.gov starts\nas a conversation.\nInstead of navigating the maze of websites, you ask in your own words. America.gov uses Super Intelligen",
@@ -1093,7 +1093,7 @@
     "america-privacy": {
       "source_id": "america-privacy",
       "url": "https://america.gov/privacy-policy",
-      "last_attempt": "2026-12-25T12:39:59Z",
+      "last_attempt": "2026-12-26T11:58:48Z",
       "robots": "checked",
       "status": "ok",
       "http_status": 200,
@@ -1101,7 +1101,7 @@
       "title": "Privacy policy – America.gov",
       "final_url": "https://america.gov/privacy-policy",
       "sha256": "87e4a0cf164601b48093cd1ec0785b333f0f95948ecc672c397f37f6a3beb936",
-      "last_success": "2026-12-25T12:39:59Z",
+      "last_success": "2026-12-26T11:58:48Z",
       "language": "en",
       "characters": 8610,
       "excerpt": "Skip to main content\nAn official website of the United States government\nMenu\nPrivacy policy\nLast updated: December 18, 2026\n1. Scope of this policy\nAmerica.gov is operated by the General Services Administration (GSA). T",
@@ -1111,6 +1111,30 @@
     }
   },
   "events": [
+    {
+      "at": "2026-12-26T11:58:35Z",
+      "kind": "document_changed",
+      "source_id": "training-llama",
+      "before_sha256": "e6aa94c5ccdd78fa13af85c4097e8334b884891ad0912af11ee9cb0005ee902d",
+      "after_sha256": "933242460db79e8f23fc693b2c1bafe9110ca434ab803a0714ecea2786fa5d71",
+      "title": "meta-llama/Llama-3.1-405B · Hugging Face"
+    },
+    {
+      "at": "2026-12-26T11:58:04Z",
+      "kind": "document_changed",
+      "source_id": "gemini-cards",
+      "before_sha256": "2bf92d417a603cdd9680ad97cc01c83a002853065779b6ded6e6bf02947d0b17",
+      "after_sha256": "63045b0bb8a90684ee1957d0309b3191be73de6c8f95ad6fb13a5aa45d726105",
+      "title": "Model cards — Google DeepMind"
+    },
+    {
+      "at": "2026-12-26T11:58:03Z",
+      "kind": "document_changed",
+      "source_id": "openai-training",
+      "before_sha256": "59aaa40b7288b4bfd2cfbffc331a9eb254a94f669d5c531b23b0f42da4dee0f3",
+      "after_sha256": "8e7877414ffee7b6efdf5101079d66ba5729f1f603e15d850693953106d952d3",
+      "title": "How ChatGPT and our foundation models are developed | OpenAI Help Center"
+    },
     {
       "at": "2026-12-25T12:39:47Z",
       "kind": "document_changed",
@@ -3446,34 +3470,31 @@
       "before_sha256": "6e1eb2568483d447d7ea5e3d7fa05850693de0014fe881d9fd0d5502ce3ca9d2",
       "after_sha256": "9901a6fadedb94c13a640e2f840f0a245bd901ec867e7956d7f9622800b8b810",
       "title": "Claude Opus 4.6 - Claude Platform Docs"
-    },
-    {
-      "at": "2026-11-12T14:00:22Z",
-      "kind": "document_changed",
-      "source_id": "openai-spec",
-      "before_sha256": "f3ead346e5648a9a8eb80bc56653871328b3dae1525a3508f9578047720b53f0",
-      "after_sha256": "a912690cb3f6ea09df033f63dc8bbd5d0dc117845e04151f993bf51cf7958dab",
-      "title": "GPT-5.2 Model | OpenAI API"
-    },
-    {
-      "at": "2026-11-12T14:00:18Z",
-      "kind": "document_changed",
-      "source_id": "america-faq",
-      "before_sha256": "f2c17c6cc313730b100d71469e5722202969281096082669f4a0c27b5dd677a4",
-      "after_sha256": "8419161a2eef434362b2a0f115fca0d869c7c91d9d8d30b003fccb417aa72d97",
-      "title": "Frequently asked questions | America.gov"
-    },
-    {
-      "at": "2026-11-12T14:00:12Z",
-      "kind": "document_changed",
-      "source_id": "gemini-cards",
-      "before_sha256": "ee3b8cc7b90e7b1cd4cd8422555e7fe63a987cd3ae41537920caae66a96d43ce",
-      "after_sha256": "63a475844f90a501fe093617d393f266a8464a0a3d776f63a77380bab5233e2e",
-      "title": ""
     }
   ],
-  "last_refresh": "2026-12-25T12:40:00Z",
+  "last_refresh": "2026-12-26T11:58:49Z",
   "availability_history": [
+    {
+      "at": "2026-12-26T11:58:41Z",
+      "service_id": "gemini",
+      "status": "serving",
+      "check_status": "ok",
+      "method": "Operator feed"
+    },
+    {
+      "at": "2026-12-26T11:58:27Z",
+      "service_id": "claude",
+      "status": "serving",
+      "check_status": "ok",
+      "method": "Operator feed"
+    },
+    {
+      "at": "2026-12-26T11:58:26Z",
+      "service_id": "chatgpt",
+      "status": "serving",
+      "check_status": "ok",
+      "method": "Operator feed"
+    },
     {
       "at": "2026-12-26T07:25:38Z",
       "service_id": "gemini",
@@ -5552,27 +5573,6 @@
       "status": "serving",
       "check_status": "ok",
       "method": "Operator feed"
-    },
-    {
-      "at": "2026-11-29T02:19:20Z",
-      "service_id": "gemini",
-      "status": "serving",
-      "check_status": "ok",
-      "method": "Operator feed"
-    },
-    {
-      "at": "2026-11-29T02:19:19Z",
-      "service_id": "claude",
-      "status": "degraded",
-      "check_status": "ok",
-      "method": "Operator feed"
-    },
-    {
-      "at": "2026-11-29T02:19:18Z",
-      "service_id": "chatgpt",
-      "status": "serving",
-      "check_status": "ok",
-      "method": "Operator feed"
     }
   ],
   "discovered_models": {
@@ -5600,7 +5600,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:45Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-5.6-cyber": {
@@ -5609,7 +5609,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-5.6-cyber",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:45Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-daybreak-red-latest": {
@@ -5636,7 +5636,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:45Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-image-2.5-flare": {
@@ -5645,7 +5645,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-image-2.5-flare",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:45Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-live-1": {
@@ -5663,7 +5663,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:45Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-realtime-2.1-mini": {
@@ -5672,7 +5672,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:45Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-realtime-2": {
@@ -5690,7 +5690,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-realtime-translate",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:45Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-realtime-1.5": {
@@ -5726,7 +5726,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-transcribe",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:45Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-live-transcribe": {
@@ -5735,7 +5735,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-live-transcribe",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:45Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-realtime-whisper": {
@@ -5744,7 +5744,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-realtime-whisper",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:45Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-4o-transcribe": {
@@ -6086,7 +6086,7 @@
       "url": "https://platform.claude.com/docs/en/models/fable-5-1/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:47Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-opus-5-5": {
@@ -6095,7 +6095,7 @@
       "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:47Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-sonnet-5-5": {
@@ -6104,7 +6104,7 @@
       "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:47Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-haiku-4-5": {
@@ -6113,7 +6113,7 @@
       "url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-02T17:15:47Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Google:gemini-nano-banana-2.1": {
@@ -6131,7 +6131,7 @@
       "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-08T12:15:49Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Google:gemini-4-argon": {
@@ -6149,7 +6149,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-10-27T11:02:03Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-image-2.6-sunburst": {
@@ -6158,7 +6158,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-05T13:30:51Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-image-2.6-flare": {
@@ -6167,7 +6167,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-05T13:30:51Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-6-cyber": {
@@ -6176,7 +6176,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-6-cyber",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-06T13:15:31Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "Anthropic:claude-fable-5-2": {
@@ -6185,7 +6185,7 @@
       "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-10T13:47:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-mythos-5-2": {
@@ -6194,7 +6194,7 @@
       "url": "https://platform.claude.com/docs/en/models/mythos-5-2/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-12T14:00:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-mythos-5-1": {
@@ -6203,7 +6203,7 @@
       "url": "https://platform.claude.com/docs/en/models/mythos-5-1/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-12T14:00:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-fable-5": {
@@ -6212,7 +6212,7 @@
       "url": "https://platform.claude.com/docs/en/models/fable-5/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-12T14:00:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-mythos-5": {
@@ -6221,7 +6221,7 @@
       "url": "https://platform.claude.com/docs/en/models/mythos-5/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-12T14:00:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-opus-5": {
@@ -6230,7 +6230,7 @@
       "url": "https://platform.claude.com/docs/en/models/opus-5/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-12T14:00:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-opus-4-8": {
@@ -6239,7 +6239,7 @@
       "url": "https://platform.claude.com/docs/en/models/opus-4-8/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-12T14:00:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-opus-4-7": {
@@ -6248,7 +6248,7 @@
       "url": "https://platform.claude.com/docs/en/models/opus-4-7/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-12T14:00:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-opus-4-6": {
@@ -6257,7 +6257,7 @@
       "url": "https://platform.claude.com/docs/en/models/opus-4-6/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-12T14:00:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-opus-4-5": {
@@ -6266,7 +6266,7 @@
       "url": "https://platform.claude.com/docs/en/models/opus-4-5/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-12T14:00:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-sonnet-5": {
@@ -6275,7 +6275,7 @@
       "url": "https://platform.claude.com/docs/en/models/sonnet-5/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-12T14:00:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-sonnet-4-6": {
@@ -6284,7 +6284,7 @@
       "url": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-12T14:00:33Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-sonnet-4-5": {
@@ -6311,7 +6311,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-11-18T14:35:40Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-live-1.1": {
@@ -6329,7 +6329,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-12-11T22:27:42Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-live-1.2": {
@@ -6338,7 +6338,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-12-19T11:01:57Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "OpenAI:gpt-6.2-cyber": {
@@ -6347,7 +6347,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-12-22T13:00:09Z",
-      "last_seen": "2026-12-25T12:39:37Z",
+      "last_seen": "2026-12-26T11:58:22Z",
       "registry_source": "registry-openai"
     },
     "Anthropic:claude-opus-5-6": {
@@ -6356,7 +6356,7 @@
       "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-12-22T13:00:12Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     },
     "Anthropic:claude-sonnet-5-6": {
@@ -6365,18 +6365,19 @@
       "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
       "evidence": "Discovered in official catalogue; specification review pending",
       "first_seen": "2026-12-22T13:00:12Z",
-      "last_seen": "2026-12-25T12:39:40Z",
+      "last_seen": "2026-12-26T11:58:25Z",
       "registry_source": "registry-anthropic"
     }
   },
   "refresh_summary": {
-    "at": "2026-12-25T12:40:00Z",
+    "at": "2026-12-26T11:58:49Z",
     "total": 35,
-    "successful": 32,
+    "successful": 31,
     "failed": [
       "gemini-spec",
       "gemini-spec-current",
-      "registry-google"
+      "registry-google",
+      "energy-search"
     ],
     "complete": true
   }
