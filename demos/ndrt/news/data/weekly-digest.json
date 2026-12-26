@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-25T12:16:06.801478+00:00",
-  "latest_generated_at": "2026-12-25T12:15:54.908782+00:00",
+  "generated_at": "2026-12-26T11:43:32.029255+00:00",
+  "latest_generated_at": "2026-12-26T11:43:22.105286+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "Top practical signals ranked for Nanny-Delvin Rivers Trust action, monitoring, engagement, funding, and evidence use.",
   "lane_counts": {
     "research-papers": 36,
-    "grants-opportunities": 16,
-    "ireland-catchment-practice": 15,
-    "waterbody-evidence-alerts": 28
+    "grants-opportunities": 17,
+    "ireland-catchment-practice": 16,
+    "waterbody-evidence-alerts": 26
   },
   "top_pressure_categories": [
     {
       "pressure": "habitat / biodiversity",
-      "count": 38
-    },
-    {
-      "pressure": "policy / governance",
-      "count": 26
-    },
-    {
-      "pressure": "NbS / restoration",
-      "count": 25
+      "count": 37
     },
     {
       "pressure": "citizen science / monitoring",
-      "count": 25
+      "count": 29
+    },
+    {
+      "pressure": "policy / governance",
+      "count": 28
     },
     {
       "pressure": "water quality",
-      "count": 24
-    },
-    {
-      "pressure": "agricultural runoff",
-      "count": 23
+      "count": 26
     },
     {
       "pressure": "funding / grant",
+      "count": 23
+    },
+    {
+      "pressure": "agricultural runoff",
+      "count": 21
+    },
+    {
+      "pressure": "NbS / restoration",
       "count": 21
     },
     {
@@ -48,7 +48,7 @@
     },
     {
       "pressure": "incident / alert",
-      "count": 12
+      "count": 10
     },
     {
       "pressure": "general catchment signal",
@@ -56,7 +56,7 @@
     },
     {
       "pressure": "septic / domestic wastewater",
-      "count": 5
+      "count": 4
     }
   ],
   "items": [
@@ -69,7 +69,7 @@
       "published": "2026-11-24",
       "score": 100,
       "practical_score": 146.0,
-      "freshness_label": "31 days old",
+      "freshness_label": "32 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
@@ -90,6 +90,28 @@
       },
       "research_use_type": null,
       "action_relevance": "Funding signal for the Trust: check whether this can support habitat / biodiversity, funding / grant, policy / governance, citizen science, engagement, or small catchment actions."
+    },
+    {
+      "id": "3e5b259ec20db37b",
+      "title": "Examination of nutrient and sediment loss mitigation for farm roadway runoff on an Irish dairy farm",
+      "url": "https://doi.org/10.1016/j.agwat.2025.110007",
+      "section": "research-papers",
+      "source_name": "Agricultural Water Management",
+      "published": "2025-11-27",
+      "score": 100,
+      "practical_score": 146.0,
+      "freshness_label": "2025 · 2 citations · open access",
+      "pressure_categories": [
+        "water quality",
+        "agricultural runoff",
+        "sediment / hydromorphology",
+        "NbS / restoration",
+        "citizen science / monitoring"
+      ],
+      "local_relevance": null,
+      "opportunity_fit": null,
+      "research_use_type": "Review / evidence synthesis",
+      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff, sediment / hydromorphology."
     },
     {
       "id": "4f44253263213588",
@@ -291,34 +313,6 @@
       "id": "b573912aa50f6be0",
       "title": "Planning and Infrastructure Bill",
       "url": "https://theriverstrust.org/about-us/news?c=101203",
-      "section": "waterbody-evidence-alerts",
-      "source_name": "The Rivers Trust News",
-      "published": null,
-      "score": 100,
-      "practical_score": 143.0,
-      "freshness_label": "Date unknown",
-      "pressure_categories": [
-        "invasive species",
-        "nutrients",
-        "habitat / biodiversity",
-        "citizen science / monitoring",
-        "policy / governance"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "opportunity_fit": null,
-      "research_use_type": "Monitoring method",
-      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities."
-    },
-    {
-      "id": "5439804a3bae6e06",
-      "title": "Policy & Advocacy",
-      "url": "https://theriverstrust.org/about-us/news?c=98799",
       "section": "waterbody-evidence-alerts",
       "source_name": "The Rivers Trust News",
       "published": null,
