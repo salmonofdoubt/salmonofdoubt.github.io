@@ -1,16 +1,18 @@
 {
-  "generated_at": "2026-12-25T12:32:43.793948+00:00",
+  "generated_at": "2026-12-26T11:56:55.197143+00:00",
   "status": "pass",
-  "total_items": 94,
+  "total_items": 92,
   "items_by_section": {
-    "ireland-urban-forest-practice": 28,
-    "research-evidence": 43,
-    "funding-opportunities": 19,
-    "design-maintenance-risk": 2,
+    "ireland-urban-forest-practice": 3,
+    "research-evidence": 78,
+    "design-maintenance-risk": 4,
+    "funding-opportunities": 5,
     "transferable-urbanforest-practice": 2
   },
-  "watch_source_count": 5,
-  "watch_source_ratio": 0.0532,
+  "watch_source_count": 11,
+  "watch_source_ratio": 0.1196,
   "errors": [],
-  "warnings": []
+  "warnings": [
+    "Research lane dominates current output: 78/92."
+  ]
 }
