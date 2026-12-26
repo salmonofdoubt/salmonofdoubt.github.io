@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T21:52:35Z",
+  "generated_at_utc": "2026-12-26T02:06:46Z",
   "sources": [
     {
       "name": "OPW waterlevel.ie latest readings",
@@ -16,8 +16,8 @@
       "id": "opw_waterlevel",
       "status": "ok",
       "records": 2050,
-      "fetched_at_utc": "2026-12-25T21:52:35Z",
-      "elapsed_ms": 1418
+      "fetched_at_utc": "2026-12-26T02:06:46Z",
+      "elapsed_ms": 1814
     },
     {
       "name": "EPA Bathing Water locations",
@@ -34,7 +34,7 @@
       "id": "epa_bathing_locations",
       "status": "partial",
       "records": 0,
-      "fetched_at_utc": "2026-12-25T21:52:35Z",
+      "fetched_at_utc": "2026-12-26T02:06:46Z",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -52,7 +52,7 @@
       "id": "epa_bathing_measurements",
       "status": "partial",
       "records": 0,
-      "fetched_at_utc": "2026-12-25T21:52:35Z",
+      "fetched_at_utc": "2026-12-26T02:06:46Z",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -70,7 +70,7 @@
       "id": "epa_bathing_alerts",
       "status": "partial",
       "records": 0,
-      "fetched_at_utc": "2026-12-25T21:52:35Z",
+      "fetched_at_utc": "2026-12-26T02:06:46Z",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -88,7 +88,7 @@
       "id": "epa_wfd",
       "status": "partial",
       "records": 0,
-      "fetched_at_utc": "2026-12-25T21:52:35Z",
+      "fetched_at_utc": "2026-12-26T02:06:46Z",
       "error": "Baldoyle: HTTP 403: Forbidden; Baldoyle Bay: HTTP 403: Forbidden; Howth: HTTP 403: Forbidden"
     },
     {
@@ -106,7 +106,7 @@
       "id": "epa_geoportal_context",
       "status": "planned",
       "records": 1,
-      "fetched_at_utc": "2026-12-25T21:52:35Z"
+      "fetched_at_utc": "2026-12-26T02:06:46Z"
     },
     {
       "name": "Marine Institute Irish Weather Buoy Network",
@@ -123,9 +123,9 @@
       "id": "marine_institute_weather_buoys",
       "status": "failed",
       "records": 0,
-      "fetched_at_utc": "2026-12-25T21:52:35Z",
+      "fetched_at_utc": "2026-12-26T02:06:46Z",
       "error": "URL error: timed out",
-      "elapsed_ms": 12197
+      "elapsed_ms": 12424
     },
     {
       "name": "Met Éireann current station observations",
@@ -142,8 +142,8 @@
       "id": "met_eireann_observations",
       "status": "ok",
       "records": 7,
-      "fetched_at_utc": "2026-12-25T21:52:35Z",
-      "elapsed_ms": 1759
+      "fetched_at_utc": "2026-12-26T02:06:46Z",
+      "elapsed_ms": 2747
     },
     {
       "name": "Local focus-place anchors",
@@ -160,7 +160,7 @@
       "id": "local_focus_places",
       "status": "ok",
       "records": 6,
-      "fetched_at_utc": "2026-12-25T21:52:35Z",
+      "fetched_at_utc": "2026-12-26T02:06:46Z",
       "elapsed_ms": 0
     },
     {
@@ -178,7 +178,7 @@
       "id": "epa_official_wq",
       "status": "failed",
       "records": 0,
-      "fetched_at_utc": "2026-12-25T21:52:35Z",
+      "fetched_at_utc": "2026-12-26T02:06:46Z",
       "error": "subcatchment 08_3: HTTP 403: Forbidden; subcatchment 09_17: HTTP 403: Forbidden; subcatchment 08_1: HTTP 403: Forbidden; subcatchment 08_4: HTTP 403: Forbidden"
     },
     {
@@ -196,7 +196,7 @@
       "id": "epa_official_chemistry",
       "status": "empty",
       "records": 0,
-      "fetched_at_utc": "2026-12-25T21:52:35Z",
+      "fetched_at_utc": "2026-12-26T02:06:46Z",
       "files": 0,
       "directory": "data/source/epa-chemistry"
     }
