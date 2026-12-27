@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T11:43:32.029255+00:00",
-  "latest_generated_at": "2026-12-26T11:43:22.105286+00:00",
+  "generated_at": "2026-12-27T11:50:19.930850+00:00",
+  "latest_generated_at": "2026-12-27T11:50:08.841309+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "Top practical signals ranked for Nanny-Delvin Rivers Trust action, monitoring, engagement, funding, and evidence use.",
   "lane_counts": {
     "research-papers": 36,
-    "grants-opportunities": 17,
-    "ireland-catchment-practice": 16,
-    "waterbody-evidence-alerts": 26
+    "grants-opportunities": 18,
+    "ireland-catchment-practice": 14,
+    "waterbody-evidence-alerts": 27
   },
   "top_pressure_categories": [
     {
@@ -16,10 +16,6 @@
     },
     {
       "pressure": "citizen science / monitoring",
-      "count": 29
-    },
-    {
-      "pressure": "policy / governance",
       "count": 28
     },
     {
@@ -27,12 +23,16 @@
       "count": 26
     },
     {
-      "pressure": "funding / grant",
-      "count": 23
+      "pressure": "policy / governance",
+      "count": 26
     },
     {
       "pressure": "agricultural runoff",
-      "count": 21
+      "count": 22
+    },
+    {
+      "pressure": "funding / grant",
+      "count": 22
     },
     {
       "pressure": "NbS / restoration",
@@ -48,14 +48,14 @@
     },
     {
       "pressure": "incident / alert",
-      "count": 10
-    },
-    {
-      "pressure": "general catchment signal",
-      "count": 5
+      "count": 12
     },
     {
       "pressure": "septic / domestic wastewater",
+      "count": 5
+    },
+    {
+      "pressure": "general catchment signal",
       "count": 4
     }
   ],
@@ -69,7 +69,7 @@
       "published": "2026-11-24",
       "score": 100,
       "practical_score": 146.0,
-      "freshness_label": "32 days old",
+      "freshness_label": "33 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
