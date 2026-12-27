@@ -1,6 +1,6 @@
-# Water NbS Story Radar · 2026-12-26
+# Water NbS Story Radar · 2026-12-27
 
-Generated: 2026-12-26T11:48:25.453890+00:00
+Generated: 2026-12-27T11:55:50.949105+00:00
 Candidates: 160 from 12 sources
 NDRT local case-study candidates imported: 6
 
@@ -351,56 +351,7 @@ Decision: [ ] pick  [ ] watch  [ ] reject
 
 ---
 
-### 8. Public Meetings Announced on Water Quality in Kilkenny
-
-Score: 100 · excellent · Source: Local Authority Waters Programme
-
-URL: https://riverbasin.ie/public-meetings-announced-on-water-quality-in-kilkenny/
-
-Angle: Riparian buffers and river corridors
-
-Freshness: Current enough for LinkedIn if the practical water hook is strong.
-
-Water signal: Strong water-quality/ecology signal detected. Evidence terms: surface water, water quality, river, rivers, lake, lakes, catchment.
-
-Practical signal: Practical delivery signal detected. Evidence terms: nature-based surface water management, surface water management, measures, community.
-
-Brand fit: Strong fit because it connects land management, hydrological pathways, habitat structure, and river ecology.
-
-Summary: The River Basin Management Service to hold community information meetings in the both the Kilkenny City and Castlecomer Municipal Districts this November. The River Basin Management Service, working on behalf of Ireland’s 31 local authorities to protect and restore good water quality in rivers, lakes, estuaries, ground and coastal water, is holding two community information meetings … Continued
-
-LinkedIn draft:
-
-A practical Water NbS signal for Ireland.
-
-Public Meetings Announced on Water Quality in Kilkenny
-
-This caught my attention because it connects land management with what ultimately matters in a catchment: cleaner surface water, healthier aquatic ecology, and better conditions for water-related biodiversity.
-
-For me, the useful question is not simply whether a project is green or nature-based. The useful question is whether it changes a pressure pathway.
-
-What I would look for:
-• pressure reduced: nutrients, sediment, runoff, hydromorphological alteration, or habitat fragmentation
-• catchment position: source area, pathway, riparian zone, floodplain, wetland, drain, stream, or receiving water
-• practical intervention: buffer, wetland, pond, SuDS feature, peatland rewetting, river restoration, fencing, planting, or flow attenuation
-• monitoring evidence: chemistry, sediment, flow, macroinvertebrates, fish, habitat condition, or ecological status
-• repeatability: whether this can be maintained and applied elsewhere in Ireland
-
-My take: Strong fit because it connects land management, hydrological pathways, habitat structure, and river ecology.
-
-This is where Nature-based Solutions become serious: not as decorative greening, but as practical catchment infrastructure that supports water quality, ecology, and biodiversity.
-
-Source:
-Local Authority Waters Programme. (2026-11-11). Public Meetings Announced on Water Quality in Kilkenny.
-https://riverbasin.ie/public-meetings-announced-on-water-quality-in-kilkenny/
-
-#NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
-
-Decision: [ ] pick  [ ] watch  [ ] reject
-
----
-
-### 9. Divided opinion on bypass options for Meath 'bottleneck' - RTE.ie
+### 8. Divided opinion on bypass options for Meath 'bottleneck' - RTE.ie
 
 Score: 88 · excellent · Source: Google News: Julianstown Traffic Relief Scheme
 
@@ -440,6 +391,55 @@ Google News: Julianstown Traffic Relief Scheme. (2026-11-20). Divided opinion on
 https://news.google.com/rss/articles/CBMigwFBVV95cUxONVB1YjFGQnBaMHVPa05VUEtnbmZUYzRMLThyN19qZVEwYlNMNkY5YU01eHEtTGhIQUlxdk9lUzJIcmpjRHVqakx4WDlBbGktMWRObFZ5d0txQnVuczZsNHVkSjdLMVR0M2p4T1J3dU15cGcyVzhGWkJhSWVLdV9fSFhQUQ
 
 #NatureBasedSolutions #CatchmentManagement #Riparian #WaterQuality #Planning #Ireland
+
+Decision: [ ] pick  [ ] watch  [ ] reject
+
+---
+
+### 9. Public Meetings Announced on Water Quality in Kilkenny
+
+Score: 72 · strong · Source: Local Authority Waters Programme
+
+URL: https://riverbasin.ie/public-meetings-announced-on-water-quality-in-kilkenny/
+
+Angle: Riparian buffers and river corridors
+
+Freshness: No longer fresh news; use only if it gives useful policy, design, or delivery context.
+
+Water signal: Strong water-quality/ecology signal detected. Evidence terms: surface water, water quality, river, rivers, lake, lakes, catchment.
+
+Practical signal: Practical delivery signal detected. Evidence terms: nature-based surface water management, surface water management, measures, community.
+
+Brand fit: Strong fit because it connects land management, hydrological pathways, habitat structure, and river ecology.
+
+Summary: The River Basin Management Service to hold community information meetings in the both the Kilkenny City and Castlecomer Municipal Districts this November. The River Basin Management Service, working on behalf of Ireland’s 31 local authorities to protect and restore good water quality in rivers, lakes, estuaries, ground and coastal water, is holding two community information meetings … Continued
+
+LinkedIn draft:
+
+A practical Water NbS signal for Ireland.
+
+Public Meetings Announced on Water Quality in Kilkenny
+
+This caught my attention because it connects land management with what ultimately matters in a catchment: cleaner surface water, healthier aquatic ecology, and better conditions for water-related biodiversity.
+
+For me, the useful question is not simply whether a project is green or nature-based. The useful question is whether it changes a pressure pathway.
+
+What I would look for:
+• pressure reduced: nutrients, sediment, runoff, hydromorphological alteration, or habitat fragmentation
+• catchment position: source area, pathway, riparian zone, floodplain, wetland, drain, stream, or receiving water
+• practical intervention: buffer, wetland, pond, SuDS feature, peatland rewetting, river restoration, fencing, planting, or flow attenuation
+• monitoring evidence: chemistry, sediment, flow, macroinvertebrates, fish, habitat condition, or ecological status
+• repeatability: whether this can be maintained and applied elsewhere in Ireland
+
+My take: Strong fit because it connects land management, hydrological pathways, habitat structure, and river ecology.
+
+This is where Nature-based Solutions become serious: not as decorative greening, but as practical catchment infrastructure that supports water quality, ecology, and biodiversity.
+
+Source:
+Local Authority Waters Programme. (2026-11-11). Public Meetings Announced on Water Quality in Kilkenny.
+https://riverbasin.ie/public-meetings-announced-on-water-quality-in-kilkenny/
+
+#NatureBasedSolutions #WaterQuality #FreshwaterEcology #Biodiversity #Ireland #CatchmentManagement
 
 Decision: [ ] pick  [ ] watch  [ ] reject
 
