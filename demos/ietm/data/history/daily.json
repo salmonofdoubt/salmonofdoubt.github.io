@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T22:41:38+00:00",
-    "row_count": 257,
+    "generated_at": "2026-12-27T08:37:46+00:00",
+    "row_count": 258,
     "mode": "daily-snapshot-history",
     "warm_start_window_days": 30,
     "estimated_backfill_rows": 40,
-    "observed_rows": 217,
+    "observed_rows": 218,
     "caveat": "Some early rows may be estimated warm-start rows for sparklines. Rows with estimated_backfill=true are visual placeholders only, not observed historical data. As real daily snapshots accumulate, estimated rows age out of the 30-day display window."
   },
   "daily": [
@@ -5137,6 +5137,26 @@
       "imports_percent": 42.5,
       "residual_percent": 21.3,
       "co2_g_per_kwh": 103.0,
+      "co2_available": true,
+      "target_gap_pp": 38.7,
+      "target_status": "Off track",
+      "household_electricity_c_per_kwh": 31.72,
+      "household_gas_c_per_kwh": 12.33,
+      "electricity_system_price_eur_per_mwh": 0.0,
+      "electricity_system_price_c_per_kwh_equiv": 0.0,
+      "gas_balancing_price_c_per_kwh": 3.84
+    },
+    {
+      "date": "2026-12-27",
+      "captured_at": "2026-12-27T08:37:46+00:00",
+      "demand_mw": 4108.0,
+      "demand_gw": 4.11,
+      "renewables_percent": 62.7,
+      "wind_percent": 62.7,
+      "solar_percent": 0.0,
+      "imports_percent": 0.6,
+      "residual_percent": 36.7,
+      "co2_g_per_kwh": 128.0,
       "co2_available": true,
       "target_gap_pp": 38.7,
       "target_status": "Off track",
