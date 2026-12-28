@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-12-27T12:00:02.604721+00:00",
-  "latest_generated_at": "2026-12-27T12:00:02.532171+00:00",
+  "generated_at": "2026-12-28T14:46:32.811857+00:00",
+  "latest_generated_at": "2026-12-28T14:46:32.702253+00:00",
   "title": "UrbanForest weekly practical digest",
   "summary": "Top practical signals for urban forest and UrbanForest delivery, funding, evidence, maintenance, and communication.",
   "lane_counts": {
     "ireland-urban-forest-practice": 29,
     "research-evidence": 42,
-    "funding-opportunities": 17,
+    "funding-opportunities": 18,
     "design-maintenance-risk": 2,
     "transferable-urbanforest-practice": 2
   },
   "top_benefit_categories": [
     {
       "benefit": "Biodiversity / habitat",
-      "count": 34
+      "count": 35
     },
     {
       "benefit": "Funding / grants",
-      "count": 25
+      "count": 26
     },
     {
       "benefit": "Tree survival / maintenance",
-      "count": 21
+      "count": 23
+    },
+    {
+      "benefit": "Urban forest / NbS",
+      "count": 20
     },
     {
       "benefit": "Urban heat / shade",
       "count": 20
     },
     {
-      "benefit": "Urban forest / NbS",
+      "benefit": "School / education",
       "count": 19
     },
     {
       "benefit": "Community stewardship",
-      "count": 18
+      "count": 19
     },
     {
       "benefit": "Stormwater / SuDS",
-      "count": 17
-    },
-    {
-      "benefit": "School / education",
       "count": 16
     },
     {
       "benefit": "Monitoring / evaluation",
-      "count": 15
+      "count": 16
+    },
+    {
+      "benefit": "Soil health",
+      "count": 10
     },
     {
       "benefit": "Wellbeing / health",
-      "count": 11
+      "count": 10
     },
     {
       "benefit": "Planning / policy",
       "count": 9
-    },
-    {
-      "benefit": "Soil health",
-      "count": 7
     }
   ],
   "items": [
@@ -89,6 +89,39 @@
       "opportunity_fit": {
         "fit": "High",
         "score": 97,
+        "eligible_hint": "Check fit for schools, community groups, universities, local authorities, NGOs, biodiversity projects, monitoring, or maintenance.",
+        "action_needed": "Check deadline, lead applicant, match funding, eligible costs, and whether maintenance or monitoring can be funded."
+      },
+      "research_use_type": "Review / evidence synthesis",
+      "urbanforest_relevance": "Opportunity signal: may help fund biodiversity / habitat, school / education, community stewardship, school/community planting, monitoring, maintenance, or UrbanForest delivery."
+    },
+    {
+      "id": "e635bd17dbf4acfb",
+      "title": "Funding watch: Heritage Council Funding",
+      "url": "https://www.heritagecouncil.ie/funding",
+      "section": "funding-opportunities",
+      "source_name": "Heritage Council Funding",
+      "published": null,
+      "score": 100,
+      "practical_score": 148.0,
+      "benefit_categories": [
+        "Biodiversity / habitat",
+        "School / education",
+        "Community stewardship",
+        "Tree survival / maintenance",
+        "Funding / grants",
+        "Planning / policy"
+      ],
+      "local_relevance": {
+        "score": 8,
+        "label": "Transferable relevance",
+        "matched_terms": [
+          "school"
+        ]
+      },
+      "opportunity_fit": {
+        "fit": "High",
+        "score": 87,
         "eligible_hint": "Check fit for schools, community groups, universities, local authorities, NGOs, biodiversity projects, monitoring, or maintenance.",
         "action_needed": "Check deadline, lead applicant, match funding, eligible costs, and whether maintenance or monitoring can be funded."
       },
@@ -311,32 +344,6 @@
       },
       "opportunity_fit": null,
       "research_use_type": "Review / evidence synthesis",
-      "urbanforest_relevance": "Maintenance signal: useful because urban forests succeed or fail through watering, aftercare, replacement planting, soil care, and stewardship after launch."
-    },
-    {
-      "id": "2d012a6e2b8426e7",
-      "title": "Evaluating the Miyawaki Afforestation Technique in Urban Landscapes: Opportunities and Challenges",
-      "url": "https://doi.org/10.15320/iconarp.2025.326",
-      "section": "research-evidence",
-      "source_name": "Iconarp International J of Architecture and Planning",
-      "published": "2025-06-30",
-      "score": 92,
-      "practical_score": 128.0,
-      "benefit_categories": [
-        "Urban heat / shade",
-        "Biodiversity / habitat",
-        "Soil health",
-        "Stormwater / SuDS",
-        "Tree survival / maintenance",
-        "Planning / policy"
-      ],
-      "local_relevance": {
-        "score": 0,
-        "label": "Transferable relevance",
-        "matched_terms": []
-      },
-      "opportunity_fit": null,
-      "research_use_type": "Monitoring method",
       "urbanforest_relevance": "Maintenance signal: useful because urban forests succeed or fail through watering, aftercare, replacement planting, soil care, and stewardship after launch."
     }
   ]
