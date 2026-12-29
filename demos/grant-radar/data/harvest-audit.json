@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:22:24+00:00",
+  "generated_at": "2026-12-29T13:35:51+00:00",
   "engine": "dynamic-state-harvest-2.0",
   "state_mismatches": [
     {
@@ -53,7 +53,7 @@
     {
       "id": "gsi_geoheritage",
       "name": "Geological Survey Ireland Geoheritage Grant Scheme",
-      "error": "HTTPSConnectionPool(host='www.gsi.ie', port=443): Max retries exceeded with url: /en-ie/programmes-and-projects/geoheritage/projects/Pages/Annual-Geoheritage-Grant-Funding.aspx (Caused by NewConnectionError(\"HTTPSConnection(host='www.gsi.ie', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "error": "404 Client Error: Not Found for url: https://www.gsi.ie/en-ie/programmes-and-projects/geoheritage/projects/Pages/Annual-Geoheritage-Grant-Funding.aspx",
       "last_successful_fetch_at": "2026-10-21T16:04:10+00:00",
       "programme_state": "upcoming"
     },
@@ -74,7 +74,7 @@
     {
       "id": "geoheritage_grant_funding",
       "name": "Geoheritage Grant Funding",
-      "error": "HTTPSConnectionPool(host='www.gsi.ie', port=443): Max retries exceeded with url: /en-ie/programmes-and-projects/geoheritage/activities/geotourism/Pages/GSI-Geoheritage-Grant-Funding-.aspx (Caused by NewConnectionError(\"HTTPSConnection(host='www.gsi.ie', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "error": "404 Client Error: Not Found for url: https://www.gsi.ie/en-ie/programmes-and-projects/geoheritage/activities/geotourism/Pages/GSI-Geoheritage-Grant-Funding-.aspx",
       "last_successful_fetch_at": "2026-10-21T16:04:10+00:00",
       "programme_state": "closed"
     },
