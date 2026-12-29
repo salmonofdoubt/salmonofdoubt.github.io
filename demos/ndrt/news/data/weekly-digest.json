@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-28T14:23:13.666368+00:00",
-  "latest_generated_at": "2026-12-28T14:22:37.393245+00:00",
+  "generated_at": "2026-12-29T13:34:58.663655+00:00",
+  "latest_generated_at": "2026-12-29T13:34:42.324796+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "Top practical signals ranked for Nanny-Delvin Rivers Trust action, monitoring, engagement, funding, and evidence use.",
   "lane_counts": {
     "research-papers": 36,
-    "grants-opportunities": 14,
+    "grants-opportunities": 17,
     "ireland-catchment-practice": 17,
-    "waterbody-evidence-alerts": 28
+    "waterbody-evidence-alerts": 25
   },
   "top_pressure_categories": [
     {
       "pressure": "habitat / biodiversity",
-      "count": 36
+      "count": 35
+    },
+    {
+      "pressure": "policy / governance",
+      "count": 29
     },
     {
       "pressure": "citizen science / monitoring",
-      "count": 29
+      "count": 27
     },
     {
       "pressure": "water quality",
       "count": 26
     },
     {
-      "pressure": "policy / governance",
-      "count": 25
-    },
-    {
-      "pressure": "agricultural runoff",
-      "count": 21
+      "pressure": "funding / grant",
+      "count": 24
     },
     {
       "pressure": "NbS / restoration",
-      "count": 19
+      "count": 20
     },
     {
-      "pressure": "funding / grant",
-      "count": 19
+      "pressure": "agricultural runoff",
+      "count": 20
     },
     {
       "pressure": "nutrients",
       "count": 14
     },
     {
-      "pressure": "incident / alert",
-      "count": 13
-    },
-    {
       "pressure": "invasive species",
       "count": 12
+    },
+    {
+      "pressure": "incident / alert",
+      "count": 8
     },
     {
       "pressure": "general catchment signal",
       "count": 6
     },
     {
-      "pressure": "septic / domestic wastewater",
-      "count": 4
+      "pressure": "sediment / hydromorphology",
+      "count": 3
     }
   ],
   "items": [
@@ -69,7 +69,7 @@
       "published": "2026-11-24",
       "score": 100,
       "practical_score": 146.0,
-      "freshness_label": "34 days old",
+      "freshness_label": "35 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
