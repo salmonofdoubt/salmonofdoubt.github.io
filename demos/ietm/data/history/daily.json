@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T22:35:49+00:00",
-    "row_count": 259,
+    "generated_at": "2026-12-29T12:59:02+00:00",
+    "row_count": 260,
     "mode": "daily-snapshot-history",
     "warm_start_window_days": 30,
     "estimated_backfill_rows": 40,
-    "observed_rows": 219,
+    "observed_rows": 220,
     "caveat": "Some early rows may be estimated warm-start rows for sparklines. Rows with estimated_backfill=true are visual placeholders only, not observed historical data. As real daily snapshots accumulate, estimated rows age out of the 30-day display window."
   },
   "daily": [
@@ -5184,6 +5184,26 @@
       "household_gas_c_per_kwh": 12.33,
       "electricity_system_price_eur_per_mwh": 185.59,
       "electricity_system_price_c_per_kwh_equiv": 18.56,
+      "gas_balancing_price_c_per_kwh": 3.84
+    },
+    {
+      "date": "2026-12-29",
+      "captured_at": "2026-12-29T12:59:02+00:00",
+      "demand_mw": 5468.0,
+      "demand_gw": 5.47,
+      "renewables_percent": 61.6,
+      "wind_percent": 59.3,
+      "solar_percent": 2.2,
+      "imports_percent": 15.7,
+      "residual_percent": 22.8,
+      "co2_g_per_kwh": 98.0,
+      "co2_available": true,
+      "target_gap_pp": 38.7,
+      "target_status": "Off track",
+      "household_electricity_c_per_kwh": 31.72,
+      "household_gas_c_per_kwh": 12.33,
+      "electricity_system_price_eur_per_mwh": 167.03,
+      "electricity_system_price_c_per_kwh_equiv": 16.7,
       "gas_balancing_price_c_per_kwh": 3.84
     }
   ]
