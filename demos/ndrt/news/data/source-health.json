@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-29T13:34:58.662390+00:00",
-  "latest_generated_at": "2026-12-29T13:34:42.324796+00:00",
+  "generated_at": "2026-12-30T12:54:31.274001+00:00",
+  "latest_generated_at": "2026-12-30T12:53:53.020112+00:00",
   "total_items": 95,
   "total_sources": 30,
-  "sources_active": 18,
-  "sources_checked_no_current_items": 9,
+  "sources_active": 19,
+  "sources_checked_no_current_items": 8,
   "sources_failed": 3,
   "items_by_section": {
     "research-papers": 36,
-    "grants-opportunities": 17,
-    "ireland-catchment-practice": 17,
+    "grants-opportunities": 16,
+    "ireland-catchment-practice": 18,
     "waterbody-evidence-alerts": 25
   },
   "annotation_coverage": {
     "action_relevance": 95,
     "pressure_categories": 95,
     "local_relevance": 59,
-    "opportunity_fit": 24,
-    "research_use_type": 57
+    "opportunity_fit": 20,
+    "research_use_type": 58
   },
   "archive_snapshots": 180,
   "sources": [
@@ -33,7 +33,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 10,
-      "elapsed_ms": 346,
+      "elapsed_ms": 242,
       "error": null
     },
     {
@@ -48,7 +48,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 60,
-      "elapsed_ms": 484,
+      "elapsed_ms": 387,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 75,
-      "elapsed_ms": 368,
+      "elapsed_ms": 371,
       "error": null
     },
     {
@@ -77,8 +77,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 73,
-      "elapsed_ms": 493,
+      "discovered_hint_count": 74,
+      "elapsed_ms": 402,
       "error": null
     },
     {
@@ -91,9 +91,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 8,
+      "current_item_count": 10,
       "discovered_hint_count": 100,
-      "elapsed_ms": 508,
+      "elapsed_ms": 384,
       "error": null
     },
     {
@@ -106,9 +106,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 4,
+      "current_item_count": 5,
       "discovered_hint_count": 77,
-      "elapsed_ms": 492,
+      "elapsed_ms": 392,
       "error": null
     },
     {
@@ -122,8 +122,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 78,
-      "elapsed_ms": 449,
+      "discovered_hint_count": 76,
+      "elapsed_ms": 337,
       "error": null
     },
     {
@@ -134,11 +134,11 @@
       "scope": "ireland",
       "url": "https://news.google.com/rss/search?q=%28fish%20kill%20OR%20pollution%20incident%20OR%20algal%20bloom%20OR%20sewage%20overflow%29%20%28river%20OR%20lake%20OR%20estuary%20OR%20lagoon%29%20Ireland&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "checked-no-current-items",
+      "status": "active",
       "http_status": 200,
-      "current_item_count": 0,
+      "current_item_count": 4,
       "discovered_hint_count": 50,
-      "elapsed_ms": 402,
+      "elapsed_ms": 255,
       "error": null
     },
     {
@@ -152,8 +152,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 2,
-      "discovered_hint_count": 78,
-      "elapsed_ms": 464,
+      "discovered_hint_count": 77,
+      "elapsed_ms": 463,
       "error": null
     },
     {
@@ -164,12 +164,12 @@
       "scope": "ireland biodiversity invasive ecology",
       "url": "https://biodiversityireland.ie/",
       "host": "biodiversityireland.ie",
-      "status": "checked-no-current-items",
-      "http_status": 200,
+      "status": "failed",
+      "http_status": null,
       "current_item_count": 0,
-      "discovered_hint_count": 94,
-      "elapsed_ms": 533,
-      "error": null
+      "discovered_hint_count": 0,
+      "elapsed_ms": 25193,
+      "error": "HTTPSConnectionPool(host='biodiversityireland.ie', port=443): Read timed out. (read timeout=25)"
     },
     {
       "id": "birdwatch-ireland-news",
@@ -183,7 +183,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 352,
-      "elapsed_ms": 1085,
+      "elapsed_ms": 1438,
       "error": null
     },
     {
@@ -197,8 +197,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 47,
-      "elapsed_ms": 384,
+      "discovered_hint_count": 48,
+      "elapsed_ms": 48,
       "error": null
     },
     {
@@ -209,11 +209,11 @@
       "scope": "ireland birds ecology",
       "url": "https://news.google.com/rss/search?q=%28wetland%20birds%20OR%20waterbirds%20OR%20waders%20OR%20shorebirds%20OR%20estuary%20birds%20OR%20wintering%20birds%29%20%28Ireland%20OR%20Irish%29%20%28estuary%20OR%20river%20OR%20lagoon%20OR%20wetland%20OR%20saltmarsh%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "active",
+      "status": "checked-no-current-items",
       "http_status": 200,
-      "current_item_count": 1,
+      "current_item_count": 0,
       "discovered_hint_count": 76,
-      "elapsed_ms": 495,
+      "elapsed_ms": 62,
       "error": null
     },
     {
@@ -228,7 +228,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 50,
-      "elapsed_ms": 394,
+      "elapsed_ms": 48,
       "error": null
     },
     {
@@ -239,11 +239,11 @@
       "scope": "ireland invasive ecology",
       "url": "https://news.google.com/rss/search?q=%28invasive%20species%20OR%20invasive%20plant%20OR%20invasive%20aquatic%20OR%20spartina%20OR%20japanese%20knotweed%20OR%20himalayan%20balsam%20OR%20zebra%20mussel%29%20%28river%20OR%20estuary%20OR%20lagoon%20OR%20wetland%20OR%20water%29%20%28Ireland%20OR%20Irish%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "failed",
-      "http_status": 429,
+      "status": "checked-no-current-items",
+      "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 0,
-      "elapsed_ms": 260,
+      "discovered_hint_count": 10,
+      "elapsed_ms": 37,
       "error": null
     },
     {
@@ -258,7 +258,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 24,
-      "elapsed_ms": 271,
+      "elapsed_ms": 40,
       "error": null
     },
     {
@@ -272,8 +272,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 51,
-      "elapsed_ms": 372,
+      "discovered_hint_count": 50,
+      "elapsed_ms": 50,
       "error": null
     },
     {
@@ -284,11 +284,11 @@
       "scope": "ireland wastewater pressure",
       "url": "https://news.google.com/rss/search?q=%28septic%20tank%20grant%20OR%20septic%20tank%20grants%20OR%20domestic%20wastewater%20grant%20OR%20wastewater%20treatment%20grant%29%20Ireland&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "checked-no-current-items",
+      "status": "active",
       "http_status": 200,
-      "current_item_count": 0,
+      "current_item_count": 3,
       "discovered_hint_count": 48,
-      "elapsed_ms": 473,
+      "elapsed_ms": 50,
       "error": null
     },
     {
@@ -301,9 +301,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 2,
+      "current_item_count": 1,
       "discovered_hint_count": 44,
-      "elapsed_ms": 398,
+      "elapsed_ms": 49,
       "error": null
     },
     {
@@ -318,7 +318,7 @@
       "http_status": 403,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 193,
+      "elapsed_ms": 279,
       "error": null
     },
     {
@@ -331,9 +331,9 @@
       "host": "lawaters.ie",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 2,
-      "discovered_hint_count": 117,
-      "elapsed_ms": 891,
+      "current_item_count": 1,
+      "discovered_hint_count": 0,
+      "elapsed_ms": 696,
       "error": null
     },
     {
@@ -346,9 +346,9 @@
       "host": "www.epa.ie",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 7,
+      "current_item_count": 4,
       "discovered_hint_count": 223,
-      "elapsed_ms": 332,
+      "elapsed_ms": 407,
       "error": null
     },
     {
@@ -363,7 +363,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 181,
-      "elapsed_ms": 673,
+      "elapsed_ms": 879,
       "error": null
     },
     {
@@ -376,9 +376,9 @@
       "host": "www.npws.ie",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 3,
+      "current_item_count": 2,
       "discovered_hint_count": 426,
-      "elapsed_ms": 817,
+      "elapsed_ms": 1301,
       "error": null
     },
     {
@@ -391,9 +391,9 @@
       "host": "www.heritagecouncil.ie",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 4,
-      "discovered_hint_count": 84,
-      "elapsed_ms": 562,
+      "current_item_count": 1,
+      "discovered_hint_count": 0,
+      "elapsed_ms": 567,
       "error": null
     },
     {
@@ -408,7 +408,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 38,
-      "elapsed_ms": 2313,
+      "elapsed_ms": 2183,
       "error": null
     },
     {
@@ -423,7 +423,7 @@
       "http_status": 404,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 47,
+      "elapsed_ms": 37,
       "error": null
     },
     {
@@ -438,7 +438,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 107,
-      "elapsed_ms": 68,
+      "elapsed_ms": 57,
       "error": null
     },
     {
@@ -453,7 +453,7 @@
       "http_status": 200,
       "current_item_count": 15,
       "discovered_hint_count": 207,
-      "elapsed_ms": 614,
+      "elapsed_ms": 595,
       "error": null
     },
     {
@@ -468,7 +468,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 109,
-      "elapsed_ms": 917,
+      "elapsed_ms": 827,
       "error": null
     }
   ]
