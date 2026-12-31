@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071018">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Maths &amp; Quantum Lab">
+  <title>Life · Maths in Motion</title>
+  <meta name="description" content="An interactive exhibition of mathematical phenomena in life, environment, art, language, AI, sound and quantum physics.">
+
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="../icon.svg">
+  <link rel="stylesheet" href="../styles.css?v=0.2.1-hub1">
+  <link rel="stylesheet" href="../../../shared/demo-return.css">
+  <link rel="stylesheet" href="../../../shared/demo-support.css">
+  <script defer src="../../../shared/demo-return.js"></script>
+  <script defer src="../../../shared/demo-support.js"></script>
+  <script defer src="../../site-config.js?v=20261231-01"></script>
+  <script defer src="../app.js?v=0.2.1-hub1"></script>
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba3bb7ae04424113b5e7cebe70bd86d4"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</head>
+<body data-lab="life">
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="Maths in Motion home">
+      <span class="brand-mark" aria-hidden="true">∿</span>
+      <span>Maths in Motion</span>
+    </a>
+    <nav class="lab-space-links" aria-label="Learning space"><a href="../../?tab=explore">Explore</a><a href="../../?tab=learn">Learn</a></nav>
+    <button class="install-button" type="button" id="installApp" aria-haspopup="dialog">
+      <span aria-hidden="true">↓</span><span>Install</span>
+    </button>
+  </header>
+
+  <main class="demo-stage lab">
+ <nav class="lab-nav" aria-label="Subject pages"><a href="../life/" aria-current="page">Life</a><a href="../water/">Water</a><a href="../air/">Air &amp; climate</a><a href="../ecology/">Ecology</a><a href="../art/">Art</a><a href="../language/">Language</a><a href="../ai/">Artificial intelligence</a><a href="../sound/">Sound &amp; music</a><a href="../mathematics/">Pure mathematics</a><a href="../quantum/">Quantum phenomena</a><a href="../thermodynamics/">Thermodynamics</a><a href="../mechanics/">Mechanics</a><a href="../electromagnetism/">Electromagnetism</a></nav><label class="mobile-nav">Laboratory <select id="lab-navigation"><option value="../life/" selected>Life</option><option value="../water/">Water</option><option value="../air/">Air &amp; climate</option><option value="../ecology/">Ecology</option><option value="../art/">Art</option><option value="../language/">Language</option><option value="../ai/">Artificial intelligence</option><option value="../sound/">Sound &amp; music</option><option value="../mathematics/">Pure mathematics</option><option value="../quantum/">Quantum phenomena</option><option value="../thermodynamics/">Thermodynamics</option><option value="../mechanics/">Mechanics</option><option value="../electromagnetism/">Electromagnetism</option></select></label><header class="lab-heading"><div><p class="eyebrow">Life</p><h1 id="experiment-title">How nature forms itself</h1></div><a href="../" class="back">All laboratories ↗</a></header>
+ <nav class="experiment-tabs" aria-label="Experiments"><div class="experiment-group"><span class="group-label">Cinematic studies</span><div class="experiment-links"><a class="experiment-tab" data-experiment="seedfilm" href="?experiment=seedfilm">Phyllotaxis in motion</a></div></div><div class="experiment-group"><span class="group-label">Interactive models</span><div class="experiment-links"><a class="experiment-tab" data-experiment="morph" href="?experiment=morph">Reaction–diffusion</a><a class="experiment-tab" data-experiment="phyllotaxis" href="?experiment=phyllotaxis">Phyllotaxis</a></div></div></nav>
+ <section id="stage" class="stage"><div class="stage-tools"><div id="views" class="views" hidden></div><div class="stage-actions"><button id="snapshot" title="Save current field as PNG">Save image</button><button id="cinema">Fullscreen</button></div></div><div class="formula" id="formula" aria-label="Equation"></div><canvas id="field" role="img"></canvas><div class="live" id="status">Preparing simulation…</div>
+ <div class="phase-strip" id="phases" hidden></div><section class="film-timeline" id="film-timeline" hidden aria-label="Cinematic timeline"><div id="chapter-buttons" class="chapter-buttons"></div><div class="timeline-row"><label for="timeline" id="chapter-title">Chapter</label><output id="film-time">0:00</output><input id="timeline" type="range" min="0" max="1000" step="1" value="0" aria-label="Seek through animation"></div><p id="film-note"></p></section>
+ </section>
+ <div class="control-grid"><section class="parameter"><label id="parameter-label" for="parameter">Model parameter</label><output id="value" for="parameter"></output><input type="range" id="parameter"></section><div class="transport"><button id="play">Ⅱ Pause</button><button id="reset">Reset</button><button id="step" hidden>Next solver operation</button><label class="speed">Speed <select id="speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label></div></div>
+ <div id="text-control" hidden class="text-control"><label for="source">Your source text</label><textarea id="source" rows="4" maxlength="4000"></textarea></div>
+ <section class="explanation"><div><h2>Explore the model</h2><p id="question"></p><p id="description"></p></div><div><h2>Mathematical background</h2><p><a id="reference" target="_blank" rel="noopener noreferrer"></a></p><a class="bridge" href="../../?lesson=0">Study the related lesson →<small>Vectors and geometry</small></a></div></section>
+ <footer class="build">Build v0.2.1 · Original mathematical studies · Salmon of Doubt</footer>
+ <noscript>Enable JavaScript to run the numerical simulations.</noscript></main>
+
+  <dialog class="install-dialog" id="installDialog" aria-labelledby="installDialogTitle">
+    <form method="dialog">
+      <button class="dialog-close" type="submit" value="close" aria-label="Close">×</button>
+      <p class="eyebrow">Installable web app</p>
+      <h2 id="installDialogTitle">Keep this demo on this device.</h2>
+      <div id="installInstructions" class="install-instructions"><p>Use your browser’s Install or Add to Home Screen command.</p></div>
+      <div class="dialog-actions"><button class="primary-button" type="submit" value="close">Got it</button></div>
+    </form>
+  </dialog>
+
+  <a class="doi-pill is-placeholder" id="doiPill" href="https://zenodo.org/records/0000000" target="_blank" rel="noopener noreferrer" aria-label="Zenodo DOI placeholder 10.5281/zenodo.0000000">
+    <b>DOI</b><span id="doiText">10.5281/zenodo.0000000</span>
+  </a>
+<script type="module" src="../lab.js?v=0.2.1"></script>
+</body>
+</html>

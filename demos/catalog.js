@@ -156,9 +156,9 @@ window.DEMOS = [
   },
   {
     "number": "QL",
-    "title": "Quantum & Linear Algebra Lab",
+    "title": "Mathematics & Quantum Lab",
     "path": "quantum-lab/",
-    "summary": "Physics-first quantum computing refresher: 20 lessons, 60 questions and five visual experiments covering qubits, measurement, entanglement, matrix transformations and quantum gates, with saved progress.",
+    "summary": "One interactive learning space: Maths in Motion (13 subject laboratories, 39 studies and models), plus the Quantum & Linear Algebra course with 20 lessons, 60 questions and five visual experiments.",
     "tags": [
       "Quantum computing",
       "Linear algebra",
@@ -166,7 +166,15 @@ window.DEMOS = [
       "Education",
       "Digital4Business",
       "PWA",
-      "Interactive"
+      "Interactive",
+      "Mathematics",
+      "Maths in Motion",
+      "Calculus",
+      "Ecology",
+      "Water",
+      "Art",
+      "AI",
+      "Learning"
     ],
     "kind": "main",
     "category": "Physics & mathematics",
