@@ -1,8 +1,8 @@
-# Mathematics & Quantum Lab v4.2
+# Mathematics & Quantum Lab v4.3
 
 [Open the lab](https://salmonofdoubt.github.io/demos/quantum-lab/) · [All demos](https://salmonofdoubt.github.io/demos/)
 
-One learning space combining Maths in Motion v0.2.2 (43 models and cinematic studies in 14 subject laboratories) with the original Quantum & Linear Algebra Lab v4.0 course. The Explore tab opens all laboratories, Learn opens the course, and Playground opens the original five visual simulations. Links between lessons and related experiments provide cross-disciplinary routes.
+One learning space combining Maths in Motion v0.2.2 (43 models and cinematic studies in 14 subject laboratories) with the original Quantum & Linear Algebra Lab v4.0 course. The canonical entrance is the root URL, which always opens Explore. The old Maths in Motion landing URL redirects there; the individual laboratory URLs remain valid. The same six primary routes appear in the course and every laboratory. Learn resumes the saved course lesson, and explicit lesson and tab URLs support bookmarks and browser Back/Forward. Guided journeys link lessons and experiments in order, and lesson bridges return to the originating lesson. The original five visual simulations remain in Playground.
 
 Independent physics-first quantum computing preparation. Twenty micro-lessons, sixty original questions, stepwise derivations, five visual experiments and local progress tracking.
 
@@ -34,3 +34,5 @@ Static GitHub Pages app based on the canonical Salmon of Doubt template. lab.js 
 Original Maths in Motion experiments and posters are retained from v0.2.1; v0.2.2 adds Emergence. The nested exhibition uses the parent manifest, DOI config, and scoped service worker instead of a separate PWA. Existing course progress remains in the original localStorage key.
 
 Regression test (Node 22 or later, no dependencies): `node demos/quantum-lab/tests/emergence.test.mjs`.
+
+Navigation regression test: `node demos/quantum-lab/tests/navigation.test.mjs`.

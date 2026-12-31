@@ -103,3 +103,11 @@ body[data-lab="emergence"] .stage:fullscreen #field,body[data-lab="emergence"] .
 .connection-grid a:hover,.connection-grid a:focus-visible{border-color:var(--accent)}
 .connection-grid small{color:var(--muted);line-height:1.4}
 @media(max-width:780px){body[data-lab="emergence"] #field{height:clamp(550px,calc(100vw + 220px),740px)}.connection-grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}}
+
+/* Use the same primary routes as the central learning space. */
+.site-header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;padding-bottom:10px}
+.site-header .brand{min-width:0;font-size:clamp(.94rem,2vw,1.12rem)}
+.site-header .brand-mark{flex-shrink:0}
+.site-header .learning-nav{grid-column:1/-1;margin-top:0}
+.site-header .install-button{justify-self:end}
+@media(max-width:720px){.site-header{position:static}.site-header .brand{font-size:.92rem}.site-header .brand-mark{width:30px;height:30px}.demo-stage.lab{padding-top:12px}}

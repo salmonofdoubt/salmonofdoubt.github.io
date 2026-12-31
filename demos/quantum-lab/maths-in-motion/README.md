@@ -34,3 +34,6 @@ The v0.2.1 oscillator was evolved for 250 full steps at frequencies 0.5, 1.05 an
 
 ## v0.2.2: Emergence
 Four additional models in the integrated learning space (14 laboratories, 43 experiments). See the parent README for the numerical methods and limitations.
+
+## v0.2.3: one learning space
+The former exhibition landing page redirects to the parent Mathematics & Quantum Lab entrance. All individual laboratory and experiment URLs remain intact; the parent Explore gallery includes every subject. Shared navigation, guided journey context, and lesson return links connect the course and simulations.

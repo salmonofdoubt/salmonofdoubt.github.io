@@ -1,0 +1,53 @@
+/* Dependency-free route, journey, legacy entry and progress regression tests. */
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+const dir=new URL('../',import.meta.url);
+const read=p=>fs.readFileSync(new URL(p,dir),'utf8');
+const sources=['navigation.js','learning-space.js','lab.js'].map(read);
+const base='https://salmonofdoubt.github.io/demos/quantum-lab/';
+function boot(search='',prior=null) {
+ const els=new Map();
+ const get=id=>{if(!els.has(id))els.set(id,{id,textContent:'',innerHTML:'',style:{},setAttribute(){},removeAttribute(){},addEventListener(){},scrollIntoView(){}});return els.get(id)};
+ let saved=prior?JSON.stringify(prior):null, url=new URL(search,base);
+ const location={get pathname(){return url.pathname},get search(){return url.search},get hash(){return url.hash},get href(){return url.href}};
+ const listeners={},log=[];const browserHistory={pushState(a,b,next){url=new URL(next,url);log.push(['push',url.href])},replaceState(a,b,next){url=new URL(next,url);log.push(['replace',url.href])}};
+ const tabs=['explore','learn','lab','review','progress','resources'].map(t=>({dataset:{tab:t},classList:{toggle(){}},setAttribute(){},removeAttribute(){}}));
+ const context=vm.createContext({console,URL,URLSearchParams,Math,location,history:browserHistory,localStorage:{getItem:k=>saved,setItem:(k,v)=>saved=v},document:{body:{dataset:{}},getElementById:get,querySelectorAll:s=>s==='[data-tab]'?tabs:[]},window:{history:browserHistory,scrollTo(){},addEventListener(k,f){listeners[k]=f}},requestAnimationFrame:f=>f(),setTimeout,clearTimeout});
+ sources.forEach(s=>vm.runInContext(s,context));
+ return {context,get,state:()=>vm.runInContext('state',context),run:s=>vm.runInContext(s,context),saved:()=>JSON.parse(saved),url:()=>url,log,pop:(s)=>{url=new URL(s,base);listeners.popstate();}};
+}
+const prior={current:9,tab:'learn',records:{0:{read:true,answers:{0:{attempts:1,correct:true,everWrong:false}}}},session:null};
+const h=boot('',prior);
+assert.equal(h.state().tab,'explore');
+assert.equal(h.state().current,9);
+assert.equal((h.get('content').innerHTML.match(/class="explore-card"/g)||[]).length,14);
+assert.equal((h.get('content').innerHTML.match(/class="explore-group"/g)||[]).length,3);
+assert.equal(h.run('lessons.length'),20);assert.equal(h.run('total'),60);
+assert.equal(h.saved().records[0].answers[0].correct,true);
+assert(h.get('content').innerHTML.includes('Resume course'));
+assert(h.get('content').innerHTML.includes('journey-emergence'));
+assert(!h.get('content').innerHTML.includes('Maths in Motion exhibition'));
+h.run("go('learn')");assert.equal(h.url().search,'?lesson=9');assert.equal(h.state().current,9);
+assert(h.get('content').innerHTML.includes('fromLesson=9'));
+h.run('choose(13)');assert.equal(h.url().search,'?lesson=13');assert.equal(h.state().current,13);
+h.pop('?lesson=9');assert.equal(h.state().current,9);
+h.pop('');assert.equal(h.state().tab,'explore');
+h.run("go('progress')");assert.equal(h.url().search,'?tab=progress');assert(h.get('content').innerHTML.includes('Progress'));
+h.run("go('explore')");assert.equal(h.url().search,'');assert.equal(h.saved().records[0].read,true);
+const e=boot('?tab=explore',prior);assert.equal(e.url().search,'');assert.equal(e.state().tab,'explore');
+const invalid=boot('?lesson=999',prior);assert.equal(invalid.state().tab,'explore');assert.equal(invalid.state().current,9);
+const journey=boot('?lesson=9&journey=phase-and-form',prior);assert(journey.get('content').innerHTML.includes('Step 1 of 4'));assert(journey.get('content').innerHTML.includes('Next: Euler’s identity'));assert(journey.get('content').innerHTML.includes('fromLesson=9&amp;journey=phase-and-form'));
+const quiz={...prior,session:{mode:'lesson',items:[[9,0],[9,1],[9,2]],pos:1,selected:null,score:1}};
+const q=boot('',quiz);assert.equal(q.state().tab,'explore');assert.equal(q.saved().session.pos,1);q.run("go('learn')");assert(q.get('content').innerHTML.includes('Resume quiz'));q.run('resumeQuiz()');assert(q.get('content').innerHTML.includes('2/3'));q.pop('');assert.equal(q.saved().session.pos,1);
+const routeApi=h.context.LabNavigation;
+assert.equal(routeApi.returnLesson('../../','?experiment=euler&fromLesson=9&journey=phase-and-form',20),'../../?lesson=9&journey=phase-and-form');
+assert.equal(routeApi.returnLesson('../../','?fromLesson=https://example.com',20),null);
+const ctx=routeApi.context('?journey=emergence',{kind:'experiment',lab:'emergence',id:'ising'});
+assert.equal(ctx.index,2);assert(routeApi.renderContext('../../',ctx).includes('Next: Network cascades'));
+assert.equal(routeApi.context('?journey=environment',{kind:'experiment',lab:'emergence',id:'ising'}),null);
+const labs=fs.readdirSync(new URL('maths-in-motion/',dir),{withFileTypes:true}).filter(x=>x.isDirectory()&&fs.existsSync(new URL('maths-in-motion/'+x.name+'/index.html',dir)));
+assert.equal(labs.length,14);
+for(const l of labs){const html=read('maths-in-motion/'+l.name+'/index.html'); assert(html.includes('href="../../" aria-label="Mathematics &amp; Quantum Lab home"'));assert(html.includes('href="../../#laboratories"'));assert(html.includes('id="return-lesson"'));assert(html.includes('id="journey-context"'));assert(html.includes('navigation.js?v=20261231-03'));assert(html.includes('id="installApp"')&&html.includes('id="doiPill"'));assert.equal((html.match(/<nav class="learning-nav"[^>]*>.*?<\/nav>/s)[0].match(/<a /g)||[]).length,6);}
+assert(read('maths-in-motion/index.html').includes('location.replace(new URL("../",location.href))'));
+console.log('PASS canonical Explore, resume lesson and quiz, durable tab/lesson URLs, history, guided journeys, lesson returns, all 14 laboratory headers and legacy landing redirect');
