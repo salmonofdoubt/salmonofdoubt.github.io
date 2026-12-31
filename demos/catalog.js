@@ -158,7 +158,7 @@ window.DEMOS = [
     "number": "QL",
     "title": "Mathematics & Quantum Lab",
     "path": "quantum-lab/",
-    "summary": "One interactive learning space: Maths in Motion (13 subject laboratories, 39 studies and models), plus the Quantum & Linear Algebra course with 20 lessons, 60 questions and five visual experiments.",
+    "summary": "One interactive learning space: Maths in Motion (14 subject laboratories, 43 studies and models including Emergence), plus the Quantum & Linear Algebra course with 20 lessons, 60 questions and five visual experiments.",
     "tags": [
       "Quantum computing",
       "Linear algebra",
@@ -169,6 +169,8 @@ window.DEMOS = [
       "Interactive",
       "Mathematics",
       "Maths in Motion",
+      "Emergence",
+      "Complex systems",
       "Calculus",
       "Ecology",
       "Water",

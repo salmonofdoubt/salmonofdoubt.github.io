@@ -1,4 +1,4 @@
-import {createExperiment} from './engine.js?v=0.2.1';
+import {createExperiment} from './engine.js?v=0.2.2';
 const canvas=document.querySelector('#hero-field'),button=document.querySelector('#hero-play');
 if(canvas&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
  try{

@@ -2,6 +2,7 @@ export const LABS=[
  {id:'life',name:'Life',sub:'How nature forms itself',image:'seedfilm',experiments:['seedfilm','morph','phyllotaxis']},
  {id:'water',name:'Water',sub:'Motion, mixing and transport',image:'bernoulli',experiments:['bernoulli','darcy','fluid','plume']},
  {id:'air',name:'Air & climate',sub:'From circulation to chaos',image:'airflow',experiments:['airflow','chaos','vortex']},
+ {id:'emergence',name:'Emergence',sub:'Collective order from local interactions',image:'emergence',experiments:['kuramoto','flocking','ising','cascades']},
  {id:'ecology',name:'Ecology',sub:'Emergence in living systems',image:'ecosystem',experiments:['ecosystem','forest','predators']},
  {id:'art',name:'Art',sub:'Geometry, colour and form',image:'artfilm',experiments:['artfilm','julia','epicycles']},
  {id:'language',name:'Language',sub:'Patterns within the word',image:'markov',experiments:['markov','words','attention']},
@@ -15,6 +16,11 @@ export const LABS=[
 ];
 const e=(type,model,label,question,reference,url)=>({type,model,label,question,reference,url});
 export const EXPERIMENTS={
+ kuramoto:e('emergence','kuramoto','Synchronisation','Set K to zero, reset, and watch R. Then try K = 3.5. Does phase coherence grow without a shared clock?','Strogatz, S. H. (2000). From Kuramoto to Crawford: Exploring the onset of synchronization in populations of coupled oscillators. Physica D, 143(1–4), 1–20.','https://doi.org/10.1016/S0167-2789(00)00094-4'),
+ flocking:e('emergence','flocking','Flocking','Compare alignment α = 0 and α = 4 from the same initial conditions. Can local neighbours create a shared direction?','Reynolds, C. W. (1987). Flocks, herds, and schools: A distributed behavioral model. Computer Graphics, 21(4), 25–34.','https://www.red3d.com/cwr/papers/1987/boids.html'),
+ ising:e('emergence','ising','Ising phase transition','Compare T = 1.5 and T = 4 after several hundred sweeps. Why might local agreement be high even when global magnetisation is small?','Metropolis, N., Rosenbluth, A. W., Rosenbluth, M. N., Teller, A. H., & Teller, E. (1953). Equation of state calculations by fast computing machines. The Journal of Chemical Physics, 21(6), 1087–1092.','https://doi.org/10.1063/1.1699114'),
+ cascades:e('emergence','cascades','Network cascades','Compare q = 0.15 and q = 0.65. One small seed can have very different consequences under the same network structure.','Watts, D. J. (2002). A simple model of global cascades on random networks. Proceedings of the National Academy of Sciences, 99(9), 5766–5771.','https://doi.org/10.1073/pnas.082090499'),
+
  darcy:e('cinema','darcy','Darcy groundwater flow','Change the conductivity and compare travel times.','Freeze, R. A., & Cherry, J. A. (1979). Groundwater. Prentice-Hall.','https://gw-project.org/books/groundwater/'),
  entropy:e('cinema','entropy','Entropy & multiplicity','Watch how a tiny random rule approaches the high-multiplicity region.','Ehrenfest, P., & Ehrenfest, T. (1907). Über zwei bekannte Einwände gegen das Boltzmannsche H-Theorem. Physikalische Zeitschrift.',''),
  snell:e('cinema','snell','Refraction & total reflection','Raise the maximum angle to pass through the critical angle.','Ling, S. J., Sanny, J., & Moebs, W. (2016). University physics (Vol. 3), §1.3. OpenStax.','https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction'),
