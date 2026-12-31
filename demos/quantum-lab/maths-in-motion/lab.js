@@ -1,5 +1,5 @@
-import {LABS,EXPERIMENTS} from './catalog-data.js?v=0.2.1';
-import {createExperiment} from './engine.js?v=0.2.1';
+import {LABS,EXPERIMENTS} from './catalog-data.js?v=0.2.2';
+import {createExperiment} from './engine.js?v=0.2.2';
 const $=s=>document.querySelector(s),lab=LABS.find(l=>l.id===document.body.dataset.lab),canvas=$('#field');
 let model,id,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,rate=1,prev=0,acc=0,elapsed=0,visible=true,value,lastStatus='',lastStatusAt=0,lastReadoutAt=0,lastTrapAt=0,lastFormula='',lastChapter=-1;
 function status(s){lastStatus=s;const now=performance.now();if(now-lastStatusAt>160||!playing){$('#status').textContent=s;lastStatusAt=now;}}

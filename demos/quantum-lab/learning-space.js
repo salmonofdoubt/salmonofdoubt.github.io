@@ -9,6 +9,7 @@ const MATH_LABS=[
  {id:'water',poster:'bernoulli',title:'Water',desc:'Fluid dynamics, groundwater, energy and transport.',first:'bernoulli',n:4,group:'world'},
  {id:'air',poster:'airflow',title:'Air & climate',desc:'Flow around obstacles, circulation and chaotic dynamics.',first:'airflow',n:3,group:'world'},
  {id:'life',poster:'seedfilm',title:'Life',desc:'Phyllotaxis and reaction–diffusion patterns.',first:'seedfilm',n:3,group:'world'},
+ {id:'emergence',poster:'emergence',title:'Emergence',desc:'Synchronisation, flocking, magnetic domains and threshold cascades: see order arise from interactions.',first:'kuramoto',n:4,group:'world'},
  {id:'ecology',poster:'ecosystem',title:'Ecology',desc:'Predator–prey models, forest-fire automata and phase portraits.',first:'ecosystem',n:3,group:'world'},
  {id:'ai',poster:'lossfilm',title:'Artificial intelligence',desc:'Gradient descent, learning rates and neural networks.',first:'lossfilm',n:3,group:'creative'},
  {id:'language',poster:'markov',title:'Language',desc:'Transition matrices, word networks and attention.',first:'markov',n:3,group:'creative'},
@@ -39,18 +40,18 @@ function exploreSpace(){
  const group=(id,title)=>'<section class="explore-group"><h2>'+title+'</h2><div class="explore-grid">'+MATH_LABS.filter(d=>d.group===id).map(card).join('')+'</div></section>';
  return `<section class="space-hero">
    <div class="space-hero-copy"><h2>See the mathematics behind the world.</h2><p>Change a parameter. Follow the equation. Watch the phenomenon respond. Then learn the principles and test your understanding.</p>
-   <div class="space-stats"><div><strong>13</strong><span>Subject labs</span></div><div><strong>39</strong><span>Models &amp; studies</span></div><div><strong>20</strong><span>Course lessons</span></div><div><strong>60</strong><span>Questions</span></div></div>
+   <div class="space-stats"><div><strong>14</strong><span>Subject labs</span></div><div><strong>43</strong><span>Models &amp; studies</span></div><div><strong>20</strong><span>Course lessons</span></div><div><strong>60</strong><span>Questions</span></div></div>
    <div class="space-actions"><button class="primary" onclick="go('learn')">Start or resume learning</button><button onclick="go('lab')">Quantum playground</button><a href="${MATH_PATH}">Maths in Motion exhibition →</a></div></div>
    <a class="space-feature" href="${mathLabUrl('quantum','trap')}"><img src="${MATH_PATH}posters/trap.webp" alt="Calculated quantum harmonic oscillator visualization"><span><strong>Quantum oscillator</strong><small>Explore energy, uncertainty and motion</small></span></a>
   </section>
   <section class="space-paths"><h2>Choose a learning journey</h2><div class="journey-grid">
     <article><h3>From vectors to qubits</h3><p>Build from vectors and complex numbers to superposition and measurement.</p><a href="?lesson=0">Learn vector foundations</a><a href="${mathLabUrl('quantum','quantumfilm')}">Explore superposition</a></article>
-    <article><h3>Mathematics of the environment</h3><p>Follow flow, transport and change in physical and ecological systems.</p><a href="${mathLabUrl('water','darcy')}">Groundwater flow</a><a href="${mathLabUrl('ecology','ecosystem')}">Ecological dynamics</a></article>
+    <article><h3>Mathematics of the environment</h3><p>Follow flow, transport and change in physical and ecological systems.</p><a href="${mathLabUrl('water','darcy')}">Groundwater flow</a><a href="${mathLabUrl('ecology','ecosystem')}">Ecological dynamics</a><a href="${mathLabUrl('emergence','kuramoto')}">Emergence & collective order</a></article>
     <article><h3>How AI learns</h3><p>Link linear transformations and calculus to optimization and language models.</p><a href="?lesson=13">Derivatives and evolution</a><a href="${mathLabUrl('ai','lossfilm')}">Loss surface</a></article>
     <article><h3>Seeing phase and form</h3><p>Explore the shared mathematics of waves, complex numbers, sound and visual art.</p><a href="?lesson=9">Complex numbers</a><a href="${mathLabUrl('art','artfilm')}">Fourier composition</a></article>
   </div></section>
   ${group('foundations','Mathematics &amp; physical sciences')}
-  ${group('world','Environment &amp; living systems')}
+  ${group('world','Environment &amp; complex systems')}
   ${group('creative','Information &amp; creative systems')}
   <p class="space-note">Educational mathematical models and idealizations, not forecasts or actual quantum hardware. Course progress stays on this device. The five original quantum playground experiments remain available in Playground.</p>`;
 }

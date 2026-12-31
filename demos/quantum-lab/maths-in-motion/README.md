@@ -31,3 +31,6 @@ No external visualization service or package manager is required. CSS and module
 
 ## Validation
 The v0.2.1 oscillator was evolved for 250 full steps at frequencies 0.5, 1.05 and 2.0. Worst observed relative energy drift was 0.052%, norm error was below 4e-14, quantum/classical centre separation was under 0.01 model length units, and uncertainty products remained at or above 0.5. Manual solver operations, new canvas views, and desktop/portrait renders were tested. In the previous release, new model renderings were tested at three parameter values and five timeline positions plus portrait frames; source text checked with normal and empty input. All 39 model smoke tests repeated successfully for v0.2.1. Page/asset structure and install/upgrade paths tested with a temporary Git repository. A full desktop/mobile browser and PWA install pass remains to be done on the target repository; the local Chromium executable in the build environment is unavailable.
+
+## v0.2.2: Emergence
+Four additional models in the integrated learning space (14 laboratories, 43 experiments). See the parent README for the numerical methods and limitations.

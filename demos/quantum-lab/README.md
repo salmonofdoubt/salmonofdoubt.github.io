@@ -1,10 +1,13 @@
-# Mathematics & Quantum Lab v4.1
+# Mathematics & Quantum Lab v4.2
 
 [Open the lab](https://salmonofdoubt.github.io/demos/quantum-lab/) · [All demos](https://salmonofdoubt.github.io/demos/)
 
-One learning space combining Maths in Motion v0.2.1 (39 models and cinematic studies in 13 subject laboratories) with the original Quantum & Linear Algebra Lab v4.0 course. The Explore tab opens all laboratories, Learn opens the course, and Playground opens the original five visual simulations. Links between lessons and related experiments provide cross-disciplinary routes.
+One learning space combining Maths in Motion v0.2.2 (43 models and cinematic studies in 14 subject laboratories) with the original Quantum & Linear Algebra Lab v4.0 course. The Explore tab opens all laboratories, Learn opens the course, and Playground opens the original five visual simulations. Links between lessons and related experiments provide cross-disciplinary routes.
 
 Independent physics-first quantum computing preparation. Twenty micro-lessons, sixty original questions, stepwise derivations, five visual experiments and local progress tracking.
+
+## Emergence
+Four reproducible numerical models: Kuramoto phase synchronisation (96 oscillators); Reynolds-inspired flocking (84 agents); Metropolis Ising model (48 × 48 periodic lattice); Watts-inspired threshold cascades (48 nodes). The live order parameters are calculated from the state, not prescribed. Reset uses fixed seeds. The cascade threshold restarts the fixed network; other parameters update in place. These are pedagogical finite systems, not forecasts or exact critical-point estimates. Related reaction–diffusion, ecological automata and complex-plane models are linked rather than duplicated.
 
 ## Experiments
 
@@ -28,4 +31,6 @@ Idealised simulations, not actual hardware or an official module syllabus. Progr
 
 Static GitHub Pages app based on the canonical Salmon of Doubt template. lab.js preserves the v4 learning engine. app.js handles installation, DOI and service-worker registration. Bump asset query versions and cache name when publishing changes. Shared return and support controls, analytics, manifest and icon follow site conventions. CITATION.cff provides citation metadata. DOI is a template placeholder, not a registered record; cite the public URL until a project-specific DOI exists.
 
-Maths in Motion sources and posters are retained from v0.2.1. The nested exhibition uses the parent manifest, DOI config, and scoped service worker instead of a separate PWA. Existing course progress remains in the original localStorage key.
+Original Maths in Motion experiments and posters are retained from v0.2.1; v0.2.2 adds Emergence. The nested exhibition uses the parent manifest, DOI config, and scoped service worker instead of a separate PWA. Existing course progress remains in the original localStorage key.
+
+Regression test (Node 22 or later, no dependencies): `node demos/quantum-lab/tests/emergence.test.mjs`.

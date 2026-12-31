@@ -89,3 +89,17 @@ button,select{font:inherit;color:var(--ink)}.stage button,.transport button,.spe
 .lab-space-links a{border:1px solid var(--line);border-radius:8px;padding:8px 11px;text-decoration:none;color:var(--ink);font-weight:700;font-size:.8rem;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
 .lab-space-links a:hover,.lab-space-links a:focus-visible{border-color:var(--accent);color:var(--accent)}
 @media(max-width:560px){.site-header{gap:7px;flex-wrap:wrap}.brand{font-size:.86rem;gap:.35rem}.brand-mark{width:28px;height:28px}.lab-space-links{gap:4px}.lab-space-links a{padding:7px 8px;font-size:.72rem}.install-button{padding:.42rem .55rem}}
+
+/* Emergence: computed microscopic field and quantitative order history. */
+body[data-lab="emergence"] #field{height:clamp(480px,51vw,650px);background:#08121d}
+body[data-lab="emergence"] .formula{font-size:clamp(.95rem,1.8vw,1.35rem);line-height:1.75;overflow-wrap:anywhere}
+body[data-lab="emergence"] .live{font-size:.77rem;line-height:1.7;min-height:44px}
+body[data-lab="emergence"] .experiment-tab{min-height:44px}
+body[data-lab="emergence"] .stage:fullscreen #field,body[data-lab="emergence"] .stage.expanded #field{height:0;flex:1;min-height:0}
+.emergence-connections{margin:18px 0;padding:16px;border:1px solid var(--line);border-radius:12px;background:#0b1724}
+.emergence-connections h2{margin:0 0 7px;font-size:1.12rem}.emergence-connections p{color:var(--muted);font-size:.9rem;line-height:1.6}
+.connection-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:9px}
+.connection-grid a{padding:13px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;display:flex;flex-direction:column;gap:6px;min-height:70px}
+.connection-grid a:hover,.connection-grid a:focus-visible{border-color:var(--accent)}
+.connection-grid small{color:var(--muted);line-height:1.4}
+@media(max-width:780px){body[data-lab="emergence"] #field{height:clamp(550px,calc(100vw + 220px),740px)}.connection-grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}}
