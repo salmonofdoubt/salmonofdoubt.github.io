@@ -1,0 +1,13 @@
+# Demo development instructions
+
+## Required AI workflow
+
+The `demo-template/` directory is the canonical production scaffold for AI-assisted development, not a public portfolio demo. Preserve it and read `demo-template/README.md` before creating or substantially restructuring any demo. Copy the scaffold rather than inventing a new production shell.
+
+Follow its static install and DOI controls, responsive layout and safe-area rules, local assets, scoped service worker and cache-versioning requirements. Preserve shared Demos and Support controls. When editing an existing project, check its actual DOM, selectors, loaded asset versions, and both desktop and mobile breakpoints before declaring a fix complete. Do not insert a fabricated DOI or present unverified scientific claims as validated results.
+
+## Catalogue policy
+
+Update `catalog.js` when adding or changing a demo. Give it a meaningful title, concise summary, relevant tags, collection (`category`), and `visibility: "public"` or `"unlisted"`. Feature only genuinely distinctive, substantial projects with explicit approval: `featured: true` and an appropriate `featuredOrder`. Unlisted templates, legacy projects and personal utilities must not appear in the public directory, but their existing paths and files should remain intact unless the owner explicitly requests removal. Do not change their access permissions or imply they are private merely because they are unlisted.
+
+Check the catalogue's featured view, all-projects view, category filter, search, and mobile layout. If changing the catalogue or shell, bump the relevant asset version. Do not publish a new prototype simply because it has been built.
