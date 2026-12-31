@@ -1,6 +1,8 @@
-# Quantum & Linear Algebra Lab v4.0
+# Mathematics & Quantum Lab v4.1
 
 [Open the lab](https://salmonofdoubt.github.io/demos/quantum-lab/) · [All demos](https://salmonofdoubt.github.io/demos/)
+
+One learning space combining Maths in Motion v0.2.1 (39 models and cinematic studies in 13 subject laboratories) with the original Quantum & Linear Algebra Lab v4.0 course. The Explore tab opens all laboratories, Learn opens the course, and Playground opens the original five visual simulations. Links between lessons and related experiments provide cross-disciplinary routes.
 
 Independent physics-first quantum computing preparation. Twenty micro-lessons, sixty original questions, stepwise derivations, five visual experiments and local progress tracking.
 
@@ -12,7 +14,7 @@ Independent physics-first quantum computing preparation. Twenty micro-lessons, s
 - X, H and Z gates and interference (real amplitudes).
 - Sequential measurement and rapid switching versus coherent states.
 
-Idealised simulations, not actual hardware or an official module syllabus. Progress stays in this browser; export/import JSON to transfer between devices or from the standalone HTML. External references and analytics require connectivity. The installable app caches its shell without deleting other demos' caches.
+Idealised simulations, not actual hardware or an official module syllabus. Progress stays in this browser; export/import JSON to transfer between devices or from the standalone HTML. External references and analytics require connectivity. The single installable app caches both the course and the integrated mathematics exhibition without deleting other demos’ caches.
 
 ## References
 
@@ -25,3 +27,5 @@ Idealised simulations, not actual hardware or an official module syllabus. Progr
 ## Maintenance
 
 Static GitHub Pages app based on the canonical Salmon of Doubt template. lab.js preserves the v4 learning engine. app.js handles installation, DOI and service-worker registration. Bump asset query versions and cache name when publishing changes. Shared return and support controls, analytics, manifest and icon follow site conventions. CITATION.cff provides citation metadata. DOI is a template placeholder, not a registered record; cite the public URL until a project-specific DOI exists.
+
+Maths in Motion sources and posters are retained from v0.2.1. The nested exhibition uses the parent manifest, DOI config, and scoped service worker instead of a separate PWA. Existing course progress remains in the original localStorage key.

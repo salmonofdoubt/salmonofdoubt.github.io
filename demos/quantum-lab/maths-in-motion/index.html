@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071018">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Maths &amp; Quantum Lab">
+  <title>A mathematical exhibition · Maths in Motion</title>
+  <meta name="description" content="An interactive exhibition of mathematical phenomena in life, environment, art, language, AI, sound and quantum physics.">
+
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="stylesheet" href="./styles.css?v=0.2.1-hub1">
+  <link rel="stylesheet" href="../../shared/demo-return.css">
+  <link rel="stylesheet" href="../../shared/demo-support.css">
+  <script defer src="../../shared/demo-return.js"></script>
+  <script defer src="../../shared/demo-support.js"></script>
+  <script defer src="../site-config.js?v=20261231-01"></script>
+  <script defer src="./app.js?v=0.2.1-hub1"></script>
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba3bb7ae04424113b5e7cebe70bd86d4"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</head>
+<body data-lab="">
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Maths in Motion home">
+      <span class="brand-mark" aria-hidden="true">∿</span>
+      <span>Maths in Motion</span>
+    </a>
+    <nav class="lab-space-links" aria-label="Learning space"><a href="../?tab=explore">Explore</a><a href="../?tab=learn">Learn</a></nav>
+    <button class="install-button" type="button" id="installApp" aria-haspopup="dialog">
+      <span aria-hidden="true">↓</span><span>Install</span>
+    </button>
+  </header>
+
+  <main class="demo-stage home"><section class="hero"><div class="hero-copy"><p class="eyebrow">An interactive mathematical exhibition</p><h1>Maths<br><em>in motion.</em></h1><p>Watch equations turn into physical phenomena. Thirteen laboratories, from living systems to thermodynamics and quantum mechanics.</p><a class="explore" href="./water/?experiment=bernoulli">Enter the exhibition ↗</a></div><div class="hero-visual"><a class="hero-image" href="./water/?experiment=bernoulli"><img src="./posters/bernoulli.webp" alt="Computed Venturi tube with pressure and velocity curves"><canvas id="hero-field" aria-hidden="true"></canvas><span>Bernoulli · energy in motion</span></a><button type="button" id="hero-play" class="hero-play" hidden>Ⅱ Pause preview</button></div></section><section class="gallery" aria-label="Laboratories"><a class="lab-card" href="./life/"><img src="./posters/seedfilm.webp" alt="" loading="lazy"><div><h2>Life</h2><p>How nature forms itself</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./water/"><img src="./posters/bernoulli.webp" alt="" loading="lazy"><div><h2>Water</h2><p>Motion, mixing and transport</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./air/"><img src="./posters/airflow.webp" alt="" loading="lazy"><div><h2>Air &amp; climate</h2><p>From circulation to chaos</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./ecology/"><img src="./posters/ecosystem.webp" alt="" loading="lazy"><div><h2>Ecology</h2><p>Emergence in living systems</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./art/"><img src="./posters/artfilm.webp" alt="" loading="lazy"><div><h2>Art</h2><p>Geometry, colour and form</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./language/"><img src="./posters/markov.webp" alt="" loading="lazy"><div><h2>Language</h2><p>Patterns within the word</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./ai/"><img src="./posters/lossfilm.webp" alt="" loading="lazy"><div><h2>Artificial intelligence</h2><p>When mathematics learns</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./sound/"><img src="./posters/soundfilm.webp" alt="" loading="lazy"><div><h2>Sound &amp; music</h2><p>The mathematics of vibration</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./mathematics/"><img src="./posters/complexfilm.webp" alt="" loading="lazy"><div><h2>Pure mathematics</h2><p>Beyond visible dimensions</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./quantum/"><img src="./posters/quantumfilm.webp" alt="" loading="lazy"><div><h2>Quantum phenomena</h2><p>Probability, phase and interference</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./thermodynamics/"><img src="./posters/carnot.webp" alt="" loading="lazy"><div><h2>Thermodynamics</h2><p>Heat, energy and irreversibility</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./mechanics/"><img src="./posters/projectile.webp" alt="" loading="lazy"><div><h2>Mechanics</h2><p>Forces, motion and energy</p><span class="arrow" aria-hidden="true">↗</span></div></a><a class="lab-card" href="./electromagnetism/"><img src="./posters/emwave.webp" alt="" loading="lazy"><div><h2>Electromagnetism</h2><p>Fields, waves and light</p><span class="arrow" aria-hidden="true">↗</span></div></a></section><footer class="build">Maths in Motion · v0.2.1 · Original cinematic studies and interactive models. Educational illustrations, not operational forecasts. <a href="../?tab=learn">Quantum &amp; Linear Algebra course ↗</a></footer></main>
+
+  <dialog class="install-dialog" id="installDialog" aria-labelledby="installDialogTitle">
+    <form method="dialog">
+      <button class="dialog-close" type="submit" value="close" aria-label="Close">×</button>
+      <p class="eyebrow">Installable web app</p>
+      <h2 id="installDialogTitle">Keep this demo on this device.</h2>
+      <div id="installInstructions" class="install-instructions"><p>Use your browser’s Install or Add to Home Screen command.</p></div>
+      <div class="dialog-actions"><button class="primary-button" type="submit" value="close">Got it</button></div>
+    </form>
+  </dialog>
+
+  <a class="doi-pill is-placeholder" id="doiPill" href="https://zenodo.org/records/0000000" target="_blank" rel="noopener noreferrer" aria-label="Zenodo DOI placeholder 10.5281/zenodo.0000000">
+    <b>DOI</b><span id="doiText">10.5281/zenodo.0000000</span>
+  </a>
+<script type="module" src="./home.js?v=0.2.1"></script>
+</body>
+</html>
