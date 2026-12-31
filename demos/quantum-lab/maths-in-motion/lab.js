@@ -29,6 +29,19 @@ function render(dt=0,advance=false){if(!model)return;model.render(dt,advance);if
 function size(){const r=canvas.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2),w=Math.max(2,r.width),h=Math.max(2,r.height);canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);canvas.getContext('2d').setTransform(d,0,0,d,0,0);if(model){model.resize(w,h);render();}}
 function formula(){const m=model.meta;if(!m.cinematic)$('#formula').innerHTML=m.formula(value);$('#value').textContent=Number(value).toFixed(m.digits??2)+(m.unit||'');}
 function syncPlayback(){$('#play').textContent=playing?'Ⅱ Pause':'▶ Play';$('#play').setAttribute('aria-pressed',String(playing));}
+function routeContext(){
+ const params=new URLSearchParams(location.search),back=LabNavigation.returnLesson('../../',location.search,20);
+ const link=$('#return-lesson');link.hidden=!back;if(back)link.href=back;
+ const ctx=LabNavigation.context(location.search,{kind:'experiment',lab:lab.id,id});
+ const region=$('#journey-context');region.hidden=!ctx;region.innerHTML=LabNavigation.renderContext('../../',ctx);
+ // Keep context on alternate tab opens. Only known lesson/route IDs are forwarded.
+ document.querySelectorAll('[data-experiment]').forEach(a=>{
+  const p=new URLSearchParams({experiment:a.dataset.experiment});
+  if(back)p.set('fromLesson',params.get('fromLesson'));
+  if(LabNavigation.journeys.some(j=>j.id===params.get('journey')))p.set('journey',params.get('journey'));
+  a.href='?'+p.toString();
+ });
+}
 function select(key,updateURL=true){
  if(!lab.experiments.includes(key))key=lab.experiments[0];id=key;const e=EXPERIMENTS[key];model=createExperiment(key,{canvas,status});const m=model.meta;value=m.value;elapsed=0;lastFormula='';lastChapter=-1;
  $('#stage').classList.toggle('cinematic',!!m.cinematic);const diag=$('#trap-diagnostics');if(diag)diag.hidden=!model.diagnostics;$('#stage').classList.toggle('trap-active',!!model.diagnostics);document.body.classList.toggle('film-active',!!m.cinematic);
@@ -40,13 +53,15 @@ function select(key,updateURL=true){
  $('#text-control').hidden=!model.setText;$('#source').value=m.text||'';
  const film=$('#film-timeline'),chapters=$('#chapter-buttons');film.hidden=!m.cinematic;chapters.replaceChildren();
  if(m.cinematic)m.chapters.forEach((name,i)=>{const b=document.createElement('button');b.type='button';b.textContent=name;b.onclick=()=>{playing=false;syncPlayback();model.seek((i+.04)/m.chapters.length);render();};chapters.append(b);});
- if(updateURL){const url=new URL(location.href);url.searchParams.set('experiment',key);history.replaceState(null,'',url);}
+ if(updateURL){const url=new URL(location.href);url.searchParams.set('experiment',key);if(url.href!==location.href)history.pushState(null,'',url);}
+ routeContext();
  size();syncPlayback();
 }
 if(lab&&canvas){
  const params=new URLSearchParams(location.search);select(params.get('experiment'),false);
  document.querySelectorAll('[data-experiment]').forEach(a=>a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();select(a.dataset.experiment);});
  $('#lab-navigation').onchange=e=>location.assign(e.target.value);
+ window.addEventListener('popstate',()=>{const key=new URLSearchParams(location.search).get('experiment');if((lab.experiments.includes(key)?key:lab.experiments[0])!==id)select(key,false);else routeContext();});
  $('#parameter').oninput=e=>{value=Number(e.target.value);model.setParameter(value);formula();render();};
  $('#play').onclick=()=>{playing=!playing;syncPlayback();};
  $('#reset').onclick=()=>{model.reset();elapsed=0;render();};

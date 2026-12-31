@@ -1,0 +1,15 @@
+/* One navigation language on the home, course, playground and all subject labs. */
+.learning-nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:12px 0 0;width:100%;min-width:0}
+.learning-nav a{min-width:0;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 10px;border:1px solid #405463;border-radius:8px;background:#101d28;color:#e3edf0;font-size:14px;font-weight:650;line-height:1.2;text-decoration:none}
+.learning-nav a:hover,.learning-nav a:focus-visible{border-color:#92efda;color:#b5f9e9;outline-offset:3px}
+.learning-nav a[aria-current="page"]{border-color:#92efda;background:#1a3b3b;color:#b5f9e9}
+.journey-context{display:flex;flex-direction:column;gap:10px;padding:13px 15px;margin:0 0 16px;border:1px solid #426273;border-radius:10px;background:#122834;font-size:14px}
+.journey-context-heading,.journey-context-actions{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.journey-context-heading span{color:#bbd1da;font-size:12px}
+.journey-context a,.return-lesson{color:#a7f2dc;font-weight:650;text-underline-offset:3px;overflow-wrap:anywhere}
+.journey-context-actions a{display:inline-flex;align-items:center;padding:8px 12px;min-height:44px;background:#13212d;border:1px solid #456875;border-radius:7px;text-decoration:none}
+.journey-context-actions .journey-next{margin-left:auto;background:#25463f;border-color:#76b9a8}
+.return-lesson{display:inline-flex;align-items:center;min-height:44px;margin:0 0 12px;padding:8px 12px;border:1px solid #456875;border-radius:7px;text-decoration:none}
+.return-lesson[hidden]{display:none}
+#learning-journeys,#laboratories,[id^="journey-"]{scroll-margin-top:230px}
+@media(max-width:720px){.learning-nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:8px}.learning-nav a{font-size:13px;padding:8px 4px;min-height:44px}.journey-context{padding:10px}.journey-context-actions a{font-size:13px;flex:1;justify-content:center}.journey-context-actions .journey-next{margin-left:0}#learning-journeys,#laboratories,[id^="journey-"]{scroll-margin-top:16px}}

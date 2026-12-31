@@ -33,23 +33,21 @@ const LEARNING_BRIDGES={
 function mathLabUrl(id,experiment){return MATH_PATH+id+'/'+(experiment?'?experiment='+experiment:'')}
 function lessonBridge(i){
  const b=LEARNING_BRIDGES[i];if(!b)return '';
- return '<aside class="lesson-bridge"><div><strong>'+b[2]+'</strong><p>'+b[3]+'</p></div><a href="'+mathLabUrl(b[0],b[1])+'">Open simulation →</a></aside>';
+ const p=new URLSearchParams({experiment:b[1],fromLesson:String(i)});const ctx=LabNavigation.context(location.search,{kind:'lesson',id:i});if(ctx)p.set('journey',ctx.journey.id);return '<aside class="lesson-bridge"><div><strong>'+b[2]+'</strong><p>'+b[3]+'</p></div><a href="'+MATH_PATH+b[0]+'/?'+p.toString().replaceAll('&','&amp;')+'">Open simulation →</a></aside>';
 }
 function exploreSpace(){
  const card=d=>'<a class="explore-card" href="'+mathLabUrl(d.id,d.first)+'"><div class="explore-image"><img src="'+MATH_PATH+'posters/'+d.poster+'.webp" alt="" loading="lazy" decoding="async" width="640" height="360"></div><div class="explore-copy"><h3>'+d.title+'</h3><p>'+d.desc+'</p><span>'+d.n+' '+(d.n===1?'experiment':'experiments')+' →</span></div></a>';
  const group=(id,title)=>'<section class="explore-group"><h2>'+title+'</h2><div class="explore-grid">'+MATH_LABS.filter(d=>d.group===id).map(card).join('')+'</div></section>';
+ const course=lessons[state.current];
+ const journeys=LabNavigation.journeys.map(j=>'<article id="journey-'+j.id+'"><h3>'+j.title+'</h3><p>'+j.description+'</p><ol>'+j.steps.map(s=>'<li><a href="'+LabNavigation.stepUrl('./',s,j.id).replaceAll('&','&amp;')+'">'+s.label+'</a></li>').join('')+'</ol></article>').join('');
  return `<section class="space-hero">
    <div class="space-hero-copy"><h2>See the mathematics behind the world.</h2><p>Change a parameter. Follow the equation. Watch the phenomenon respond. Then learn the principles and test your understanding.</p>
    <div class="space-stats"><div><strong>14</strong><span>Subject labs</span></div><div><strong>43</strong><span>Models &amp; studies</span></div><div><strong>20</strong><span>Course lessons</span></div><div><strong>60</strong><span>Questions</span></div></div>
-   <div class="space-actions"><button class="primary" onclick="go('learn')">Start or resume learning</button><button onclick="go('lab')">Quantum playground</button><a href="${MATH_PATH}">Maths in Motion exhibition →</a></div></div>
+   <div class="space-actions"><a class="explore-primary" href="#laboratories">Browse all laboratories ↓</a><a href="#learning-journeys">Follow a guided journey ↓</a></div><div class="course-entry"><div><strong>Structured quantum &amp; linear algebra course</strong><small>20 lessons · Next: ${esc(course.title)}</small></div><button class="primary" onclick="go('learn')">${Object.keys(state.records).length||state.session?'Resume course':'Start course'} →</button></div></div>
    <a class="space-feature" href="${mathLabUrl('quantum','trap')}"><img src="${MATH_PATH}posters/trap.webp" alt="Calculated quantum harmonic oscillator visualization"><span><strong>Quantum oscillator</strong><small>Explore energy, uncertainty and motion</small></span></a>
   </section>
-  <section class="space-paths"><h2>Choose a learning journey</h2><div class="journey-grid">
-    <article><h3>From vectors to qubits</h3><p>Build from vectors and complex numbers to superposition and measurement.</p><a href="?lesson=0">Learn vector foundations</a><a href="${mathLabUrl('quantum','quantumfilm')}">Explore superposition</a></article>
-    <article><h3>Mathematics of the environment</h3><p>Follow flow, transport and change in physical and ecological systems.</p><a href="${mathLabUrl('water','darcy')}">Groundwater flow</a><a href="${mathLabUrl('ecology','ecosystem')}">Ecological dynamics</a><a href="${mathLabUrl('emergence','kuramoto')}">Emergence & collective order</a></article>
-    <article><h3>How AI learns</h3><p>Link linear transformations and calculus to optimization and language models.</p><a href="?lesson=13">Derivatives and evolution</a><a href="${mathLabUrl('ai','lossfilm')}">Loss surface</a></article>
-    <article><h3>Seeing phase and form</h3><p>Explore the shared mathematics of waves, complex numbers, sound and visual art.</p><a href="?lesson=9">Complex numbers</a><a href="${mathLabUrl('art','artfilm')}">Fourier composition</a></article>
-  </div></section>
+  <section class="space-paths" id="learning-journeys"><h2>Guided learning journeys</h2><p class="muted mini">Choose a theme and follow its linked lessons and experiments in order, or explore any step independently.</p><div class="journey-grid">${journeys}</div></section>
+  <div id="laboratories" class="gallery-heading"><h2>All 14 laboratories</h2><p>Choose any subject and experiment. No prerequisites.</p></div>
   ${group('foundations','Mathematics &amp; physical sciences')}
   ${group('world','Environment &amp; complex systems')}
   ${group('creative','Information &amp; creative systems')}
