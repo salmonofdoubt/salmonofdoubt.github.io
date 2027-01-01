@@ -1,6 +1,6 @@
-# Water NbS Story Radar · 2026-12-31
+# Water NbS Story Radar · 2027-01-01
 
-Generated: 2026-12-31T13:18:38.207191+00:00
+Generated: 2027-01-01T13:49:19.184280+00:00
 Candidates: 160 from 12 sources
 NDRT local case-study candidates imported: 6
 
@@ -65,7 +65,7 @@ URL: https://riverbasin.ie/community-invited-to-help-shape-new-rainwater-managem
 
 Angle: Urban SuDS and rainwater quality
 
-Freshness: Fresh item; suitable for current commentary if the source is credible.
+Freshness: Current enough for LinkedIn if the practical water hook is strong.
 
 Water signal: Strong water-quality/ecology signal detected. Evidence terms: surface water, catchment, rainwater.
 
