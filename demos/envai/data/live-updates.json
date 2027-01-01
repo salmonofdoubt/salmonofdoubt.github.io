@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceMode": "scheduled-multi-source-tools",
-  "lastAttemptAt": "2026-12-31",
-  "lastSuccessAt": "2026-12-31",
+  "lastAttemptAt": "2027-01-01",
+  "lastSuccessAt": "2027-01-01",
   "scanStatus": "partial",
   "sourcesChecked": 30,
   "sourcesSucceeded": 29,
@@ -755,6 +755,49 @@
     }
   ],
   "leads": [
+    {
+      "id": "candidate:llalal99898989/lumos",
+      "title": "lumos",
+      "url": "https://llalal99898989.github.io/lumos/",
+      "evidence": "https://github.com/LLALAL99898989/lumos",
+      "discoveredAt": "2027-01-01",
+      "eventDate": "2027-01-01",
+      "note": "LUMOS is a free, map-centered research and planning platform for environmental monitoring across heat, air, soil, and water. Enables defensible monitoring programs, intervention evaluation, field review, deployment, commissioning, maintenance, and replacement planning. · Linked website was reachable at discovery, but functionality and claims are unverified.",
+      "source": "GitHub project metadata + reachable tool website",
+      "status": "live-site candidate / functionality not verified",
+      "domain": "Land & satellites",
+      "aiType": "Unverified",
+      "accessType": "web",
+      "siteReachable": true,
+      "siteCheckedAt": "2027-01-01",
+      "tags": []
+    },
+    {
+      "id": "candidate:geek-mj/heat-print",
+      "title": "HEAT PRINT",
+      "url": "https://heatprint.onrender.com",
+      "evidence": "https://github.com/Geek-MJ/HEAT-PRINT",
+      "discoveredAt": "2027-01-01",
+      "eventDate": "2026-12-25",
+      "note": "HEATPRINT helps environmental analysts decide which satellite heat signals near oil and gas operations deserve investigation. Built for ForgeHacks 2026. · Linked website was reachable at discovery, but functionality and claims are unverified.",
+      "source": "GitHub project metadata + reachable tool website",
+      "status": "live-site candidate / functionality not verified",
+      "domain": "Land & satellites",
+      "aiType": "Unverified",
+      "accessType": "web",
+      "siteReachable": true,
+      "siteCheckedAt": "2027-01-01",
+      "tags": [
+        "earth-observation",
+        "fastapi",
+        "gas-flaring",
+        "machine-learning",
+        "maplibre",
+        "react",
+        "satellite-imagery",
+        "viirs"
+      ]
+    },
     {
       "id": "candidate:naveennishanth18/oil-spill-detection-system",
       "title": "Oil Spill Detection System",
@@ -1591,54 +1634,54 @@
       ]
     }
   ],
-  "sitesProbed": 2,
+  "sitesProbed": 3,
   "directorySitesProbed": 0,
   "toolHealth": {
     "olmoearth": {
       "url": "https://olmoearth.allenai.org/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "horizon": {
       "url": "https://horizon.globalnaturewatch.org/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "lemu": {
       "url": "https://le.mu/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "birdnetlive": {
       "url": "https://birdnet.cornell.edu/app/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "wildlifeinsights": {
       "url": "https://www.wildlifeinsights.org/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "inaturalist": {
       "url": "https://www.inaturalist.org/observations",
       "state": "unconfirmed",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 403,
       "lastReachableAt": null
     },
@@ -1646,15 +1689,15 @@
       "url": "https://climatetrace.org/explore",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "floodhub": {
       "url": "https://sites.research.google/floods/l/",
       "state": "retired",
-      "consecutiveMissing": 43,
-      "lastCheckedAt": "2026-12-31",
+      "consecutiveMissing": 44,
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 404,
       "lastReachableAt": null
     },
@@ -1662,15 +1705,15 @@
       "url": "https://globalfishingwatch.org/our-map/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "merlin": {
       "url": "https://merlin.allaboutbirds.org/",
       "state": "unconfirmed",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 403,
       "lastReachableAt": null
     },
@@ -1678,63 +1721,63 @@
       "url": "https://www.earthranger.com/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "satlas": {
       "url": "https://satlas.allen.ai/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "dynamicworld": {
       "url": "https://www.dynamicworld.app/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "skylight": {
       "url": "https://www.skylight.global/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "oceanmind": {
       "url": "https://oceanmind.global/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "fathomnet": {
       "url": "https://www.fathomnet.org/solutions",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "qgis": {
       "url": "https://qgis.org/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "gbif": {
       "url": "https://www.gbif.org/",
       "state": "unconfirmed",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 403,
       "lastReachableAt": null
     },
@@ -1742,39 +1785,39 @@
       "url": "https://www.openstreetmap.org/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "copernicusbrowser": {
       "url": "https://browser.dataspace.copernicus.eu/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "earthdata": {
       "url": "https://search.earthdata.nasa.gov/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "openaq": {
       "url": "https://explore.openaq.org/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "whalemap": {
       "url": "https://whalemap.org/",
       "state": "unconfirmed",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": null,
       "lastReachableAt": null
     },
@@ -1782,55 +1825,55 @@
       "url": "https://live.orcasound.net/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "happywhale": {
       "url": "https://happywhale.com/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "c3s-pulse": {
       "url": "https://pulse.climate.copernicus.eu/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "c3s-atlas": {
       "url": "https://atlas.climate.copernicus.eu/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "c3s-era-explorer": {
       "url": "https://era-explorer.climate.copernicus.eu/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "c3s-thermal-trace": {
       "url": "https://thermaltrace.climate.copernicus.eu/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "ember-electricity": {
       "url": "https://ember-energy.org/data/electricity-data-explorer/",
       "state": "unconfirmed",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 403,
       "lastReachableAt": "2026-12-30"
     },
@@ -1838,23 +1881,23 @@
       "url": "https://coastal.climatecentral.org/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "google-eie": {
       "url": "https://insights.sustainability.google/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "electricity-maps": {
       "url": "https://app.electricitymaps.com/",
       "state": "unconfirmed",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 403,
       "lastReachableAt": null
     },
@@ -1862,143 +1905,143 @@
       "url": "https://data.carbonmapper.org/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "ecmwf-aifs-charts": {
       "url": "https://charts.ecmwf.int/?query=aifs-single",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "ecmwf-aifs-compo": {
       "url": "https://charts.ecmwf.int/?query=aifs-compo",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "google-weatherlab": {
       "url": "https://deepmind.google.com/science/weatherlab",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "nasa-worldview": {
       "url": "https://worldview.earthdata.nasa.gov/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "nasa-firms": {
       "url": "https://firms.modaps.eosdis.nasa.gov/map/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "copernicus-land-viewer": {
       "url": "https://land.copernicus.eu/en",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "collect-earth-online": {
       "url": "https://www.openforis.org/collect-earth-online/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "openforis-sepal": {
       "url": "https://www.openforis.org/sepal/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "global-mangrove-watch": {
       "url": "https://www.globalmangrovewatch.org/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "glad-global-forest-change": {
       "url": "https://glad.earthengine.app/view/global-forest-change",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "ebird-explore": {
       "url": "https://ebird.org/explore",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "map-of-life": {
       "url": "https://mol.org/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "protected-planet": {
       "url": "https://www.protectedplanet.net/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "natureserve-explorer": {
       "url": "https://explorer.natureserve.org/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "ala-spatial-portal": {
       "url": "https://spatial.ala.org.au/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "birdcast-live": {
       "url": "https://birdcast.org/migration-tools/live-migration-maps/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "seek-inaturalist": {
       "url": "https://www.inaturalist.org/pages/seek_app",
       "state": "unconfirmed",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 403,
       "lastReachableAt": null
     },
@@ -2006,47 +2049,47 @@
       "url": "https://maps.biodiversityireland.ie/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "aqueduct-water-risk": {
       "url": "https://www.wri.org/aqueduct/tools",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "aqueduct-floods": {
       "url": "https://www.wri.org/data/aqueduct-floods",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "copernicus-myocean": {
       "url": "https://data.marine.copernicus.eu/viewer",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "emodnet-map": {
       "url": "https://emodnet.ec.europa.eu/geoviewer/",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "epa-ireland-waters": {
       "url": "https://gis.epa.ie/EPAMaps/",
       "state": "unconfirmed",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 403,
       "lastReachableAt": "2026-11-28"
     },
@@ -2054,22 +2097,22 @@
       "url": "https://www.epa.gov/waterdata/hows-my-waterway",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     },
     "jrc-surface-water": {
       "url": "https://global-surface-water.appspot.com/map",
       "state": "reachable",
       "consecutiveMissing": 0,
-      "lastCheckedAt": "2026-12-31",
+      "lastCheckedAt": "2027-01-01",
       "httpStatus": 200,
-      "lastReachableAt": "2026-12-31"
+      "lastReachableAt": "2027-01-01"
     }
   },
   "candidateCountByField": {
     "Biodiversity & wildlife": 5,
-    "Land & satellites": 17,
+    "Land & satellites": 19,
     "Climate & energy": 14,
     "Water & oceans": 8
   },
