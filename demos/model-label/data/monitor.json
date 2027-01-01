@@ -670,10 +670,10 @@
     "status-openai": {
       "source_id": "status-openai",
       "url": "https://status.openai.com/api/v2/summary.json",
-      "last_attempt": "2026-12-31T21:57:47Z",
+      "last_attempt": "2027-01-01T02:53:24Z",
       "robots": "Public machine-readable status API",
       "status": "ok",
-      "last_success": "2026-12-31T21:57:47Z",
+      "last_success": "2027-01-01T02:53:24Z",
       "error": null,
       "operator": {
         "status": "serving",
@@ -693,11 +693,11 @@
     "status-claude": {
       "source_id": "status-claude",
       "url": "https://status.claude.com/api/v2/summary.json",
-      "last_attempt": "2026-12-31T21:57:48Z",
+      "last_attempt": "2027-01-01T02:53:25Z",
       "robots": "Public machine-readable status API",
       "status": "ok",
       "error": null,
-      "last_success": "2026-12-31T21:57:48Z",
+      "last_success": "2027-01-01T02:53:25Z",
       "operator": {
         "status": "degraded",
         "reason": "Operator-reported components; not an independent query test",
@@ -977,10 +977,10 @@
     "status-gemini": {
       "source_id": "status-gemini",
       "url": "https://www.google.com/appsstatus/dashboard/incidents.json",
-      "last_attempt": "2026-12-31T21:57:49Z",
+      "last_attempt": "2027-01-01T02:53:26Z",
       "robots": "Public machine-readable status API",
       "status": "ok",
-      "last_success": "2026-12-31T21:57:49Z",
+      "last_success": "2027-01-01T02:53:26Z",
       "error": null,
       "operator": {
         "status": "serving",
@@ -3499,6 +3499,27 @@
   "last_refresh": "2026-12-31T13:30:41Z",
   "availability_history": [
     {
+      "at": "2027-01-01T02:53:26Z",
+      "service_id": "gemini",
+      "status": "serving",
+      "check_status": "ok",
+      "method": "Operator feed"
+    },
+    {
+      "at": "2027-01-01T02:53:25Z",
+      "service_id": "claude",
+      "status": "degraded",
+      "check_status": "ok",
+      "method": "Operator feed"
+    },
+    {
+      "at": "2027-01-01T02:53:24Z",
+      "service_id": "chatgpt",
+      "status": "serving",
+      "check_status": "ok",
+      "method": "Operator feed"
+    },
+    {
       "at": "2026-12-31T21:57:49Z",
       "service_id": "gemini",
       "status": "serving",
@@ -5572,27 +5593,6 @@
     },
     {
       "at": "2026-12-07T23:53:05Z",
-      "service_id": "chatgpt",
-      "status": "serving",
-      "check_status": "ok",
-      "method": "Operator feed"
-    },
-    {
-      "at": "2026-12-07T17:36:04Z",
-      "service_id": "gemini",
-      "status": "serving",
-      "check_status": "ok",
-      "method": "Operator feed"
-    },
-    {
-      "at": "2026-12-07T17:35:53Z",
-      "service_id": "claude",
-      "status": "serving",
-      "check_status": "ok",
-      "method": "Operator feed"
-    },
-    {
-      "at": "2026-12-07T17:35:52Z",
       "service_id": "chatgpt",
       "status": "serving",
       "check_status": "ok",
