@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:08:02+00:00",
+  "generated_at": "2027-01-01T13:40:52+00:00",
   "engine": "hub-discovery-2.0",
   "discovery_degraded": false,
   "coverage_warning": null,
@@ -9,24 +9,24 @@
   "links_seen": 4315,
   "funding_like_links": 491,
   "candidate_fetches": 300,
-  "pending_review_count": 119,
+  "pending_review_count": 114,
   "status_counts": {
-    "pending_review": 119,
-    "suppressed_non_actionable": 55,
+    "pending_review": 114,
+    "suppressed_non_actionable": 57,
     "rejected": 3,
     "promoted": 3,
     "suppressed_existing": 10,
     "suppressed_stale": 5,
     "suppressed_generic_page": 5,
-    "suppressed_fetch_error": 45
+    "suppressed_fetch_error": 49
   },
   "candidate_type_counts": {
     "recurring_programme": 59,
-    "funding_call": 93,
+    "funding_call": 88,
     "scholarship": 22,
     "generic_funding_hub": 6,
-    "tender": 20,
-    "unknown": 45
+    "tender": 22,
+    "unknown": 49
   },
   "seeds": [
     {
@@ -94,7 +94,7 @@
       "name": "Geological Survey Ireland geoheritage watch",
       "url": "https://www.gsi.ie/en-ie/programmes-and-projects/geoheritage/projects/Pages/Annual-Geoheritage-Grant-Funding.aspx",
       "status": "fetch_error",
-      "fetch_error": "404 Client Error: Not Found for url: https://www.gsi.ie/en-ie/programmes-and-projects/geoheritage/projects/Pages/Annual-Geoheritage-Grant-Funding.aspx",
+      "fetch_error": "HTTPSConnectionPool(host='www.gsi.ie', port=443): Max retries exceeded with url: /en-ie/programmes-and-projects/geoheritage/projects/Pages/Annual-Geoheritage-Grant-Funding.aspx (Caused by NewConnectionError(\"HTTPSConnection(host='www.gsi.ie', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
       "links_seen": 0,
       "funding_like_links": 0,
       "candidates_fetched": 0
@@ -264,7 +264,7 @@
       "name": "Geo watch: RIFS Klaus Töpfer Sustainability Fellowship",
       "url": "https://www.rifs-potsdam.de/en/node/11996",
       "status": "fetch_error",
-      "fetch_error": "HTTPSConnectionPool(host='www.rifs-potsdam.de', port=443): Max retries exceeded with url: /en/node/11996 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rifs-potsdam.de', port=443) at 0x7f360b1259d0>, 'Connection to www.rifs-potsdam.de timed out. (connect timeout=12)'))",
+      "fetch_error": "HTTPSConnectionPool(host='www.rifs-potsdam.de', port=443): Max retries exceeded with url: /en/node/11996 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rifs-potsdam.de', port=443) at 0x7f30512c4210>, 'Connection to www.rifs-potsdam.de timed out. (connect timeout=12)'))",
       "links_seen": 0,
       "funding_like_links": 0,
       "candidates_fetched": 0
@@ -274,7 +274,7 @@
       "name": "Geo watch: GFZ Scientific Jobs Board",
       "url": "https://www.gfz.de/karriere/stellenangebote",
       "status": "fetch_error",
-      "fetch_error": "HTTPSConnectionPool(host='www.gfz.de', port=443): Max retries exceeded with url: /karriere/stellenangebote (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gfz.de', port=443) at 0x7f360aa7b010>, 'Connection to www.gfz.de timed out. (connect timeout=12)'))",
+      "fetch_error": "404 Client Error: Not Found for url: https://www.gfz.de/karriere/stellenangebote",
       "links_seen": 0,
       "funding_like_links": 0,
       "candidates_fetched": 0
@@ -284,7 +284,7 @@
       "name": "Geo watch: GFZ Klaus Töpfer Sustainability Fellowship",
       "url": "https://www.gfz.de/karriere/stellenangebote/details/10891",
       "status": "fetch_error",
-      "fetch_error": "HTTPSConnectionPool(host='www.gfz.de', port=443): Max retries exceeded with url: /karriere/stellenangebote/details/10891 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gfz.de', port=443) at 0x7f360af47890>, 'Connection to www.gfz.de timed out. (connect timeout=12)'))",
+      "fetch_error": "404 Client Error: Not Found for url: https://www.gfz.de/karriere/stellenangebote/details/10891",
       "links_seen": 0,
       "funding_like_links": 0,
       "candidates_fetched": 0

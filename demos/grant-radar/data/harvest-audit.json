@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:11:22+00:00",
+  "generated_at": "2027-01-01T13:43:48+00:00",
   "engine": "dynamic-state-harvest-2.0",
   "state_mismatches": [
     {
@@ -53,7 +53,7 @@
     {
       "id": "gsi_geoheritage",
       "name": "Geological Survey Ireland Geoheritage Grant Scheme",
-      "error": "404 Client Error: Not Found for url: https://www.gsi.ie/en-ie/programmes-and-projects/geoheritage/projects/Pages/Annual-Geoheritage-Grant-Funding.aspx",
+      "error": "HTTPSConnectionPool(host='www.gsi.ie', port=443): Max retries exceeded with url: /en-ie/programmes-and-projects/geoheritage/projects/Pages/Annual-Geoheritage-Grant-Funding.aspx (Caused by NewConnectionError(\"HTTPSConnection(host='www.gsi.ie', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
       "last_successful_fetch_at": "2026-10-21T16:04:10+00:00",
       "programme_state": "upcoming"
     },
@@ -74,7 +74,7 @@
     {
       "id": "geoheritage_grant_funding",
       "name": "Geoheritage Grant Funding",
-      "error": "404 Client Error: Not Found for url: https://www.gsi.ie/en-ie/programmes-and-projects/geoheritage/activities/geotourism/Pages/GSI-Geoheritage-Grant-Funding-.aspx",
+      "error": "HTTPSConnectionPool(host='www.gsi.ie', port=443): Max retries exceeded with url: /en-ie/programmes-and-projects/geoheritage/activities/geotourism/Pages/GSI-Geoheritage-Grant-Funding-.aspx (Caused by NewConnectionError(\"HTTPSConnection(host='www.gsi.ie', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
       "last_successful_fetch_at": "2026-10-21T16:04:10+00:00",
       "programme_state": "closed"
     },
@@ -88,21 +88,21 @@
     {
       "id": "geo_rifs_klaus_toepfer",
       "name": "RIFS Klaus Töpfer Sustainability Fellowship",
-      "error": "HTTPSConnectionPool(host='www.rifs-potsdam.de', port=443): Max retries exceeded with url: /en/node/11996 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rifs-potsdam.de', port=443) at 0x7fe141896790>, 'Connection to www.rifs-potsdam.de timed out. (connect timeout=10)'))",
+      "error": "HTTPSConnectionPool(host='www.rifs-potsdam.de', port=443): Max retries exceeded with url: /en/node/11996 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rifs-potsdam.de', port=443) at 0x7f53ba27a6d0>, 'Connection to www.rifs-potsdam.de timed out. (connect timeout=10)'))",
       "last_successful_fetch_at": "2026-09-23T10:03:40+00:00",
       "programme_state": "closed"
     },
     {
       "id": "geo_gfz_jobs_board",
       "name": "GFZ Scientific Jobs Board",
-      "error": "HTTPSConnectionPool(host='www.gfz.de', port=443): Max retries exceeded with url: /karriere/stellenangebote (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gfz.de', port=443) at 0x7fe141838810>, 'Connection to www.gfz.de timed out. (connect timeout=10)'))",
+      "error": "404 Client Error: Not Found for url: https://www.gfz.de/karriere/stellenangebote",
       "last_successful_fetch_at": "2026-12-30T12:57:02+00:00",
       "programme_state": "open"
     },
     {
       "id": "geo_gfz_klaus_toepfer",
       "name": "GFZ Klaus Töpfer Sustainability Fellowship",
-      "error": "HTTPSConnectionPool(host='www.gfz.de', port=443): Max retries exceeded with url: /karriere/stellenangebote/details/10891 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gfz.de', port=443) at 0x7fe141897c10>, 'Connection to www.gfz.de timed out. (connect timeout=10)'))",
+      "error": "404 Client Error: Not Found for url: https://www.gfz.de/karriere/stellenangebote/details/10891",
       "last_successful_fetch_at": "2026-12-30T12:57:02+00:00",
       "programme_state": "closed"
     }
