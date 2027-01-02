@@ -1,9 +1,9 @@
 const CACHE_PREFIX = "envlens-shell";
 const LEGACY_CACHE_PREFIX = "umwelt-lens-shell";
-const CACHE_VERSION = "v9";
+const CACHE_VERSION = "v9-share1";
 const CACHE_NAME = `${CACHE_PREFIX}-${CACHE_VERSION}`;
 
-const APP_SHELL = [
+const APP_SHELL = ["/demos/shared/demo-share.css?v=20270102-1", "/demos/shared/demo-share.js?v=20270102-1",
   "./",
   "./index.html",
   "./manifest.webmanifest",

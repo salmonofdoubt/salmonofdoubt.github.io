@@ -1,5 +1,5 @@
-const CACHE_NAME="salmon-dark-rivers-v35";
-const OFFLINE_ASSETS=["./","./styles.20260921-35.css","./app.20260921-35.js",
+const CACHE_NAME="salmon-dark-rivers-v35-share1";
+const OFFLINE_ASSETS=["/demos/shared/demo-share.css?v=20270102-1", "/demos/shared/demo-share.js?v=20270102-1","./","./styles.20260921-35.css","./app.20260921-35.js?v=share1",
 "./data.20260919-21.js","./site-config.20260919-21.js","./manifest.webmanifest","./data/network-mobile.png","./icon.svg","./icon-192.png","./icon-512.png"];
 self.addEventListener("install",event=>{
   event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(OFFLINE_ASSETS)));
@@ -14,7 +14,7 @@ self.addEventListener("activate",event=>{
 self.addEventListener("fetch",event=>{
   if(event.request.method!=="GET")return;
   const url=new URL(event.request.url);
-  if(url.origin!==self.location.origin||!url.pathname.startsWith("/demos/dark-rivers/"))return;
+  if(url.origin!==self.location.origin||(!url.pathname.startsWith("/demos/dark-rivers/") && !["/demos/shared/demo-share.css","/demos/shared/demo-share.js"].includes(url.pathname)))return;
   event.respondWith(fetch(event.request).then(response=>{
     if(response.ok&&["document","script","style","image","manifest"].includes(event.request.destination)){
       const copy=response.clone();

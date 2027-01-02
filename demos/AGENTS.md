@@ -11,3 +11,9 @@ Follow its static install and DOI controls, responsive layout and safe-area rule
 Update `catalog.js` when adding or changing a demo. Give it a meaningful title, concise summary, relevant tags, collection (`category`), and `visibility: "public"` or `"unlisted"`. Feature only genuinely distinctive, substantial projects with explicit approval: `featured: true` and an appropriate `featuredOrder`. Unlisted templates, legacy projects and personal utilities must not appear in the public directory, but their existing paths and files should remain intact unless the owner explicitly requests removal. Do not change their access permissions or imply they are private merely because they are unlisted.
 
 Check the catalogue's featured view, all-projects view, category filter, search, and mobile layout. If changing the catalogue or shell, bump the relevant asset version. Do not publish a new prototype simply because it has been built.
+
+## Permanent app IDs and sharing
+
+Every catalogue record has a unique three-digit string `id`. Assign the next unused ID when adding an app; never change or recycle an assigned ID, including unlisted/archived entries. Keep legacy `number` values intact for compatibility. The public catalogue starts in All Apps; its search accepts exact IDs and links of the form `/demos/?app=017`.
+
+Use `/demos/shared/demo-share.css` and `/demos/shared/demo-share.js` on public user-facing app pages. Include `<meta name="sod-app-id" content="NNN">` with the assigned ID. An existing share button may opt in with `data-demo-share`; otherwise the shared script adds the floating Share control. Version the asset links and include them in the demo's offline shell. Scope cache cleanup to the app's own cache prefix; never delete all other origin caches.

@@ -3,6 +3,7 @@
 window.DEMOS = [
   {
     "number": "08",
+    "id": "008",
     "title": "Stability-Aware NbS SDSS",
     "path": "sdss-concept/",
     "summary": "Broader spatial decision-support research concept for prioritising nature-based solution portfolios under uncertainty. The 10 ECTS MSc practicum is a bounded component of this research direction.",
@@ -22,6 +23,7 @@ window.DEMOS = [
   },
   {
     "number": "ENV",
+    "id": "020",
     "title": "EnvAI — Environmental Technology & AI Landscape",
     "path": "envai/",
     "summary": "Explore a living network of environmental technologies — traditional digital, AI-augmented and AI-native — with luminous connections and a source-linked What’s New feed.",
@@ -43,6 +45,7 @@ window.DEMOS = [
   },
   {
     "number": "17",
+    "id": "017",
     "title": "Dark Rivers",
     "path": "dark-rivers/",
     "summary": "Watch river monitoring emerge through time: each sample flashes, and observed reaches take the colour of their latest biological Q-value class.",
@@ -63,6 +66,7 @@ window.DEMOS = [
   },
   {
     "number": "13",
+    "id": "013",
     "title": "Catchment Pulse Ireland",
     "path": "wq/",
     "summary": "Live and latest Irish water-quality signals for hydrometry, bathing quality, WFD context, groundwater and marine shore indicators.",
@@ -84,6 +88,7 @@ window.DEMOS = [
   },
   {
     "number": "15",
+    "id": "015",
     "title": "NbS Field Guide",
     "path": "nbs-field-guide/",
     "summary": "Move from landscape pressure to practical Nature-based Solution options, monitoring signals, trade-offs, and evidence checks.",
@@ -103,6 +108,7 @@ window.DEMOS = [
   },
   {
     "number": "06",
+    "id": "006",
     "title": "European Bird Sounds",
     "path": "birds/",
     "summary": "Educational bird sound explorer for learning calls by place, habitat, and season across Europe.",
@@ -119,6 +125,7 @@ window.DEMOS = [
   },
   {
     "number": "14",
+    "id": "014",
     "title": "EnvLens",
     "path": "envlens/",
     "summary": "Explore educational animal-vision translations of a photograph, including inferred UV clues and colour-vision differences.",
@@ -136,6 +143,7 @@ window.DEMOS = [
   },
   {
     "number": "BH",
+    "id": "021",
     "title": "Beyond Horizons",
     "path": "beyond-horizons/",
     "summary": "Seven interactive scientific laboratories on cosmic expansion, light, horizons, cosmic microwave background radiation, observer perspectives, cosmic topology and gravity.",
@@ -156,6 +164,7 @@ window.DEMOS = [
   },
   {
     "number": "QL",
+    "id": "022",
     "title": "Mathematics & Quantum Lab",
     "path": "quantum-lab/",
     "summary": "Explore 14 subject laboratories and 43 mathematical studies (including Emergence), follow five guided journeys, or learn quantum mechanics and linear algebra through 20 lessons, 60 questions and five playground experiments. One entrance, with saved progress.",
@@ -186,6 +195,7 @@ window.DEMOS = [
   },
   {
     "number": "MS",
+    "id": "023",
     "title": "Moon Shadows",
     "path": "moon-shadows/",
     "summary": "Play with the Moon's real shadow geometry from the Sun's point of view, hunt eclipses, and test orbital what-ifs.",
@@ -204,6 +214,7 @@ window.DEMOS = [
   },
   {
     "number": "08a",
+    "id": "024",
     "title": "P(HI) Judgement Lab",
     "path": "phi/",
     "summary": "Human-led decision intelligence for the NbS SDSS: structure decisions and assumptions, audit bias and use AI critique without delegating judgement.",
@@ -221,6 +232,7 @@ window.DEMOS = [
   },
   {
     "number": "18",
+    "id": "018",
     "title": "Model Label",
     "path": "model-label/",
     "summary": "Inspect model specifications, who controls each chatbot, environmental cost estimates and dated service status, with automatically refreshed public evidence.",
@@ -240,6 +252,7 @@ window.DEMOS = [
   },
   {
     "number": "AIE",
+    "id": "025",
     "title": "AIE Requester",
     "path": "aie/",
     "summary": "Build focused Irish AIE requests, Article 11 internal-review drafts, and OCEI appeal drafts without sending anything.",
@@ -257,6 +270,7 @@ window.DEMOS = [
   },
   {
     "number": "SM",
+    "id": "026",
     "title": "Sphere Machine",
     "path": "sphere-machine/",
     "summary": "A Spherism thought experiment: combine many viewpoints, watch a spherical rotational limit emerge, and ask what survives when no single perspective is privileged.",
@@ -275,6 +289,7 @@ window.DEMOS = [
   },
   {
     "number": "08b",
+    "id": "027",
     "title": "Three Intelligences Explorer",
     "path": "intelligence/",
     "summary": "Independent systems-thinking exploration of individual, collective and planetary intelligence using public-indicator proxies.",
@@ -293,6 +308,7 @@ window.DEMOS = [
   },
   {
     "number": "16",
+    "id": "016",
     "title": "MeckerGesellschaft · Emergence Lab",
     "path": "meckersystem/",
     "summary": "Agent-based emergence experiment where local MeckerSysteme and Na-wird-schon-Systeme can form clusters, cascades, collective feedback, or synchronized waves without any agent knowing the global state.",
@@ -311,6 +327,7 @@ window.DEMOS = [
   },
   {
     "number": "19",
+    "id": "019",
     "title": "David Light Lab",
     "path": "david-light-lab/",
     "summary": "Rotate and relight a real 3D scan of Michelangelo’s David for observational drawing, painting, composition, form and value studies.",
@@ -332,6 +349,7 @@ window.DEMOS = [
   },
   {
     "number": "MF",
+    "id": "028",
     "title": "MetaForma · Metaphysical Kineticism",
     "path": "metaforma/",
     "summary": "An independent gallery of 34 abstract studies in movement, each presented in five colour worlds.",
@@ -349,6 +367,7 @@ window.DEMOS = [
   },
   {
     "number": "11",
+    "id": "011",
     "title": "Guitar Progression Lab",
     "path": "guitar/",
     "summary": "Printable classical guitar progression lab with vertical fretboards, voice-led cadences, lament bass, Neapolitan colour, and advanced harmonic colours.",
@@ -364,6 +383,7 @@ window.DEMOS = [
   },
   {
     "number": "02",
+    "id": "002",
     "title": "Ireland Energy Transition Monitor",
     "path": "ietm/",
     "summary": "Live-style dashboard for Ireland’s electricity mix, demand, interconnection, renewable capacity, and transition indicators.",
@@ -381,6 +401,7 @@ window.DEMOS = [
   },
   {
     "number": "04",
+    "id": "004",
     "title": "Grant Radar",
     "path": "grant-radar/",
     "summary": "Funding and call discovery for climate, nature, biodiversity, water and community environmental work, including Geo / Earth Systems mode.",
@@ -397,6 +418,7 @@ window.DEMOS = [
   },
   {
     "number": "01",
+    "id": "001",
     "title": "Water NbS Story Radar",
     "path": "wnbs/",
     "summary": "Daily shortlist of practical stories for surface water quality, aquatic ecology, and water-related biodiversity.",
@@ -413,6 +435,7 @@ window.DEMOS = [
   },
   {
     "number": "07",
+    "id": "007",
     "title": "Trinity Urban Forest",
     "path": "urbanforest/",
     "summary": "Documented climate-entrepreneurship case study of a campus micro-forest, planting, evidence, recognition and nature-based placemaking.",
@@ -429,6 +452,7 @@ window.DEMOS = [
   },
   {
     "number": "05→",
+    "id": "005",
     "title": "Nanny-Delvin Rivers Trust",
     "path": "https://nannydelvin.ie/",
     "summary": "Dedicated Trust website for catchment restoration, citizen science and local action.",
@@ -447,6 +471,7 @@ window.DEMOS = [
   },
   {
     "number": "12",
+    "id": "012",
     "title": "3D Chess Learning Lab",
     "path": "chess/",
     "summary": "Interactive 3D chess learning lab for board vision, coordinates, piece movement, tactics, candidate moves, and spatial reasoning.",
@@ -463,6 +488,7 @@ window.DEMOS = [
   },
   {
     "number": "TPL",
+    "id": "029",
     "title": "Demo Template",
     "path": "demo-template/",
     "summary": "Canonical AI development scaffold. Read the README and reuse its required production pattern for new demos.",
@@ -479,6 +505,7 @@ window.DEMOS = [
   },
   {
     "number": "10",
+    "id": "010",
     "title": "Geo Radar",
     "path": "geo-radar/",
     "summary": "Legacy Geo Radar page; now incorporated into Grant Radar as Geo / Earth Systems mode.",
@@ -494,6 +521,7 @@ window.DEMOS = [
   },
   {
     "number": "03",
+    "id": "003",
     "title": "Irish Life Pension Funds",
     "path": "ilpf/",
     "summary": "Daily public-data watchlist for selected Irish Life Pension Funds.",
@@ -510,6 +538,7 @@ window.DEMOS = [
   },
   {
     "number": "D4B",
+    "id": "030",
     "title": "D4B Evidence Quiz",
     "path": "d4b-quiz/",
     "summary": "Evidence-linked Digital4Business study and exam practice across Generative AI, Innovation, Digital Transformation and AI for Business. Distinguishes archived official Moodle questions from original course-based practice.",
@@ -531,6 +560,7 @@ window.DEMOS = [
   },
   {
     "number": "05",
+    "id": "031",
     "title": "Nanny-Delvin Rivers Trust Microsite",
     "path": "ndrt/",
     "summary": "Catchment-facing microsite concept for river restoration, citizen science, monitoring, and practical local action.",
@@ -548,6 +578,7 @@ window.DEMOS = [
   },
   {
     "number": "09",
+    "id": "009",
     "title": "Dublin Representative Finder",
     "path": "td-lookup/",
     "summary": "Compact civic lookup tool for finding Dublin political representatives and public-contact routes.",

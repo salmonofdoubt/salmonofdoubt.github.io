@@ -1,8 +1,8 @@
-const CACHE_VERSION = "bird-radar-v36";
+const CACHE_VERSION = "bird-radar-v36-share1";
 const APP_SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 
-const APP_SHELL = [
+const APP_SHELL = ["/demos/shared/demo-share.css?v=20270102-1", "/demos/shared/demo-share.js?v=20270102-1",
   "./",
   "./index.html",
   "./styles.css",
@@ -28,7 +28,7 @@ self.addEventListener("activate", event => {
     caches.keys().then(keys =>
       Promise.all(
         keys
-          .filter(key => ![APP_SHELL_CACHE, DATA_CACHE].includes(key))
+          .filter(key => key.startsWith("bird-radar-") && ![APP_SHELL_CACHE, DATA_CACHE].includes(key))
           .map(key => caches.delete(key))
       )
     )

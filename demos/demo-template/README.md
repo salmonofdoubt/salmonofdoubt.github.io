@@ -14,7 +14,8 @@ Use this template before inventing a new demo structure.
 - Keep DOI below the shared Support control and away from the shared Demos control.
 - Load local CSS directly in `<head>`.
 - Use a manifest with `scope: "./"` and a service worker registered with `scope: "./"`.
-- Cache only this demo's shell in the service worker.
+- Cache only this demo's shell, including shared share controls, in the service worker. Delete only old versions of this demo's cache, never other apps' caches.
+- Keep the shared Share button and versioned shared asset links. On creating a public demo, add its unique catalogue ID as `<meta name="sod-app-id" content="NNN">`.
 - When CSS/JS changes, bump the query-string asset version in `index.html`.
 - When cached shell behaviour changes, bump `CACHE_NAME` in `service-worker.js`.
 - Verify actual DOM class, CSS selector, loaded asset version, and mobile breakpoint before declaring a fix complete.

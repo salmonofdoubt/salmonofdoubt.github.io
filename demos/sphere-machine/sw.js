@@ -1,5 +1,5 @@
-const CACHE_NAME = 'sphere-machine-v8';
-const APP_SHELL = [
+const CACHE_NAME = 'sphere-machine-v8-share1';
+const APP_SHELL = ["/demos/shared/demo-share.css?v=20270102-1", "/demos/shared/demo-share.js?v=20270102-1",
   './',
   './index.html',
   './styles.css?v=20260818-8',
@@ -39,7 +39,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key))))
+      .then(keys => Promise.all(keys.filter(key => key.startsWith("sphere-machine-") && key !== CACHE_NAME).map(key => caches.delete(key))))
       .then(() => self.clients.claim())
   );
 });

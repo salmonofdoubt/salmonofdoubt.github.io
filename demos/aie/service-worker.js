@@ -1,5 +1,5 @@
-const CACHE = 'aie-requester-v1';
-const CORE = [
+const CACHE = 'aie-requester-v1-share1';
+const CORE = ["/demos/shared/demo-share.css?v=20270102-1", "/demos/shared/demo-share.js?v=20270102-1",
   './',
   './index.html',
   './styles.css',
@@ -30,7 +30,7 @@ self.addEventListener('install', event => {
 
 self.addEventListener('activate', event => {
   event.waitUntil(
-    caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key))))
+    caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith("aie-requester-") && key !== CACHE).map(key => caches.delete(key))))
       .then(() => self.clients.claim())
   );
 });

@@ -1,7 +1,7 @@
 /* EnvAI offline support. Network-first for editorial content and source files;
    local revisions should not silently be masked by an old cached version. */
-const CACHE='sod-envai-v30-b2026.11.20.01';
-const ASSETS=[
+const CACHE='sod-envai-v30-b2026.11.20.01-share1';
+const ASSETS=["/demos/shared/demo-share.css?v=20270102-1", "/demos/shared/demo-share.js?v=20270102-1",
  './','./index.html','./styles.css?v=b2026.11.20.01','./mobile.css?v=b2026.11.20.01','./app.js?v=b2026.11.20.01',
  './cluster-model.js?v=b2026.11.20.01','./semantic-search.js?v=envai-guide-1','./live-data.js?v=quality-1','./site-config.js','./header-controls.css?v=header-1','./header-secondary.js?v=header-1',
  './how-it-works.html','./how-it-works.css?v=guide-1','./how-it-works.js?v=b2026.11.20.01',
@@ -21,7 +21,7 @@ self.addEventListener('fetch',event=>{
  const request=event.request;if(request.method!=='GET')return;
  const url=new URL(request.url);if(url.origin!==self.location.origin)return;
  const inScope=url.pathname.startsWith(new URL('./',self.location.href).pathname);
- if(!inScope)return;
+ if(!inScope && !["/demos/shared/demo-share.css","/demos/shared/demo-share.js"].includes(url.pathname))return;
  event.respondWith(fetch(request).then(response=>{
   if(response.ok){const copy=response.clone();
    event.waitUntil(caches.open(CACHE).then(cache=>cache.put(request,copy)));}
