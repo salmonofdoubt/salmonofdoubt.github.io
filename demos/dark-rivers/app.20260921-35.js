@@ -1096,7 +1096,7 @@ async function setupPwa(){
     }
     if("caches" in window){
       for(const key of await caches.keys()){
-        if(key.startsWith("salmon-dark-rivers-")&&key!=="salmon-dark-rivers-v35-share1")await caches.delete(key);
+        if(key.startsWith("salmon-dark-rivers-")&&key!=="salmon-dark-rivers-v35")await caches.delete(key);
       }
     }
     const reg=await navigator.serviceWorker.register("./service-worker.20260921-35.js",{scope:"./"});
