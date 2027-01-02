@@ -142,8 +142,8 @@ class DarkRiversProductionContractTests(unittest.TestCase):
         self.assertIn("Mapped network revealed", INDEX)
         self.assertNotIn("station-associated reach share", INDEX)
 
-    def test_page_and_runtime_use_reserved_dark_rivers_doi(self):
-        doi = "10.5281/zenodo.22899198"
+    def test_page_and_runtime_use_current_dark_rivers_doi(self):
+        doi = "10.5281/zenodo.22900726"
         url = "https://doi.org/" + doi
         configuration = (DEMO / ASSETS["site-config"]).read_text(encoding="utf-8")
         self.assertIn(f"doi: '{doi}'", configuration)
@@ -227,7 +227,7 @@ class DarkRiversProductionContractTests(unittest.TestCase):
         self.assertIn('id="mapTouchPan" type="button" aria-pressed="false" aria-controls="riverMap"', INDEX)
         self.assertIn('touch-action:pan-y;', CSS)
         self.assertIn('.river-map.is-touch-panning{touch-action:none;', CSS)
-        self.assertIn('if(touch&&!state.mapTouchPanEnabled)return;', APP)
+        self.assertIn('if(touch&&(!state.mapTouchPanEnabled||pinch))return;', APP)
         self.assertIn('els.map.classList.toggle("is-touch-panning",state.mapTouchPanEnabled);', APP)
         self.assertIn('const next=state.mapPanPending;', APP)
         self.assertIn('applyHydroTransform(false);', APP)
