@@ -20,7 +20,7 @@
   #app .brand-by{display:none}
   #app .nav{
     grid-column:1;grid-row:2;min-width:0;display:grid;
-    grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,29px);
+    grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,29px);
     gap:4px 6px;justify-content:stretch;align-items:stretch;
     width:min(100%,440px);justify-self:center;
     align-content:stretch;flex-wrap:nowrap
@@ -31,7 +31,7 @@
     border-radius:7px;padding:4px 5px;font-size:10.5px;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis
   }
-  #app .nav .new-link{padding:4px 5px;font-size:10.5px;gap:5px;
+  #app .nav .new-link{grid-column:span 2;padding:4px 5px;font-size:10.5px;gap:5px;
     border:1px solid #ffffff26;background:#10202a99;border-radius:7px}
   #app .nav .news-count{min-width:17px;width:auto;height:17px;line-height:17px;font-size:9px}
   #app .topsearch{
