@@ -1,5 +1,5 @@
-const CACHE_NAME = 'david-light-lab-shell-v18-smk';
-const SHELL = [
+const CACHE_NAME = 'david-light-lab-shell-v18-smk-share1';
+const SHELL = ["/demos/shared/demo-share.css?v=20270102-1", "/demos/shared/demo-share.js?v=20270102-1",
   './',
   './index.html',
   './styles.css?v=20261109-specimen-1',

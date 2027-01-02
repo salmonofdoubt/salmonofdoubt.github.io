@@ -1,5 +1,5 @@
-const CACHE_NAME = "catchment-pulse-wq-v0-7-7";
-const CORE_ASSETS = [
+const CACHE_NAME = "catchment-pulse-wq-v0-7-7-share1";
+const CORE_ASSETS = ["/demos/shared/demo-share.css?v=20270102-1", "/demos/shared/demo-share.js?v=20270102-1",
   "./",
   "./index.html",
   "./debug.html",
@@ -41,7 +41,7 @@ self.addEventListener("install", event => {
 self.addEventListener("activate", event => {
   event.waitUntil(
     caches.keys().then(keys =>
-      Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key)))
+      Promise.all(keys.filter(key => key.startsWith("catchment-pulse-wq-") && key !== CACHE_NAME).map(key => caches.delete(key)))
     )
   );
   self.clients.claim();

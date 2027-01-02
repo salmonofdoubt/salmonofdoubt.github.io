@@ -1,5 +1,5 @@
-const CACHE_NAME = 'salmon-dark-rivers-v7';
-const APP_SHELL = [
+const CACHE_NAME = 'salmon-dark-rivers-v7-share1';
+const APP_SHELL = ["/demos/shared/demo-share.css?v=20270102-1", "/demos/shared/demo-share.js?v=20270102-1",
   './',
   './index.html',
   './styles.css?v=20260918-7',
@@ -18,7 +18,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys => Promise.all(
-      keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key))
+      keys.filter(key => key.startsWith("salmon-dark-rivers-") && key !== CACHE_NAME).map(key => caches.delete(key))
     ))
   );
   self.clients.claim();
@@ -27,7 +27,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
-  if (url.origin !== self.location.origin || !url.pathname.startsWith('/demos/dark-rivers/')) return;
+  if (url.origin !== self.location.origin || (!url.pathname.startsWith('/demos/dark-rivers/') && !["/demos/shared/demo-share.css","/demos/shared/demo-share.js"].includes(url.pathname))) return;
 
   event.respondWith(
     fetch(event.request)

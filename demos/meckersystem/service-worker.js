@@ -1,5 +1,5 @@
-const CACHE_NAME = 'meckergesellschaft-v3';
-const APP_SHELL = [
+const CACHE_NAME = 'meckergesellschaft-v3-share1';
+const APP_SHELL = ["/demos/shared/demo-share.css?v=20270102-1", "/demos/shared/demo-share.js?v=20270102-1",
   './',
   './?lang=de',
   './?lang=en',
@@ -20,7 +20,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) => Promise.all(
-      keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
+      keys.filter((key) => key.startsWith("meckergesellschaft-") && key !== CACHE_NAME).map((key) => caches.delete(key))
     ))
   );
   self.clients.claim();
