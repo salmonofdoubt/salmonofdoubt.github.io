@@ -36,7 +36,11 @@ test('stable unique three-digit IDs on every catalogue record; page metadata agr
     if(d.visibility==='public'&&!d.external){
       const html=read(d.path+'index.html');
       assert.ok(html.includes('name="sod-app-id" content="'+d.id+'"'));
-      assert.ok(html.includes('/demos/shared/demo-share.js?v=20270102-1'));
+      const base = new URL(d.path, 'https://salmonofdoubt.github.io/demos/');
+      const assets = [...html.matchAll(/(?:src|href)\s*=\s*["']([^"']+)["']/g)].map(m=>new URL(m[1], base));
+      const share = ['css','js'].map(ext=>assets.find(u=>u.pathname==='/demos/shared/demo-share.'+ext && u.origin===base.origin));
+      assert.ok(share.every(u=>u?.searchParams.get('v')), d.path+' must load versioned Share CSS and JS');
+      assert.equal(share[0].searchParams.get('v'),share[1].searchParams.get('v'),d.path+' Share asset versions differ');
     }
   }
 });
@@ -109,3 +113,4 @@ test('shared native payload, cancellation, and copy-link fallback',async()=>{
   await copy.fire('click');assert.match(status.textContent,/Select and copy/);
   close.fire('click');assert.equal(dialog.open,false);
 });
+
