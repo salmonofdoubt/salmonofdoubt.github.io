@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T13:42:24.998191+00:00",
-  "latest_generated_at": "2027-01-01T13:42:14.683200+00:00",
+  "generated_at": "2027-01-02T12:17:10.090569+00:00",
+  "latest_generated_at": "2027-01-02T12:16:56.739956+00:00",
   "total_items": 95,
   "total_sources": 30,
-  "sources_active": 19,
-  "sources_checked_no_current_items": 7,
+  "sources_active": 18,
+  "sources_checked_no_current_items": 8,
   "sources_failed": 4,
   "items_by_section": {
-    "grants-opportunities": 17,
+    "grants-opportunities": 18,
     "research-papers": 36,
-    "ireland-catchment-practice": 17,
-    "waterbody-evidence-alerts": 25
+    "ireland-catchment-practice": 15,
+    "waterbody-evidence-alerts": 26
   },
   "annotation_coverage": {
     "action_relevance": 95,
     "pressure_categories": 95,
     "local_relevance": 59,
-    "opportunity_fit": 20,
-    "research_use_type": 59
+    "opportunity_fit": 21,
+    "research_use_type": 57
   },
   "archive_snapshots": 180,
   "sources": [
@@ -33,7 +33,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 10,
-      "elapsed_ms": 36,
+      "elapsed_ms": 77,
       "error": null
     },
     {
@@ -47,8 +47,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 62,
-      "elapsed_ms": 57,
+      "discovered_hint_count": 59,
+      "elapsed_ms": 120,
       "error": null
     },
     {
@@ -59,11 +59,11 @@
       "scope": "north fingal local",
       "url": "https://news.google.com/rss/search?q=%28Fingal%20OR%20Balbriggan%20OR%20Balrothery%20OR%20Ballyboghil%20OR%20Naul%20OR%20Garristown%20OR%20Oldtown%20OR%20Stamullen%29%20%28water%20quality%20OR%20river%20OR%20stream%20OR%20biodiversity%20OR%20pollution%20OR%20wetland%20OR%20flooding%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "failed",
-      "http_status": 429,
+      "status": "checked-no-current-items",
+      "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 0,
-      "elapsed_ms": 438,
+      "discovered_hint_count": 76,
+      "elapsed_ms": 115,
       "error": null
     },
     {
@@ -74,11 +74,11 @@
       "scope": "meath louth fingal regional",
       "url": "https://news.google.com/rss/search?q=%28Meath%20OR%20Louth%20OR%20Fingal%29%20%28catchment%20OR%20river%20OR%20stream%20OR%20estuary%20OR%20lagoon%20OR%20water%20quality%20OR%20septic%20OR%20slurry%20OR%20invasive%20OR%20Spartina%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "active",
-      "http_status": 200,
-      "current_item_count": 1,
-      "discovered_hint_count": 75,
-      "elapsed_ms": 59,
+      "status": "failed",
+      "http_status": 429,
+      "current_item_count": 0,
+      "discovered_hint_count": 0,
+      "elapsed_ms": 458,
       "error": null
     },
     {
@@ -91,9 +91,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 9,
+      "current_item_count": 6,
       "discovered_hint_count": 100,
-      "elapsed_ms": 65,
+      "elapsed_ms": 112,
       "error": null
     },
     {
@@ -107,8 +107,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 4,
-      "discovered_hint_count": 77,
-      "elapsed_ms": 58,
+      "discovered_hint_count": 79,
+      "elapsed_ms": 102,
       "error": null
     },
     {
@@ -122,8 +122,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 76,
-      "elapsed_ms": 65,
+      "discovered_hint_count": 77,
+      "elapsed_ms": 121,
       "error": null
     },
     {
@@ -136,9 +136,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 3,
+      "current_item_count": 5,
       "discovered_hint_count": 50,
-      "elapsed_ms": 45,
+      "elapsed_ms": 100,
       "error": null
     },
     {
@@ -151,9 +151,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 2,
+      "current_item_count": 1,
       "discovered_hint_count": 76,
-      "elapsed_ms": 68,
+      "elapsed_ms": 115,
       "error": null
     },
     {
@@ -168,7 +168,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 94,
-      "elapsed_ms": 706,
+      "elapsed_ms": 856,
       "error": null
     },
     {
@@ -183,7 +183,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 352,
-      "elapsed_ms": 1065,
+      "elapsed_ms": 1189,
       "error": null
     },
     {
@@ -198,7 +198,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 48,
-      "elapsed_ms": 44,
+      "elapsed_ms": 98,
       "error": null
     },
     {
@@ -212,8 +212,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 76,
-      "elapsed_ms": 58,
+      "discovered_hint_count": 77,
+      "elapsed_ms": 120,
       "error": null
     },
     {
@@ -228,7 +228,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 49,
-      "elapsed_ms": 45,
+      "elapsed_ms": 95,
       "error": null
     },
     {
@@ -242,8 +242,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 10,
-      "elapsed_ms": 31,
+      "discovered_hint_count": 9,
+      "elapsed_ms": 81,
       "error": null
     },
     {
@@ -257,8 +257,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 24,
-      "elapsed_ms": 36,
+      "discovered_hint_count": 23,
+      "elapsed_ms": 71,
       "error": null
     },
     {
@@ -272,8 +272,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 66,
-      "elapsed_ms": 51,
+      "discovered_hint_count": 49,
+      "elapsed_ms": 82,
       "error": null
     },
     {
@@ -286,9 +286,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 2,
-      "discovered_hint_count": 47,
-      "elapsed_ms": 45,
+      "current_item_count": 3,
+      "discovered_hint_count": 48,
+      "elapsed_ms": 99,
       "error": null
     },
     {
@@ -303,7 +303,7 @@
       "http_status": 429,
       "current_item_count": 1,
       "discovered_hint_count": 0,
-      "elapsed_ms": 330,
+      "elapsed_ms": 409,
       "error": null
     },
     {
@@ -318,7 +318,7 @@
       "http_status": 403,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 180,
+      "elapsed_ms": 441,
       "error": null
     },
     {
@@ -333,7 +333,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 117,
-      "elapsed_ms": 846,
+      "elapsed_ms": 1049,
       "error": null
     },
     {
@@ -346,9 +346,9 @@
       "host": "www.epa.ie",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 4,
+      "current_item_count": 6,
       "discovered_hint_count": 223,
-      "elapsed_ms": 279,
+      "elapsed_ms": 373,
       "error": null
     },
     {
@@ -363,7 +363,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 181,
-      "elapsed_ms": 590,
+      "elapsed_ms": 848,
       "error": null
     },
     {
@@ -378,7 +378,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 427,
-      "elapsed_ms": 842,
+      "elapsed_ms": 912,
       "error": null
     },
     {
@@ -393,7 +393,7 @@
       "http_status": 200,
       "current_item_count": 3,
       "discovered_hint_count": 84,
-      "elapsed_ms": 778,
+      "elapsed_ms": 650,
       "error": null
     },
     {
@@ -408,7 +408,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 38,
-      "elapsed_ms": 1743,
+      "elapsed_ms": 2196,
       "error": null
     },
     {
@@ -420,10 +420,10 @@
       "url": "https://cinea.ec.europa.eu/programmes/life/calls-proposals_en",
       "host": "cinea.ec.europa.eu",
       "status": "failed",
-      "http_status": 404,
+      "http_status": 429,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 177,
+      "elapsed_ms": 629,
       "error": null
     },
     {
@@ -438,7 +438,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 107,
-      "elapsed_ms": 57,
+      "elapsed_ms": 84,
       "error": null
     },
     {
@@ -453,7 +453,7 @@
       "http_status": 200,
       "current_item_count": 15,
       "discovered_hint_count": 207,
-      "elapsed_ms": 517,
+      "elapsed_ms": 547,
       "error": null
     },
     {
@@ -468,7 +468,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 109,
-      "elapsed_ms": 818,
+      "elapsed_ms": 1033,
       "error": null
     }
   ]
