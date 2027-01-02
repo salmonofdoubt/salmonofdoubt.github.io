@@ -9,22 +9,25 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Demo Template">
   <title>Demo Template · Salmon of Doubt</title>
+  <meta name="sod-app-id" content="">
+  <meta name="sod-build" content="20270102-2">
   <meta name="description" content="Canonical blank production scaffold for Salmon of Doubt demos.">
 
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" type="image/svg+xml" href="./icon.svg">
-  <link rel="stylesheet" href="./styles.css?v=20260911-1016">
+  <link rel="manifest" href="./manifest.webmanifest?v=20270102-2">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg?v=20270102-2">
+  <link rel="apple-touch-icon" href="./icon-192.png?v=20270102-2">
   <link rel="stylesheet" href="../shared/demo-return.css">
   <link rel="stylesheet" href="../shared/demo-support.css">
+  <link rel="stylesheet" href="../shared/demo-share.css?v=20270102-1">
+  <link rel="stylesheet" href="./styles.css?v=20270102-2">
   <script defer src="../shared/demo-return.js"></script>
   <script defer src="../shared/demo-support.js"></script>
-  <script defer src="./site-config.js?v=20260911-1016"></script>
-  <script defer src="./app.js?v=20260911-1016"></script>
+  <script defer src="../shared/demo-share.js?v=20270102-1"></script>
+  <script defer src="./site-config.js?v=20270102-2"></script>
+  <script defer src="./app.js?v=20270102-2"></script>
   <!-- Cloudflare Web Analytics -->
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ba3bb7ae04424113b5e7cebe70bd86d4"}'></script>
   <!-- End Cloudflare Web Analytics -->
-  <link rel="stylesheet" href="/demos/shared/demo-share.css?v=20270102-1">
-  <script defer src="/demos/shared/demo-share.js?v=20270102-1"></script>
 </head>
 <body>
   <header class="site-header">
@@ -32,14 +35,20 @@
       <span class="brand-mark" aria-hidden="true">◇</span>
       <span>Demo Template</span>
     </a>
-    <button class="install-button" type="button" id="installApp" aria-haspopup="dialog">
-      <span aria-hidden="true">↓</span><span>Install</span>
-    </button>
-    <button type="button" class="sod-share-button sod-share-floating" data-demo-share>Share</button>
+    <div class="header-actions">
+      <button class="install-button" type="button" id="installApp" aria-haspopup="dialog">
+        <span aria-hidden="true">↓</span><span>Install</span>
+      </button>
+      <button type="button" class="sod-share-button" data-demo-share aria-label="Share this app">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M5 12v8h14v-8"/></svg>
+        <span>Share</span>
+      </button>
+    </div>
   </header>
 
   <main class="demo-stage" aria-label="Blank demo canvas">
-    <section class="demo-canvas" aria-hidden="true"></section>
+    <section class="demo-canvas" aria-label="Demo workspace"></section>
+    <small class="build-version">Build 20270102-2</small>
   </main>
 
   <dialog class="install-dialog" id="installDialog" aria-labelledby="installDialogTitle">
@@ -57,3 +66,4 @@
   </a>
 </body>
 </html>
+

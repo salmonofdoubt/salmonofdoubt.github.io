@@ -22,21 +22,25 @@
     doiPill.href = config.doiUrl || 'https://zenodo.org/records/0000000';
     doiPill.classList.toggle('is-placeholder', config.doi.includes('0000000'));
     doiPill.title = config.doi.includes('0000000') ? 'Zenodo placeholder record' : `Open Zenodo DOI ${config.doi}`;
+    doiPill.setAttribute('aria-label', doiPill.title);
   }
 
   function showInstallInstructions() {
     if (!installDialog || !installInstructions) return;
     const ua = navigator.userAgent || '';
-    const apple = /iphone|ipad|ipod/i.test(ua);
+    const apple = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     const android = /android/i.test(ua);
 
     installInstructions.innerHTML = apple
-      ? '<p>In Safari, tap <strong>Share</strong>, then choose <strong>Add to Home Screen</strong>.</p><ol><li>Open this page in Safari.</li><li>Tap the Share icon.</li><li>Choose “Add to Home Screen”, then confirm.</li></ol>'
+      ? '<p>In Safari, tap the browser’s <strong>Share</strong> icon, then choose <strong>Add to Home Screen</strong>.</p><ol><li>Open this page in Safari.</li><li>Tap the Share icon.</li><li>Choose “Add to Home Screen”, then confirm.</li></ol>'
       : android
         ? '<p>Open the browser menu and choose <strong>Install app</strong> or <strong>Add to Home screen</strong>.</p>'
         : '<p>Use the install icon in your browser’s address bar, or open the browser menu and choose <strong>Install app</strong>.</p><p>The web version remains fully usable if installation is unavailable.</p>';
 
+    if (installDialog.open) return;
     if (typeof installDialog.showModal === 'function') installDialog.showModal();
+    else if (typeof installDialog.show === 'function') installDialog.show();
+    else installDialog.setAttribute('open', '');
   }
 
   async function requestInstall() {
@@ -46,18 +50,25 @@
     }
     const promptEvent = deferredInstallPrompt;
     deferredInstallPrompt = null;
-    promptEvent.prompt();
-    await promptEvent.userChoice;
+    try {
+      await promptEvent.prompt();
+      await promptEvent.userChoice;
+    } catch {
+      showInstallInstructions();
+    }
   }
 
   function initialiseInstall() {
     if (!installButton) return;
-    if (isStandalone()) installButton.hidden = true;
+    const displayMode = window.matchMedia('(display-mode: standalone)');
+    const updateInstallButton = () => { installButton.hidden = isStandalone(); };
+    updateInstallButton();
+    displayMode.addEventListener?.('change', updateInstallButton);
 
     window.addEventListener('beforeinstallprompt', (event) => {
       event.preventDefault();
       deferredInstallPrompt = event;
-      installButton.hidden = false;
+      installButton.hidden = isStandalone();
       installButton.classList.add('is-ready');
     });
 
@@ -78,7 +89,16 @@
     }
   }
 
+  installDialog?.querySelectorAll('button[type="submit"]').forEach(button => {
+    button.addEventListener('click', event => {
+      if (typeof installDialog.close !== 'function') {
+        event.preventDefault();
+        installDialog.removeAttribute('open');
+      }
+    });
+  });
   configureDoi();
   initialiseInstall();
   registerServiceWorker();
 })();
+

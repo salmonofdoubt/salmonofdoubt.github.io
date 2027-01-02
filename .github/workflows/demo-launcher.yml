@@ -8,7 +8,9 @@ on:
       - 'demos/manifest.webmanifest'
       - 'demos/service-worker.js'
       - 'demos/app-icon*'
-      - 'demos/shared/demo-share.*'
+      - 'demos/shared/demo-*.*'
+      - 'demos/demo-template/**'
+      - 'demos/AGENTS.md'
       - 'demos/tests/**'
       - '.github/workflows/demo-launcher.yml'
   workflow_dispatch:
@@ -19,13 +21,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: node --test demos/tests/catalogue-launcher.test.cjs
+      - run: node --test demos/tests/catalogue-launcher.test.cjs demos/tests/template.test.cjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install playwright
           python -m playwright install --with-deps chromium
+      - run: python demos/tests/test_template_browser.py
       - run: python demos/tests/test_launcher_browser.py
       - uses: actions/upload-artifact@v4
         if: always()
@@ -34,3 +37,4 @@ jobs:
           path: /tmp/sod-*.png
           if-no-files-found: ignore
           retention-days: 3
+

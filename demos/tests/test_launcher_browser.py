@@ -1,6 +1,7 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import json, threading, functools, http.server, re
+from urllib.parse import urljoin, urlsplit, parse_qs
 root=Path(__file__).resolve().parents[2]
 source=(root/"demos/catalog.js").read_text()
 data=json.loads(source[source.index("["):source.rindex("]")+1])
@@ -10,7 +11,14 @@ for d in public:
     if d.get('external'):continue
     html=(root/'demos'/d['path']/'index.html').read_text()
     assert f'name="sod-app-id" content="{d["id"]}"' in html
-    assert '/demos/shared/demo-share.js?v=20270102-1' in html
+    app_url = urljoin("https://salmonofdoubt.github.io/demos/", d["path"])
+    assets = [urlsplit(urljoin(app_url, asset)) for asset in re.findall(r"""(?:src|href)\s*=\s*["']([^"']+)["']""", html)]
+    versions = []
+    for ext in ["css", "js"]:
+        found = [parse_qs(u.query).get("v", []) for u in assets if u.netloc == "salmonofdoubt.github.io" and u.path == "/demos/shared/demo-share." + ext]
+        assert len(found) == 1 and len(found[0]) == 1, (d["path"], ext)
+        versions.append(found[0][0])
+    assert versions[0] == versions[1], d["path"]
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a): pass
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root)))
@@ -107,3 +115,4 @@ with sync_playwright() as pw:
     print('PWA active, offline ID link, child isolation, shared control and pre-existing button PASS')
     browser.close()
 server.shutdown()
+
